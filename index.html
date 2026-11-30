@@ -225,13 +225,15 @@ footer{background:var(--turf2);color:#cfc8b6;text-align:center;font-size:15px}
 .keystats li{padding:3px 0;font-size:16px}
 @media(max-width:860px){.topgrid{grid-template-columns:minmax(0,1fr)}}
 /* CSPN network logo */
-.cspn{display:inline-flex;align-items:center;font:italic 900 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.5px;color:#fff;background:linear-gradient(180deg,#e0472a,#b8321b);padding:4px 8px 3px 7px;border-radius:3px;transform:skewX(-10deg);box-shadow:inset 0 -3px 0 #e3a72f;vertical-align:middle}
+.cspn{display:inline-flex;align-items:center;font:italic 900 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.5px;color:var(--turf);background:#fff;padding:4px 9px 3px 8px;border-radius:3px;box-shadow:0 0 0 2px #fff,inset 0 -3px 0 var(--pylon)}
 .bname{display:inline-flex;flex-direction:column;line-height:1}
 .bnet{display:flex;align-items:center;gap:8px;font:700 16px "Source Sans 3",sans-serif;color:#e7e2d4;letter-spacing:.3px;margin-top:5px}
-.bnet .cspn{font-size:22px;padding:4px 11px 3px 9px;box-shadow:inset 0 -3px 0 #e3a72f}
+.bnet .cspn{font-size:22px;padding:4px 11px 3px 10px}
 .toplist h3{display:flex;align-items:center;gap:10px}
 .toplist h3 .cspn{font-size:18px}
 footer .cspn{margin-inline-end:6px}
+.herobrand{display:flex;align-items:center;gap:12px;margin:0 0 14px;font:700 18px "Source Sans 3",sans-serif;color:#e7e2d4;letter-spacing:.5px;text-transform:uppercase}
+.cspn.big{font-size:clamp(30px,4vw,44px);padding:6px 16px 5px 14px;border-radius:5px;box-shadow:inset 0 -5px 0 var(--pylon),0 6px 18px rgba(0,0,0,.25)}
 </style>
 </head>
 <body>
@@ -348,7 +350,7 @@ const field = `<div class="field" role="img" aria-label="A stadium scoreboard sh
 </svg></div>`;
 
 function home() {
-  const latest = DATA.slice(8, 14);
+  const latest = DATA.slice(0, 6);
   const H = HIGHLIGHTS[state.hw] || HIGHLIGHTS[0] || {moments:[], potw:[], label:''};
   const MOMENTS = H.moments, POTW = H.potw;
   const isNow = state.hw === 0;
@@ -358,9 +360,9 @@ function home() {
     <div class="gfilters" role="group" aria-label="Sport">${['all','nfl','college','nba'].map(k => `<button type="button" data-gsport="${k}" aria-pressed="${(state.gsport || 'all') === k}">${k === 'all' ? 'All' : SPORT[k]}</button>`).join('')}</div></div>
     <div id="gres" aria-live="polite"></div>
   </div></section>
-  ${topStories()}
   <section class="hero band"><div class="wrap">
     <div>
+      <div class="herobrand"><span class="cspn big" aria-label="CSPN">CSPN</span><span>presents</span></div>
       <p class="tag">● 4TH QTR · CLOCK RUNNING</p>
       <h1>2 Minute Drill</h1>
       <p>Game recaps and previews by Connor Stern. NFL, college football and the NBA, with the stats and the moments that actually decided it, all the takes you need before the clock hits zero.</p>
@@ -397,8 +399,8 @@ function home() {
     </form>
   </div></section>
   <section class="band sec"><div class="wrap">
-    <h2>More stories</h2>
-    <p class="sub">${DATA.length} recaps and previews so far. Use the NFL, College and NBA tabs to see every one by week.</p>
+    <h2>Latest</h2>
+    <p class="sub">${DATA.length} recaps and previews so far.</p>
     <div class="grid">${latest.map(card).join('')}</div>
   </div></section>`;
 }
