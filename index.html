@@ -39,8 +39,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .hero h1{font-size:clamp(48px,8vw,96px);line-height:.95;margin:0 0 12px;font-weight:800;text-wrap:balance}
 .hero p{margin:0 0 20px;font-size:19px;max-width:30em;color:#e7e2d4}
 .hero .tag{font:700 18px 'Share Tech Mono',monospace;color:var(--pylon);letter-spacing:2px;margin:0 0 8px}
-.field{position:relative;aspect-ratio:16/9;width:100%;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.field svg{position:absolute;inset:0;width:100%;height:100%}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:6px;font-weight:700;font-size:19px;text-decoration:none;background:var(--pylon);color:#1a1200;border:0;cursor:pointer}
 .btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
@@ -172,6 +170,25 @@ footer{background:var(--turf2);color:#cfc8b6;text-align:center;font-size:15px}
 .gcount{color:var(--soft);margin:10px 0 14px;font-size:15px}
 .gplayer{display:inline-flex;margin:0 0 14px;font-weight:700;text-decoration:underline;text-decoration-color:var(--pylon);text-underline-offset:3px}
 .card mark{padding:0 2px}
+/* 3D stadium scoreboard */
+.stadium{position:relative;aspect-ratio:16/9;width:100%;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.4);perspective:800px;perspective-origin:50% 35%;--rx:4deg;--ry:-10deg;--d:clamp(16px,3.4vw,40px);--gx:30%}
+.stadium .sky{position:absolute;inset:0;width:100%;height:100%}
+.glowfloor{position:absolute;left:18%;right:18%;bottom:4%;height:16%;background:radial-gradient(ellipse at center,rgba(255,176,0,.22),transparent 70%);filter:blur(6px)}
+.board3d{position:absolute;left:16%;width:68%;top:9%;aspect-ratio:524/270;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));will-change:transform}
+.board3d .face{position:absolute;background:linear-gradient(180deg,#26372c,#121b15)}
+.face.front{inset:0;border-radius:10px;overflow:hidden;background:#0b100d;box-shadow:0 0 0 3px #3a5a45 inset}
+.face.front svg{position:absolute;inset:0;width:100%;height:100%}
+.face.back{inset:0;border-radius:10px;transform:translateZ(calc(var(--d) * -1));background:#0a110c}
+.face.left{left:0;top:6px;bottom:6px;width:var(--d);transform-origin:left center;transform:rotateY(90deg);background:linear-gradient(90deg,#2c4134,#16231a)}
+.face.right{right:0;top:6px;bottom:6px;width:var(--d);transform-origin:right center;transform:rotateY(-90deg);background:linear-gradient(270deg,#2c4134,#16231a)}
+.face.top{top:0;left:6px;right:6px;height:var(--d);transform-origin:center top;transform:rotateX(-90deg);background:linear-gradient(180deg,#3d5646,#1d2b22)}
+.face.bottom{bottom:0;left:6px;right:6px;height:var(--d);transform-origin:center bottom;transform:rotateX(90deg);background:#0d150f}
+.board3d .post{position:absolute;top:96%;width:3.2%;height:42%;background:linear-gradient(90deg,#1a261e,#33483a 50%,#141d17);transform:translateZ(calc(var(--d) * -.5));border-radius:2px}
+.board3d .post.l{left:22%}.board3d .post.r{right:22%}
+.bulbs{position:absolute;left:4%;right:4%;top:-5.5%;display:flex;justify-content:space-between;transform:translateZ(calc(var(--d) * -.5))}
+.bulbs i{width:1.6%;aspect-ratio:1;border-radius:50%;background:#fff3c4;box-shadow:0 0 8px 2px rgba(255,214,120,.8)}
+.glare{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent calc(var(--gx) - 18%),rgba(255,255,255,.09) var(--gx),transparent calc(var(--gx) + 18%))}
+@supports not (transform-style:preserve-3d){.board3d .face:not(.front),.board3d .post,.bulbs{display:none}}
 </style>
 </head>
 <body>
@@ -220,15 +237,29 @@ const card = p => `<a class="card" href="#${p.id}">
   <h3>${esc(p.title)}</h3>
   <p>${esc(plain(p.paras[0] || ''))}</p></a>`;
 
-const field = `<div class="field" role="img" aria-label="A stadium scoreboard showing 2:00 left in the 4th quarter">
-<svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+const field = `<div class="stadium" id="stadium" role="img" aria-label="A 3D stadium scoreboard showing 2:00 left in the 4th quarter">
+<svg class="sky" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <defs>
-    <radialGradient id="sky" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#2f6447"/><stop offset="1" stop-color="#0c1f14"/></radialGradient>
+    <radialGradient id="sky" cx="50%" cy="10%" r="95%"><stop offset="0" stop-color="#1f4a34"/><stop offset=".55" stop-color="#0c1f14"/><stop offset="1" stop-color="#050b07"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6cc" stop-opacity=".22"/><stop offset="1" stop-color="#fff6cc" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  ${Array.from({length:40}, (_, k) => `<circle cx="${(k * 97) % 640}" cy="${(k * 53) % 120}" r="${k % 3 ? .7 : 1.1}" fill="#f5efe2" opacity="${.25 + (k % 4) * .1}"/>`).join('')}
+  ${[[44,-1],[596,1]].map(([x, s]) => `<g><path d="M${x} 40 L${x - s * 14} 360 L${x + s * 6} 360Z" fill="#0a120d"/><rect x="${x - 30}" y="22" width="60" height="22" rx="3" fill="#1b2a20"/>${[0,1,2,3].map(r => [0,1].map(c => `<circle cx="${x - 20 + r * 13}" cy="${28 + c * 10}" r="4.2" fill="#fffbe6"/>`).join('')).join('')}<path d="M${x - 30} 40 L${x - s * 260 - 120} 360 L${x - s * 260 + 120} 360 L${x + 30} 40Z" fill="url(#beam)"/></g>`).join('')}
+  <path d="M0 300 Q160 270 320 276 Q480 270 640 300 L640 360 L0 360Z" fill="#08110b"/>
+  ${Array.from({length:90}, (_, k) => `<circle cx="${(k * 7.3) % 640}" cy="${300 + (k % 5) * 9}" r="2.2" fill="${['#2a3a2f','#3a2c22','#24322a','#4a3b28'][k % 4]}"/>`).join('')}
+</svg>
+<div class="glowfloor" aria-hidden="true"></div>
+<div class="board3d" id="board3d" aria-hidden="true">
+  <div class="post l"></div><div class="post r"></div>
+  <div class="face back"></div><div class="face top"></div><div class="face bottom"></div><div class="face left"></div><div class="face right"></div>
+  <div class="bulbs">${Array.from({length:14}, () => '<i></i>').join('')}</div>
+  <div class="face front">
+<svg viewBox="58 52 524 270">
+  <defs>
     <pattern id="led" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#fff" opacity=".05"/></pattern>
     <filter id="glw" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="640" height="360" fill="url(#sky)"/>
-  ${[90,190,450,550].map(x => `<g opacity=".9"><rect x="${x-34}" y="10" width="68" height="16" rx="3" fill="#f5efe2"/>${[0,1,2,3].map(k=>`<circle cx="${x-24+k*16}" cy="18" r="4.5" fill="#fff8d8"/>`).join('')}<path d="M${x-34} 26 L${x-120} 360 L${x+120} 360 L${x+34} 26Z" fill="#fff6cc" opacity=".035"/></g>`).join('')}
   <rect x="58" y="52" width="524" height="270" rx="14" fill="#0b100d" stroke="#3a5a45" stroke-width="4"/>
   <rect x="58" y="52" width="524" height="270" rx="14" fill="url(#led)"/>
   <text x="140" y="94" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="26" fill="#f5efe2" letter-spacing="3">HOME</text>
@@ -242,7 +273,11 @@ const field = `<div class="field" role="img" aria-label="A stadium scoreboard sh
   ${[0,1,2].map(k => `<rect x="${106+k*24}" y="168" width="16" height="6" rx="2" fill="#ffb000" opacity="${k<1?'.2':'.95'}"/><rect x="${466+k*24}" y="168" width="16" height="6" rx="2" fill="#ffb000" opacity=".95"/>`).join('')}
   <polygon points="74,136 86,128 86,144" fill="#ffb000"/>
   <text x="320" y="310" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="18" fill="#ff3b30" letter-spacing="4">TWO MINUTE WARNING</text>
-</svg></div>`;
+</svg>
+    <div class="glare"></div>
+  </div>
+</div>
+</div>`;
 
 function home() {
   const latest = DATA.slice(0, 6);
@@ -552,6 +587,28 @@ function fillSearch() {
     ${res.length > 12 ? `<p class="gcount">Showing the top 12. Add another word to narrow it down.</p>` : ''}`;
 }
 
+// 3D scoreboard: gentle idle sway, tilts toward the mouse or finger.
+function runStadium() {
+  const st = document.getElementById('stadium'); if (!st || st.dataset.live) return; st.dataset.live = '1';
+  let tx = 0, ty = 0, cx = 0, cy = 0, last = performance.now(), active = 0;
+  const aim = (x, y) => { const r = st.getBoundingClientRect(); tx = ((x - r.left) / r.width - .5) * 2; ty = ((y - r.top) / r.height - .5) * 2; active = performance.now(); };
+  st.addEventListener('pointermove', e => aim(e.clientX, e.clientY));
+  st.addEventListener('touchmove', e => { const t = e.touches[0]; if (t) aim(t.clientX, t.clientY); }, {passive:true});
+  st.addEventListener('pointerleave', () => { active = 0; });
+  function step(t) {
+    if (!document.body.contains(st)) return;
+    const idle = !active || t - active > 2500;
+    const gx = idle ? Math.sin(t / 2200) * .6 : tx, gy = idle ? Math.sin(t / 3100) * .35 : ty;
+    const k = Math.min(1, (t - last) / 120); last = t;
+    cx += (gx - cx) * k; cy += (gy - cy) * k;
+    st.style.setProperty('--ry', (-12 + cx * 22).toFixed(2) + 'deg');
+    st.style.setProperty('--rx', (6 - cy * 10).toFixed(2) + 'deg');
+    st.style.setProperty('--gx', (50 + cx * 40).toFixed(1) + '%');
+    requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+
 function article(p) {
   const same = DATA.filter(x => x.sport === p.sport);
   const i = same.indexOf(p);
@@ -585,7 +642,7 @@ function route() {
   document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#' + active ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (p) { app.innerHTML = article(p); document.title = p.title + ' · 2 Minute Drill'; }
   else if (sport) { app.innerHTML = section(sport); fillList(sport); document.title = SPORT[sport] + ' · 2 Minute Drill'; }
-  else { app.innerHTML = home(); fillSearch(); document.title = '2 Minute Drill'; }
+  else { app.innerHTML = home(); fillSearch(); runStadium(); document.title = '2 Minute Drill'; }
   window.scrollTo(0, 0);
 }
 
