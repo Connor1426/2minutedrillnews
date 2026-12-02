@@ -31,11 +31,11 @@ def shell(pre, kicker, title, intro, body, cta_text, cta_href):
 <span style="display:none">{e(pre)}</span>
 <table width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#fbf8f1">
 <tr><td style="background:#14331f;padding:16px 18px;border-bottom:5px solid #e3a72f"><span style="{F}font-weight:bold;font-size:26px;color:#f5efe2">&#9201; 2 Minute Drill</span>
-<span style="{F}font-size:14px;color:#cfc8b6;white-space:nowrap">&nbsp;a <span style="background:#fff;color:#1e4a34;font-style:italic;font-weight:900;padding:1px 7px;border-radius:3px">CSPN</span> show</span></td></tr>
-<tr><td style="padding:20px 18px 6px"><div style="{F}font-weight:bold;font-size:13px;letter-spacing:2px;color:#a06a10">{kicker}</div><h1 style="margin:6px 0 8px;{F}font-weight:bold;font-size:32px;line-height:1.1;color:#1b2620">{title}</h1><p style="margin:0;{F}font-size:18px;line-height:1.45;color:#3c463f">{intro}</p></td></tr>
+<span style="{F}font-size:14px;color:#ffffff;white-space:nowrap">&nbsp;a <span style="background:#fff;color:#1e4a34;font-style:italic;font-weight:900;padding:1px 7px;border-radius:3px">CSPN</span> show</span></td></tr>
+<tr><td style="padding:20px 18px 6px"><div style="{F}font-weight:bold;font-size:13px;letter-spacing:2px;color:#14331f">{kicker}</div><h1 style="margin:6px 0 8px;{F}font-weight:bold;font-size:32px;line-height:1.1;color:#1b2620">{title}</h1><p style="margin:0;{F}font-size:18px;line-height:1.45;color:#3c463f">{intro}</p></td></tr>
 {body}
 <tr><td style="padding:22px 18px 26px"><a href="{cta_href}" style="display:block;text-align:center;background:#e3a72f;color:#1a1200;{F}font-weight:bold;font-size:20px;text-decoration:none;padding:16px 10px;border-radius:10px">{cta_text}</a></td></tr>
-<tr><td style="background:#14331f;padding:16px 18px;{F}font-size:13px;line-height:1.5;color:#cfc8b6">You're getting this because you signed up at 2minutedrillnews.com. By Connor Stern.</td></tr>
+<tr><td style="background:#14331f;padding:16px 18px;{F}font-size:13px;line-height:1.5;color:#ffffff">You're getting this because you signed up at 2minutedrillnews.com. By Connor Stern.</td></tr>
 </table></td></tr></table>"""
 
 def head(label):
@@ -45,7 +45,7 @@ def short_title(p):
     return p["title"].split(": ", 1)[-1].replace(" Preview", "").replace(" Recap", "")
 
 def row(href, left, right=""):
-    r = f'<td align="right" style="{F}font-weight:bold;font-size:17px;color:#a06a10;white-space:nowrap;padding-left:8px">{right}</td>' if right else ""
+    r = f'<td align="right" style="{F}font-weight:bold;font-size:17px;color:#14331f;white-space:nowrap;padding-left:8px">{right}</td>' if right else ""
     return (f'<tr><td style="padding:13px 0;border-bottom:1px solid #e3dccb"><table width="100%" cellpadding="0" cellspacing="0"><tr>'
             f'<td><a href="{href}" style="{F}font-weight:bold;font-size:19px;line-height:1.3;color:#1b2620;text-decoration:none">{left}</a></td>{r}</tr></table></td></tr>')
 
@@ -85,11 +85,11 @@ else:
     body += head("FINAL SCORES") + block("".join(row(f"{SITE}/#{p['id']}", e(plain(p["final"]).replace("Final score ", "").rstrip(".")), "&rarr;") for p in rc))
     if H.get("moments"):
         lis = "".join(f'<tr><td style="padding:12px 0;border-bottom:1px solid #e3dccb;{F}font-size:18px;line-height:1.4">&#128293; {e(m["text"])}</td></tr>' for m in H["moments"][:3])
-        body += head("CRAZY MOMENTS") + block(lis) + f'<tr><td style="padding:12px 18px 0"><a href="{SITE}/#moments" style="{F}font-weight:bold;font-size:18px;color:#a06a10">Watch all {len(H["moments"])} with video &rarr;</a></td></tr>'
+        body += head("CRAZY MOMENTS") + block(lis) + f'<tr><td style="padding:12px 18px 0"><a href="{SITE}/#moments" style="{F}font-weight:bold;font-size:18px;color:#14331f">Watch all {len(H["moments"])} with video &rarr;</a></td></tr>'
     if H.get("potw"):
-        rws = "".join(row(f"{SITE}/#players", f'<span style="font-size:13px;color:#5e675f;letter-spacing:1px">{"CFB" if w["sport"] == "college" else w["sport"].upper()}</span><br>{e(w["name"])}<br><span style="font-size:16px;color:#1e4a34">{e(w["line"])}</span>') for w in H["potw"])
+        rws = "".join(row(f"{SITE}/#players", f'<span style="font-size:13px;color:#3c463f;letter-spacing:1px">{"CFB" if w["sport"] == "college" else w["sport"].upper()}</span><br>{e(w["name"])}<br><span style="font-size:16px;color:#1e4a34">{e(w["line"])}</span>') for w in H["potw"])
         body += head("PLAYERS OF THE WEEK") + block(rws)
-    body += f'<tr><td style="padding:18px 18px 0;{F}font-size:18px;line-height:1.45;color:#3c463f">&#128202; <b>Player and team stats are updated.</b> <a href="{SITE}/#teams" style="color:#a06a10;font-weight:bold">Team ranks</a> &middot; <a href="{SITE}/#players" style="color:#a06a10;font-weight:bold">Player lookup</a></td></tr>'
+    body += f'<tr><td style="padding:18px 18px 0;{F}font-size:18px;line-height:1.45;color:#3c463f">&#128202; <b>Player and team stats are updated.</b> <a href="{SITE}/#teams" style="color:#14331f;font-weight:bold">Team ranks</a> &middot; <a href="{SITE}/#players" style="color:#14331f;font-weight:bold">Player lookup</a></td></tr>'
     subject = f"All the weekend's recaps are out ({today.strftime('%b')}. {today.day})"
     content = shell("Every recap is up, plus the craziest moments of the week.", "MONDAY &middot; RECAP DAY",
                     "All the weekend's recaps are out",
