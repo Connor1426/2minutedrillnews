@@ -64,7 +64,7 @@ if kind == "saturday":
     subject = f"This weekend's previews are out ({today.strftime('%b')}. {today.day})"
     content = shell("Every college and NFL preview for this weekend is up.", "SATURDAY &middot; PREVIEW DAY",
                     "This weekend's previews are out",
-                    "Every college game and every NFL game I'm watching this weekend is previewed, with the key stats, injuries and who I think wins.",
+                    "Every college game and every NFL game I'm watching this weekend is previewed, with the key stats, injuries and the storylines to watch.",
                     body, "Read every preview", SITE)
 else:
     # recaps for games from last Thursday through Sunday
