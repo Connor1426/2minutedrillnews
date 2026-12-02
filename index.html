@@ -42,6 +42,14 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .field{position:relative;aspect-ratio:16/9;width:100%;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .field svg{position:absolute;inset:0;width:100%;height:100%}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:6px;font-weight:700;font-size:19px;text-decoration:none;background:var(--pylon);color:#1a1200;border:0;cursor:pointer}
+.signup{padding-inline:clamp(16px,4vw,40px);background:var(--turf2);color:var(--chalk);border-bottom:4px solid var(--pylon)}
+.signup .wrap{display:grid;gap:10px;padding-block:22px}
+.signup h2{margin:0;color:var(--chalk)}
+.signup p{margin:0;color:#d7d0bf;font-size:18px}
+.signup form{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.signup input{flex:1 1 220px;min-height:50px;padding:10px 14px;border-radius:8px;border:2px solid var(--pylon);font-size:19px;background:#fff;color:#1b2620}
+.signup .btn{min-height:50px;flex:0 0 auto}
+.signup .done{font-weight:700;color:var(--pylon)}
 .btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 /* moments */
@@ -407,10 +415,21 @@ function momentsSection(H, isNow, picker) {
     <ul class="mlist">${MOMENTS.map(m => `<li><span><span class="chip ${m.sport}">${SPORT[m.sport]}</span></span><div class="mtext"><a href="#${m.id}">${esc(m.text)}</a>${vid(m.video)}</div></li>`).join('')}</ul>
   </div></section>`;
 }
+function signup() {
+  return `<section class="signup"><div class="wrap">
+    <h2>📬 Get it in your inbox</h2>
+    <p>Saturday morning when the previews drop, Monday morning when the recaps and crazy moments are up. Just your email, no password.</p>
+    <form class="sform" action="https://buttondown.com/api/emails/embed-subscribe/2minutedrill" method="post" target="_blank">
+      <input type="email" name="email" required placeholder="you@email.com" aria-label="Your email" autocomplete="email">
+      <input type="hidden" name="embed" value="1">
+      <button class="btn" type="submit">Sign me up</button>
+    </form>
+  </div></section>`;
+}
 function momentsPage() {
   const H = HIGHLIGHTS[state.hw] || HIGHLIGHTS[0] || {moments:[], potw:[], label:''};
   const tabs = `<div class="wtabs" role="tablist" aria-label="Pick a week">${HIGHLIGHTS.map((w, i) => `<button type="button" role="tab" data-mw="${i}" aria-selected="${i === state.hw}">${i === 0 ? 'This week' : esc(w.label.replace(/^Week of /, ''))}<small>${esc(w.label)}</small></button>`).join('')}</div>`;
-  return momentsSection(H, state.hw === 0, tabs);
+  return momentsSection(H, state.hw === 0, tabs) + signup();
 }
 function home() {
   const latest = DATA.slice(0, 6);
@@ -433,6 +452,7 @@ function home() {
     </div>
     ${field}
   </div></section>
+  ${signup()}
   ${gameOfWeek(H)}
   <section class="band sec"><div class="wrap">
     <h2>Players of the week</h2>
@@ -841,6 +861,7 @@ function route() {
 }
 
 app.addEventListener('submit', e => {
+  if (e.target.classList.contains('sform')) { const f = e.target; setTimeout(() => { f.outerHTML = '<p class="done">You\'re in! Check your email to confirm your sign-up.</p>'; }, 300); return; }
   e.preventDefault();
   if (e.target.id === 'hform') { state.player = document.getElementById('hq').value; location.hash = 'players'; }
   if (e.target.id === 'tform') { const v = document.getElementById('tteam').value.trim().toLowerCase(); const m = LG().find(x => x.team.toLowerCase() === v || x.abbr.toLowerCase() === v) || LG().find(x => (x.team + ' ' + x.abbr).toLowerCase().includes(v)); state.tteam = m ? m.team : ''; const y = window.scrollY; app.innerHTML = teamsPage(); fillTeams(); window.scrollTo(0, y); return; }
