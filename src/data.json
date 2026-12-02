@@ -74,7 +74,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Auburn @ Alabama Saturday at 7:30. Can Golesh win his first Iron Bowl, or will Alabama keep its playoff hopes alive?"
+  "hook": "Auburn @ Alabama Saturday at 7:30. Can Golesh win his first Iron Bowl, or will Alabama keep its playoff hopes alive?",
+  "pick": "Alabama",
+  "time": "7:30",
+  "tv": "ABC"
  },
  {
   "week": "Week 13",
@@ -93,7 +96,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Washington @ Oregon Saturday night. Can the Ducks punch their ticket to the Big Ten title game, or will the Huskies ruin their season?"
+  "hook": "Washington @ Oregon Saturday night. Can the Ducks punch their ticket to the Big Ten title game, or will the Huskies ruin their season?",
+  "pick": "Oregon",
+  "time": "",
+  "tv": ""
  },
  {
   "week": "Week of Nov. 29",
@@ -112,7 +118,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Lakers @ Grizzlies - can Luka keep his MVP case going or will Memphis win 4 straight?"
+  "hook": "Lakers @ Grizzlies - can Luka keep his MVP case going or will Memphis win 4 straight?",
+  "pick": "Lakers",
+  "time": "4:00",
+  "tv": ""
  },
  {
   "week": "Week of Nov. 29",
@@ -131,7 +140,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Celtics @ Spurs - can Boston finally win a close game or will Wemby and the Spurs keep rolling?"
+  "hook": "Celtics @ Spurs - can Boston finally win a close game or will Wemby and the Spurs keep rolling?",
+  "pick": "Spurs",
+  "time": "4:00",
+  "tv": "NBA TV"
  },
  {
   "week": "Week 12",
@@ -242,7 +254,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "LSU @ Tennessee Saturday at 3:30. Can Kiffin finally win a big road game, or will Neyland and Bishop send him home with another loss?"
+  "hook": "LSU @ Tennessee Saturday at 3:30. Can Kiffin finally win a big road game, or will Neyland and Bishop send him home with another loss?",
+  "pick": "Tennessee",
+  "time": "3:30",
+  "tv": "ABC"
  },
  {
   "week": "Week 12",
@@ -319,7 +334,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Black Friday Broncos @ Steelers. Can Rudolph save the Steelers season, or will the Broncos make it 7 straight?"
+  "hook": "Black Friday Broncos @ Steelers. Can Rudolph save the Steelers season, or will the Broncos make it 7 straight?",
+  "pick": "Broncos",
+  "time": "3:00",
+  "tv": "Prime Video"
  },
  {
   "week": "Week 12",
@@ -338,7 +356,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Saints @ Bengals Sunday at 1:00. Can the Bengals bounce back from Monday night, or will the rested Saints pull off the upset?"
+  "hook": "Saints @ Bengals Sunday at 1:00. Can the Bengals bounce back from Monday night, or will the rested Saints pull off the upset?",
+  "pick": "Bengals",
+  "time": "1:00",
+  "tv": "CBS"
  },
  {
   "week": "Week 12",
@@ -357,7 +378,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Ravens @ Texans Sunday at 1:00. Can the Ravens end their 6 game losing streak, or will the Texans keep climbing?"
+  "hook": "Ravens @ Texans Sunday at 1:00. Can the Ravens end their 6 game losing streak, or will the Texans keep climbing?",
+  "pick": "Texans",
+  "time": "1:00",
+  "tv": "CBS"
  },
  {
   "week": "Week 12",
@@ -376,7 +400,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Giants @ Colts Sunday at 1:00. Can the Giants keep rolling, or will Richardson give the Colts a spark?"
+  "hook": "Giants @ Colts Sunday at 1:00. Can the Giants keep rolling, or will Richardson give the Colts a spark?",
+  "pick": "Giants",
+  "time": "1:00",
+  "tv": "FOX"
  },
  {
   "week": "Week 12",
@@ -395,7 +422,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Jets @ Dolphins Sunday at 1:00. Can the Jets get revenge and win 2 straight, or will McCord finally get his first touchdown?"
+  "hook": "Jets @ Dolphins Sunday at 1:00. Can the Jets get revenge and win 2 straight, or will McCord finally get his first touchdown?",
+  "pick": "Jets",
+  "time": "1:00",
+  "tv": "CBS"
  },
  {
   "week": "Week 12",
@@ -414,7 +444,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Falcons @ Vikings Sunday at 1:00. Will Cousins get his revenge, or can Penix and Bijan pull off the upset?"
+  "hook": "Falcons @ Vikings Sunday at 1:00. Will Cousins get his revenge, or can Penix and Bijan pull off the upset?",
+  "pick": "Vikings",
+  "time": "1:00",
+  "tv": "FOX"
  },
  {
   "week": "Week 12",
@@ -433,7 +466,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Titans @ Jaguars Sunday at 1:00. Will the Jaguars bounce back in a big way, or can the Titans finally keep a game close?"
+  "hook": "Titans @ Jaguars Sunday at 1:00. Will the Jaguars bounce back in a big way, or can the Titans finally keep a game close?",
+  "pick": "Jaguars",
+  "time": "1:00",
+  "tv": "FOX"
  },
  {
   "week": "Week 12",
@@ -452,7 +488,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Patriots @ Chargers Sunday at 4:05. Can DeVito get the Patriots back on track, or will the Chargers finally get win number 2?"
+  "hook": "Patriots @ Chargers Sunday at 4:05. Can DeVito get the Patriots back on track, or will the Chargers finally get win number 2?",
+  "pick": "Patriots",
+  "time": "4:05",
+  "tv": "CBS"
  },
  {
   "week": "Week 12",
@@ -471,7 +510,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Commanders @ Cardinals Sunday at 4:25. Can Washington make it 3 straight, or will the Cardinals finally find some offense?"
+  "hook": "Commanders @ Cardinals Sunday at 4:25. Can Washington make it 3 straight, or will the Cardinals finally find some offense?",
+  "pick": "Commanders",
+  "time": "4:25",
+  "tv": "FOX"
  },
  {
   "week": "Week 12",
@@ -490,7 +532,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Seahawks @ 49ers Sunday at 4:25. Will the Niners pull away in the NFC West, or can Seattle get revenge?"
+  "hook": "Seahawks @ 49ers Sunday at 4:25. Will the Niners pull away in the NFC West, or can Seattle get revenge?",
+  "pick": "49ers",
+  "time": "4:25",
+  "tv": "FOX"
  },
  {
   "week": "Week 12",
@@ -509,7 +554,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Raiders @ Browns Sunday Night Football. Can Mendoza get his first career win in primetime, or will Watson pull off another 4th quarter comeback?"
+  "hook": "Raiders @ Browns Sunday Night Football. Can Mendoza get his first career win in primetime, or will Watson pull off another 4th quarter comeback?",
+  "pick": "Browns",
+  "time": "8:20",
+  "tv": "NBC"
  },
  {
   "week": "Week 12",
@@ -756,7 +804,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "MNF Panthers @ Bucs - can Carolina stop the run and take control of the NFC South, or will Bucky and the Bucs run all over them again?"
+  "hook": "MNF Panthers @ Bucs - can Carolina stop the run and take control of the NFC South, or will Bucky and the Bucs run all over them again?",
+  "pick": "Panthers",
+  "time": "8:15",
+  "tv": "ESPN"
  },
  {
   "week": "Week of Nov. 29",
@@ -775,7 +826,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Nuggets @ Pistons - can Murray and Jokic win in Detroit or will the Pistons defense shut them down again?"
+  "hook": "Nuggets @ Pistons - can Murray and Jokic win in Detroit or will the Pistons defense shut them down again?",
+  "pick": "Nuggets",
+  "time": "7:00",
+  "tv": ""
  },
  {
   "week": "Week of Nov. 29",
@@ -794,7 +848,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Celtics @ Mavericks - can Boston finally get a spark or will Flagg and the Mavs make it 6 straight?"
+  "hook": "Celtics @ Mavericks - can Boston finally get a spark or will Flagg and the Mavs make it 6 straight?",
+  "pick": "Mavericks",
+  "time": "8:00",
+  "tv": ""
  },
  {
   "week": "Week 12",
@@ -930,7 +987,10 @@
   "final": "",
   "next": "",
   "hook": "Grizzlies @ 76ers - can LeBron and Embiid get Philly back on track or will Memphis keep winning on the road?",
-  "week": "Week of Nov. 29"
+  "week": "Week of Nov. 29",
+  "pick": "76ers",
+  "time": "7:00",
+  "tv": ""
  },
  {
   "id": "hawks-vs-heat-preview",
@@ -949,7 +1009,10 @@
   "final": "",
   "next": "",
   "hook": "Hawks @ Heat - can Atlanta make it 7 straight or will Giannis and the Heat beat them again?",
-  "week": "Week of Nov. 29"
+  "week": "Week of Nov. 29",
+  "pick": "Heat",
+  "time": "7:30",
+  "tv": ""
  },
  {
   "week": "Week of Nov. 29",
@@ -1054,7 +1117,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "TNF Chiefs @ Rams - can Mahomes bounce back from Buffalo, or will the Rams run their win streak to 6?"
+  "hook": "TNF Chiefs @ Rams - can Mahomes bounce back from Buffalo, or will the Rams run their win streak to 6?",
+  "pick": "Chiefs",
+  "time": "8:15",
+  "tv": "Prime Video"
  },
  {
   "id": "nuggets-vs-76ers-preview",
@@ -1073,7 +1139,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Nuggets @ 76ers - can Murray and Jokic stop the losing streak, or will Maxey keep Philly on top of the East?"
+  "hook": "Nuggets @ 76ers - can Murray and Jokic stop the losing streak, or will Maxey keep Philly on top of the East?",
+  "pick": "Nuggets",
+  "time": "7:00",
+  "tv": "NBA TV"
  },
  {
   "id": "grizzlies-vs-pistons-preview",
@@ -1092,7 +1161,10 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Grizzlies @ Pistons - can Memphis keep winning on the road on a back to back, or will Detroit keep winning without Cade?"
+  "hook": "Grizzlies @ Pistons - can Memphis keep winning on the road on a back to back, or will Detroit keep winning without Cade?",
+  "pick": "Pistons",
+  "time": "7:00",
+  "tv": ""
  },
  {
   "week": "Week of Nov. 29",
@@ -1172,6 +1244,9 @@
   "stats": [],
   "final": "",
   "next": "",
-  "hook": "Cavaliers @ Bulls - can Mitchell end the Cavs losing streak, or will the Bulls make it 5 straight?"
+  "hook": "Cavaliers @ Bulls - can Mitchell end the Cavs losing streak, or will the Bulls make it 5 straight?",
+  "pick": "Cavaliers",
+  "time": "8:00",
+  "tv": "NBA TV"
  }
 ]
