@@ -30,8 +30,8 @@ def shell(pre, kicker, title, intro, body, cta_text, cta_href):
     return f"""<table width="100%" cellpadding="0" cellspacing="0" style="background:#fbf8f1;{F}color:#1b2620"><tr><td align="center">
 <span style="display:none">{e(pre)}</span>
 <table width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#fbf8f1">
-<tr><td style="background:#14331f;padding:16px 18px;border-bottom:5px solid #e3a72f"><span style="{F}font-weight:bold;font-size:26px;color:#f5efe2">&#9201; 2 Minute Drill</span>
-<span style="{F}font-size:14px;color:#ffffff;white-space:nowrap">&nbsp;a <span style="background:#fff;color:#2f855a;font-style:italic;font-weight:900;padding:1px 7px;border-radius:3px">CSPN</span> show</span></td></tr>
+<tr><td style="background:#fbf8f1;padding:16px 18px;border-bottom:5px solid #e3a72f"><span style="{F}font-weight:bold;font-size:26px;color:#2f855a">&#9201; 2 Minute Drill</span>
+<span style="{F}font-size:14px;color:#3c463f;white-space:nowrap">&nbsp;a <span style="background:#2f855a;color:#ffffff;font-style:italic;font-weight:900;padding:1px 7px;border-radius:3px">CSPN</span> show</span></td></tr>
 <tr><td style="padding:20px 18px 6px"><div style="{F}font-weight:bold;font-size:13px;letter-spacing:2px;color:#2f855a">{kicker}</div><h1 style="margin:6px 0 8px;{F}font-weight:bold;font-size:32px;line-height:1.1;color:#1b2620">{title}</h1><p style="margin:0;{F}font-size:18px;line-height:1.45;color:#3c463f">{intro}</p></td></tr>
 {body}
 <tr><td style="padding:22px 18px 26px"><a href="{cta_href}" style="display:block;text-align:center;background:#e3a72f;color:#1a1200;{F}font-weight:bold;font-size:20px;text-decoration:none;padding:16px 10px;border-radius:10px">{cta_text}</a></td></tr>
