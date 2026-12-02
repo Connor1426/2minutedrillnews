@@ -273,6 +273,12 @@ footer .cspn{margin-inline-end:6px}
 .ttab tr.me td{background:#e3a72f33 !important}
 @media(max-width:560px){.tlead{grid-template-columns:1fr 1fr}.tlead div:last-child{grid-column:1/-1}.tpick .btn{flex:1}.tpick .search{flex:1 1 100%}}
 .tnote{color:var(--soft);font-size:14px;margin:10px 0 0}
+.wtabs{display:flex;gap:8px;overflow-x:auto;margin:6px 0 18px;padding-bottom:4px}
+.wtabs button{flex:none;display:grid;gap:2px;text-align:left;min-height:48px;padding:8px 14px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:800 18px "Barlow Condensed",sans-serif;cursor:pointer}
+.wtabs button small{font:600 12px "Source Sans 3",sans-serif;color:var(--soft)}
+.wtabs button[aria-selected=true]{background:var(--turf);border-color:var(--turf);color:#fff}
+.wtabs button[aria-selected=true] small{color:#d9e6dc}
+.pastlink{display:inline-block;margin:0 0 14px;font-weight:700;color:var(--goldtext)}
 </style>
 </head>
 <body>
@@ -402,12 +408,12 @@ function momentsSection(H, isNow, picker) {
 }
 function momentsPage() {
   const H = HIGHLIGHTS[state.hw] || HIGHLIGHTS[0] || {moments:[], potw:[], label:''};
-  const picker = HIGHLIGHTS.length > 1 ? `<label class="pastlbl">Past weeks <select id="hw" class="search">${HIGHLIGHTS.map((w, i) => `<option value="${i}"${i === state.hw ? ' selected' : ''}>${esc(w.label)}${w.title ? ' · ' + esc(w.title) : ''}</option>`).join('')}</select></label>` : '';
-  return momentsSection(H, state.hw === 0, picker);
+  const tabs = `<div class="wtabs" role="tablist" aria-label="Pick a week">${HIGHLIGHTS.map((w, i) => `<button type="button" role="tab" data-mw="${i}" aria-selected="${i === state.hw}">${i === 0 ? 'This week' : esc(w.label.replace(/^Week of /, ''))}<small>${esc(w.label)}</small></button>`).join('')}</div>`;
+  return momentsSection(H, state.hw === 0, tabs);
 }
 function home() {
   const latest = DATA.slice(0, 6);
-  const H = HIGHLIGHTS[state.hw] || HIGHLIGHTS[0] || {moments:[], potw:[], label:''};
+  const H = HIGHLIGHTS[0] || {moments:[], potw:[], label:''};
   const MOMENTS = H.moments, POTW = H.potw;
   const isNow = state.hw === 0;
   const picker = HIGHLIGHTS.length > 1 ? `<label class="pastlbl">Past weeks <select id="hw" class="search">${HIGHLIGHTS.map((w, i) => `<option value="${i}"${i === state.hw ? ' selected' : ''}>${esc(w.label)}${w.title ? ' · ' + esc(w.title) : ''}</option>`).join('')}</select></label>` : '';
@@ -439,7 +445,7 @@ function home() {
       <a href="#${w.link}">${esc(w.cta)}</a>
     </div>`).join('')}</div>
   </div></section>
-  ${momentsSection(H, isNow, picker)}
+  ${momentsSection(H, true, HIGHLIGHTS.length > 1 ? '<a class="pastlink" href="#moments">See past weeks\' moments →</a>' : '')}
   <section class="band sec"><div class="wrap">
     <h2>Look up a player</h2>
     <p class="sub">Pull every stat and moment for one guy across all the recaps.</p>
@@ -863,6 +869,10 @@ app.addEventListener('click', e => {
   try { localStorage.setItem('4i-kind', state.kind); } catch(err) {}
   document.querySelectorAll('[data-kind]').forEach(x => x.setAttribute('aria-pressed', x === b));
   fillList(location.hash.slice(1));
+});
+app.addEventListener('click', e => {
+  const mw = e.target.closest('[data-mw]'); if (!mw) return;
+  state.hw = +mw.dataset.mw || 0; app.innerHTML = momentsPage();
 });
 app.addEventListener('change', e => {
   if (e.target.id !== 'hw') return;
