@@ -1,0 +1,11 @@
+# Site source
+
+Everything that builds the site lives here. GitHub is the main copy.
+
+- data.json: every preview and recap
+- highlights.json: crazy moments, players of the week, game of the week (newest week first)
+- finals.json: extra final scores for the ticker
+- teams.json: team stats page (NFL, College Top 25, NBA)
+- template.html: the page design
+- build.py: `python3 src/build.py` writes src/index.html; copy it to the repo root index.html to publish
+- make_pdfs.py: `python3 src/make_pdfs.py pieces.txt outdir` makes Connor's PDFs

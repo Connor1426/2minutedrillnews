@@ -1,0 +1,134 @@
+[
+ {
+  "label": "Week of Dec. 1",
+  "title": "NFL Week 13",
+  "moments": [],
+  "potw": []
+ },
+ {
+  "label": "Week of Nov. 23",
+  "title": "Thanksgiving week",
+  "moments": [
+   {
+    "sport": "nfl",
+    "id": "eagles-vs-cowboys-recap",
+    "text": "The Eagles came back from 21 down on Thanksgiving and Jake Elliott drilled a 59 yarder with 2 seconds left to beat the Cowboys 39-38.",
+    "video": {
+     "url": "https://www.philadelphiaeagles.com/video/highlight-jake-the-make-delivers-a-59-yard-game-winning-field-goal-with-two-seconds-left",
+     "source": "PhiladelphiaEagles.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nfl",
+    "id": "bears-vs-lions-recap",
+    "text": "Caleb Williams hit Rome Odunze with 3 seconds left for the Bears' first lead of the whole game, winning 39-35 in Detroit.",
+    "video": {
+     "url": "https://www.chicagobears.com/video/can-t-miss-highlight-rome-odunze-makes-incredible-toe-tap-catch-in-corner-of-end-zone-for-game-winning-td",
+     "source": "ChicagoBears.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nfl",
+    "id": "chiefs-vs-bills-recap",
+    "text": "Butker missed a 46 yarder, then a rushed punt from the Chiefs goal line only made it to the 45, and Tyler Bass won it 13-10 from 57 in the rain.",
+    "video": {
+     "url": "https://www.nfl.com/videos/can-t-miss-play-game-winning-field-goal-tyler-bass-57-yard-kick-lifts-bills-to-13-10-victory-over-chiefs",
+     "source": "NFL.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nfl",
+    "id": "broncos-vs-steelers-recap",
+    "text": "Bo Nix handed the Steelers 14 points on a T.J. Watt fumble return and a Jalen Ramsey pick six as Denver got crushed 27-5 on Black Friday.",
+    "video": {
+     "url": "https://www.steelers.com/video/highlight-ramsey-s-pick-6",
+     "source": "Steelers.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nfl",
+    "id": "falcons-vs-vikings-recap",
+    "text": "Myles Price took the opening kickoff 99 yards to the house against the Falcons, making him the first Viking ever with a kick return, punt return and receiving touchdown in the same season.",
+    "video": {
+     "url": "https://www.vikings.com/video/myles-price-99-yard-kickoff-return-touchdown-2026",
+     "source": "Vikings.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "college",
+    "id": "auburn-vs-alabama-recap",
+    "text": "Unranked Auburn walked into Tuscaloosa as a 14.5 point underdog and beat No. 6 Alabama 30-23, its first win there since 2010.",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=ISIuQbfqmO8",
+     "source": "ESPN",
+     "kind": "game"
+    }
+   },
+   {
+    "sport": "college",
+    "id": "washington-vs-oregon-recap",
+    "text": "Oregon's tight end threw a TD on 4th and 1 to tie it, then the Ducks missed the extra point and got a field goal blocked before losing in double overtime.",
+    "video": {
+     "url": "https://www.nbcsports.com/watch/college-football/kendre-harrison-touchdown-ties-it-for-ducks-with-minute-left",
+     "source": "NBC Sports",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "college",
+    "id": "lsu-vs-tennessee-recap",
+    "text": "Tennessee fans threw golf balls and mustard at Lane Kiffin's LSU team again, and LSU walked out to midfield while the game was stopped.",
+    "video": {
+     "url": "https://bleacherreport.com/articles/25536204-lsu-vs-tennessee-briefly-stopped-after-fans-throw-golf-balls-mustard-bottles-field-video",
+     "source": "Bleacher Report",
+     "kind": "play"
+    }
+   }
+  ],
+  "potw": [
+   {
+    "sport": "nfl",
+    "name": "DeVonta Smith",
+    "team": "Eagles WR \u00b7 vs. Cowboys",
+    "line": "11 catches, 200 yards, 2 TDs",
+    "link": "eagles-vs-cowboys-recap",
+    "cta": "Read the Eagles recap",
+    "why": "Smith had the best game of his career on Thanksgiving, and with Goedert out he was basically the whole passing game in the biggest comeback in Thanksgiving history."
+   },
+   {
+    "sport": "college",
+    "name": "Byrum Brown",
+    "team": "Auburn QB \u00b7 at No. 6 Alabama",
+    "line": "127 rush yds, 2 TDs, 134 pass yds, 1 TD",
+    "link": "auburn-vs-alabama-recap",
+    "cta": "Read the Iron Bowl recap",
+    "why": "Brown carried Auburn to its first win in Tuscaloosa since 2010, and Alabama just could not bring him down all night."
+   },
+   {
+    "sport": "nba",
+    "name": "Victor Wembanyama",
+    "team": "Spurs C \u00b7 vs. Celtics",
+    "line": "40 pts, 10 reb, 7 blk",
+    "link": "celtics-vs-spurs-recap",
+    "cta": "Read the Spurs recap",
+    "why": "Wemby put up 40 and 7 blocks against the Celtics and moved into the top 3 in Spurs history in blocks, and the Spurs are now the best team in the league."
+   }
+  ],
+  "gotw": {
+   "sport": "nfl",
+   "id": "eagles-vs-cowboys-recap",
+   "headline": "Eagles 39, Cowboys 38",
+   "why": "Down 31-10 in the 3rd quarter with Saquon, DeJean and Goedert all hurt, the Birds came all the way back on a blocked punt TD, a Joe Milton bomb show and a 59 yard Jake Elliott kick with 2 seconds left, the biggest comeback in Thanksgiving Day history.",
+   "video": {
+    "url": "https://www.philadelphiaeagles.com/video/game-highlights-eagles-39-cowboys-38-thanksgiving-2026-nfl-week-12",
+    "source": "PhiladelphiaEagles.com",
+    "kind": "game"
+   }
+  }
+ }
+]
