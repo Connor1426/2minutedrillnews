@@ -23,32 +23,34 @@ DATA, HL = blob("data"), blob("highlights")
 e = html.escape
 plain = lambda s: re.sub(r"\*\*", "", s or "")
 
+F = "font-family:Arial,Helvetica,sans-serif;"
+
 def shell(pre, kicker, title, intro, body, cta_text, cta_href):
-    return f"""<table width="100%" cellpadding="0" cellspacing="0" style="background:#e9e4d8;padding:24px 0;font-family:Arial,Helvetica,sans-serif;color:#1b2620"><tr><td align="center">
+    # phone first: fills the screen, no fixed width, big text
+    return f"""<table width="100%" cellpadding="0" cellspacing="0" style="background:#fbf8f1;{F}color:#1b2620"><tr><td align="center">
 <span style="display:none">{e(pre)}</span>
-<table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#fbf8f1;border-radius:10px;overflow:hidden">
-<tr><td style="background:#14331f;padding:22px 28px;border-bottom:4px solid #e3a72f"><div style="font:bold 28px Arial;color:#f5efe2">&#9201; 2 Minute Drill</div>
-<div style="margin-top:6px;font:13px Arial;color:#cfc8b6">a <span style="background:#fff;color:#1e4a34;font:italic 900 14px Arial;padding:2px 8px;border-radius:3px;border-bottom:3px solid #e3a72f">CSPN</span> show</div></td></tr>
-<tr><td style="background:#0a0d0b;padding:8px 28px;font:bold 12px 'Courier New',monospace;letter-spacing:2px;color:#e3a72f">{kicker}</td></tr>
-<tr><td style="padding:28px 28px 8px"><h1 style="margin:0 0 10px;font:bold 30px Arial;line-height:1.15;color:#1b2620">{title}</h1><p style="margin:0;font:16px/1.5 Arial;color:#3c463f">{intro}</p></td></tr>
+<table width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#fbf8f1">
+<tr><td style="background:#14331f;padding:16px 18px;border-bottom:5px solid #e3a72f"><span style="{F}font-weight:bold;font-size:26px;color:#f5efe2">&#9201; 2 Minute Drill</span>
+<span style="{F}font-size:14px;color:#cfc8b6;white-space:nowrap">&nbsp;a <span style="background:#fff;color:#1e4a34;font-style:italic;font-weight:900;padding:1px 7px;border-radius:3px">CSPN</span> show</span></td></tr>
+<tr><td style="padding:20px 18px 6px"><div style="{F}font-weight:bold;font-size:13px;letter-spacing:2px;color:#a06a10">{kicker}</div><h1 style="margin:6px 0 8px;{F}font-weight:bold;font-size:32px;line-height:1.1;color:#1b2620">{title}</h1><p style="margin:0;{F}font-size:18px;line-height:1.45;color:#3c463f">{intro}</p></td></tr>
 {body}
-<tr><td align="center" style="padding:10px 28px 30px"><a href="{cta_href}" style="display:inline-block;background:#e3a72f;color:#1a1200;font:bold 17px Arial;text-decoration:none;padding:14px 28px;border-radius:8px">{cta_text}</a></td></tr>
-<tr><td style="background:#14331f;padding:18px 28px;font:12px/1.6 Arial;color:#cfc8b6">You're getting this because you signed up at 2minutedrillnews.com. By Connor Stern.</td></tr>
+<tr><td style="padding:22px 18px 26px"><a href="{cta_href}" style="display:block;text-align:center;background:#e3a72f;color:#1a1200;{F}font-weight:bold;font-size:20px;text-decoration:none;padding:16px 10px;border-radius:10px">{cta_text}</a></td></tr>
+<tr><td style="background:#14331f;padding:16px 18px;{F}font-size:13px;line-height:1.5;color:#cfc8b6">You're getting this because you signed up at 2minutedrillnews.com. By Connor Stern.</td></tr>
 </table></td></tr></table>"""
 
 def head(label):
-    return f'<tr><td style="padding:18px 28px 4px"><div style="font:bold 13px Arial;letter-spacing:1.5px;color:#1e4a34;border-bottom:2px solid #1e4a34;padding-bottom:6px">{label}</div></td></tr>'
+    return f'<tr><td style="padding:20px 18px 2px"><div style="{F}font-weight:bold;font-size:15px;letter-spacing:1.5px;color:#1e4a34;border-bottom:3px solid #1e4a34;padding-bottom:6px">{label}</div></td></tr>'
 
 def short_title(p):
     return p["title"].split(": ", 1)[-1].replace(" Preview", "").replace(" Recap", "")
 
-def prow(p):
-    h = plain(p.get("hook", ""))
-    sub = h.split(" - ", 1)[-1] if " - " in h else (h.split(". ", 1)[-1] if ". " in h else h)
-    return (f'<table width="100%" cellpadding="0" cellspacing="0" style="border-bottom:1px solid #e3dccb"><tr><td style="padding:11px 0">'
-            f'<a href="{SITE}/#{p["id"]}" style="font:bold 16px Arial;color:#1b2620;text-decoration:none">{e(short_title(p))}</a>'
-            f'<div style="font:13px/1.4 Arial;color:#5e675f;margin-top:3px">{e(sub)}</div></td>'
-            f'<td align="right" style="padding-left:10px;font:bold 13px Arial;color:#a06a10;white-space:nowrap"><a href="{SITE}/#{p["id"]}" style="color:#a06a10;text-decoration:none">Read &rarr;</a></td></tr></table>')
+def row(href, left, right=""):
+    r = f'<td align="right" style="{F}font-weight:bold;font-size:17px;color:#a06a10;white-space:nowrap;padding-left:8px">{right}</td>' if right else ""
+    return (f'<tr><td style="padding:13px 0;border-bottom:1px solid #e3dccb"><table width="100%" cellpadding="0" cellspacing="0"><tr>'
+            f'<td><a href="{href}" style="{F}font-weight:bold;font-size:19px;line-height:1.3;color:#1b2620;text-decoration:none">{left}</a></td>{r}</tr></table></td></tr>')
+
+def block(rows):
+    return f'<tr><td style="padding:0 18px"><table width="100%" cellpadding="0" cellspacing="0">{rows}</table></td></tr>'
 
 if kind == "saturday":
     # previews for games from this Saturday through Monday
@@ -60,11 +62,11 @@ if kind == "saturday":
     for sp, name in (("college", "COLLEGE FOOTBALL"), ("nfl", "NFL")):
         L = sorted([p for p in pv if p["sport"] == sp], key=lambda p: p["date"])
         if L:
-            body += head(f"{name} &middot; {len(L)} PREVIEW{'S' if len(L) > 1 else ''}") + '<tr><td style="padding:0 28px">' + "".join(prow(p) for p in L) + "</td></tr>"
+            body += head(f"{name} &middot; {len(L)} PREVIEW{'S' if len(L) > 1 else ''}") + block("".join(row(f"{SITE}/#{p['id']}", e(short_title(p)), "Read &rarr;") for p in L))
     subject = f"This weekend's previews are out ({today.strftime('%b')}. {today.day})"
     content = shell("Every college and NFL preview for this weekend is up.", "SATURDAY &middot; PREVIEW DAY",
                     "This weekend's previews are out",
-                    "Every college game and every NFL game I'm watching this weekend is previewed, with the key stats, injuries and the storylines to watch.",
+                    "Every college and NFL game I'm watching this weekend, with the key stats, injuries and storylines. Tap a game to read it.",
                     body, "Read every preview", SITE)
 else:
     # recaps for games from last Thursday through Sunday
@@ -77,24 +79,21 @@ else:
     body = ""
     g = H.get("gotw")
     if g:
-        body += (f'<tr><td style="padding:18px 28px 0"><table width="100%" cellpadding="0" cellspacing="0" style="background:#14331f;border-radius:10px"><tr><td style="padding:18px 20px;color:#f5efe2">'
-                 f'<div style="font:bold 12px \'Courier New\',monospace;letter-spacing:2px;color:#e3a72f">GAME OF THE WEEK</div><div style="font:bold 24px Arial;margin:6px 0">{e(g["headline"])}</div>'
-                 f'<div style="font:14px/1.5 Arial;color:#d7d0bf">{e(g["why"])}</div></td></tr></table></td></tr>')
-    rows = "".join(f'<tr><td style="padding:7px 0;border-bottom:1px solid #e3dccb;font:14px Arial"><a href="{SITE}/#{p["id"]}" style="color:#1b2620;text-decoration:none">{e(short_title(p))}</a></td>'
-                   f'<td align="right" style="padding:7px 0;border-bottom:1px solid #e3dccb;font:bold 14px \'Courier New\',monospace;white-space:nowrap">{e(plain(p["final"]).replace("Final score ", "").rstrip("."))}</td></tr>' for p in rc)
-    body += head(f"{len(rc)} NEW RECAPS &middot; FINAL SCORES") + f'<tr><td style="padding:0 28px"><table width="100%" cellpadding="0" cellspacing="0">{rows}</table></td></tr>'
+        body += (f'<tr><td style="padding:16px 18px 0"><a href="{SITE}/#{g["id"]}" style="text-decoration:none;display:block;background:#14331f;border-radius:12px;padding:16px 16px">'
+                 f'<div style="{F}font-weight:bold;font-size:13px;letter-spacing:2px;color:#e3a72f">GAME OF THE WEEK</div><div style="{F}font-weight:bold;font-size:28px;color:#f5efe2;margin:6px 0 4px">{e(g["headline"])}</div>'
+                 f'<div style="{F}font-weight:bold;font-size:16px;color:#e3a72f">Read the recap &rarr;</div></a></td></tr>')
+    body += head("FINAL SCORES") + block("".join(row(f"{SITE}/#{p['id']}", e(plain(p["final"]).replace("Final score ", "").rstrip(".")), "&rarr;") for p in rc))
     if H["moments"]:
-        lis = "".join(f'<li style="margin:0 0 10px;font:15px/1.45 Arial">{e(m["text"])}</li>' for m in H["moments"][:3])
-        body += head("CRAZY MOMENTS TAB IS UPDATED") + f'<tr><td style="padding:10px 28px 0"><ul style="margin:0;padding-left:20px">{lis}</ul><a href="{SITE}/#moments" style="font:bold 14px Arial;color:#a06a10">See all {len(H["moments"])} moments with video &rarr;</a></td></tr>'
+        lis = "".join(f'<tr><td style="padding:12px 0;border-bottom:1px solid #e3dccb;{F}font-size:18px;line-height:1.4">&#128293; {e(m["text"])}</td></tr>' for m in H["moments"][:3])
+        body += head("CRAZY MOMENTS") + block(lis) + f'<tr><td style="padding:12px 18px 0"><a href="{SITE}/#moments" style="{F}font-weight:bold;font-size:18px;color:#a06a10">Watch all {len(H["moments"])} with video &rarr;</a></td></tr>'
     if H.get("potw"):
-        tds = "".join(f'<td width="33%" valign="top" style="padding:12px;background:#f2ece0;border-top:4px solid #e3a72f"><div style="font:bold 11px Arial;color:#5e675f">{"CFB" if w["sport"] == "college" else w["sport"].upper()}</div>'
-                      f'<div style="font:bold 17px Arial;margin:4px 0">{e(w["name"])}</div><div style="font:bold 13px Arial;color:#1e4a34">{e(w["line"])}</div></td><td width="8"></td>' for w in H["potw"])
-        body += head("PLAYERS OF THE WEEK") + f'<tr><td style="padding:10px 28px 0"><table width="100%" cellpadding="0" cellspacing="0"><tr>{tds}</tr></table></td></tr>'
-    body += f'<tr><td style="padding:16px 28px 0;font:15px/1.5 Arial;color:#3c463f">&#128202; <b>Player and team stats are updated too.</b> <a href="{SITE}/#teams" style="color:#a06a10">See where your team ranks</a> or <a href="{SITE}/#players" style="color:#a06a10">look up any player</a>.</td></tr>'
+        rws = "".join(row(f"{SITE}/#players", f'<span style="font-size:13px;color:#5e675f;letter-spacing:1px">{"CFB" if w["sport"] == "college" else w["sport"].upper()}</span><br>{e(w["name"])}<br><span style="font-size:16px;color:#1e4a34">{e(w["line"])}</span>') for w in H["potw"])
+        body += head("PLAYERS OF THE WEEK") + block(rws)
+    body += f'<tr><td style="padding:18px 18px 0;{F}font-size:18px;line-height:1.45;color:#3c463f">&#128202; <b>Player and team stats are updated.</b> <a href="{SITE}/#teams" style="color:#a06a10;font-weight:bold">Team ranks</a> &middot; <a href="{SITE}/#players" style="color:#a06a10;font-weight:bold">Player lookup</a></td></tr>'
     subject = f"All the weekend's recaps are out ({today.strftime('%b')}. {today.day})"
     content = shell("Every recap is up, plus the craziest moments of the week.", "MONDAY &middot; RECAP DAY",
                     "All the weekend's recaps are out",
-                    "Every college and NFL game I previewed is recapped. Here are the final scores, the game of the week and the craziest moments.",
+                    "Every college and NFL game I previewed is recapped. Tap a score to read it.",
                     body, "Read every recap", SITE)
 
 os.makedirs(os.path.join(ROOT, "feeds"), exist_ok=True)
