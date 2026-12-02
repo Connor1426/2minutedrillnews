@@ -130,7 +130,7 @@ mark{background:#f3dc9f;color:#1a1200;border-radius:3px;padding:0 2px}
 .vsrc{font-size:14px;color:var(--soft)}
 footer{background:var(--turf2);color:#cfc8b6;text-align:center;font-size:15px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mlist li{grid-template-columns:minmax(0,1fr);gap:6px}nav{margin-inline-start:0}}
-@media(max-width:560px){.bar{gap:6px 10px;padding-block:8px}nav{width:100%;flex-wrap:nowrap;justify-content:space-between;gap:2px}.navlink{font-size:16px;padding:8px 9px}}
+@media(max-width:560px){.bar{gap:6px 10px;padding-block:8px}nav{width:100%;display:grid!important;grid-template-columns:repeat(4,1fr);gap:2px}.navlink{font-size:16px;padding:6px 4px;justify-content:center;min-height:40px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.blink{animation:none!important}}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:.15}}
 .blink{animation:blink 1s steps(1) infinite}
@@ -287,6 +287,7 @@ footer .cspn{margin-inline-end:6px}
       <a class="navlink" href="#nfl">NFL</a>
       <a class="navlink" href="#college">College</a>
       <a class="navlink" href="#nba">NBA</a>
+      <a class="navlink" href="#moments">Moments</a>
       <a class="navlink" href="#teams">Teams</a>
       <a class="navlink" href="#players">Players</a>
     </nav>
@@ -390,6 +391,20 @@ const field = `<div class="field" role="img" aria-label="A stadium scoreboard sh
   <text x="320" y="310" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="18" fill="#ff3b30" letter-spacing="4">TWO MINUTE WARNING</text>
 </svg></div>`;
 
+function momentsSection(H, isNow, picker) {
+  const MOMENTS = H.moments;
+  return `<section class="band moments"><div class="wrap">
+    <h2>Crazy moments of the week</h2>
+    <p class="sub">${esc(H.label)}${H.title ? ' · ' + esc(H.title) : ''}${isNow ? '' : ' (past week)'}. One sentence each, tap one to read the full recap.</p>
+    ${picker}
+    <ul class="mlist">${MOMENTS.map(m => `<li><span><span class="chip ${m.sport}">${SPORT[m.sport]}</span></span><div class="mtext"><a href="#${m.id}">${esc(m.text)}</a>${vid(m.video)}</div></li>`).join('')}</ul>
+  </div></section>`;
+}
+function momentsPage() {
+  const H = HIGHLIGHTS[state.hw] || HIGHLIGHTS[0] || {moments:[], potw:[], label:''};
+  const picker = HIGHLIGHTS.length > 1 ? `<label class="pastlbl">Past weeks <select id="hw" class="search">${HIGHLIGHTS.map((w, i) => `<option value="${i}"${i === state.hw ? ' selected' : ''}>${esc(w.label)}${w.title ? ' · ' + esc(w.title) : ''}</option>`).join('')}</select></label>` : '';
+  return momentsSection(H, state.hw === 0, picker);
+}
 function home() {
   const latest = DATA.slice(0, 6);
   const H = HIGHLIGHTS[state.hw] || HIGHLIGHTS[0] || {moments:[], potw:[], label:''};
@@ -412,12 +427,6 @@ function home() {
     ${field}
   </div></section>
   ${gameOfWeek(H)}
-  <section class="band moments"><div class="wrap">
-    <h2>Crazy moments of the week</h2>
-    <p class="sub">${esc(H.label)}${H.title ? ' · ' + esc(H.title) : ''}${isNow ? '' : ' (past week)'}. One sentence each, tap one to read the full recap.</p>
-    ${picker}
-    <ul class="mlist">${MOMENTS.map(m => `<li><span><span class="chip ${m.sport}">${SPORT[m.sport]}</span></span><div class="mtext"><a href="#${m.id}">${esc(m.text)}</a>${vid(m.video)}</div></li>`).join('')}</ul>
-  </div></section>
   <section class="band sec"><div class="wrap">
     <h2>Players of the week</h2>
     <p class="sub">One guy from each sport who stood out the most, ${esc(H.label)}.</p>
@@ -430,6 +439,7 @@ function home() {
       <a href="#${w.link}">${esc(w.cta)}</a>
     </div>`).join('')}</div>
   </div></section>
+  ${momentsSection(H, isNow, picker)}
   <section class="band sec"><div class="wrap">
     <h2>Look up a player</h2>
     <p class="sub">Pull every stat and moment for one guy across all the recaps.</p>
@@ -801,6 +811,10 @@ function article(p) {
 
 function route() {
   const h = location.hash.slice(1) || 'home';
+  if (h === 'moments') {
+    document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#moments' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    app.innerHTML = momentsPage(); document.title = 'Crazy moments · 2 Minute Drill'; window.scrollTo(0, 0); return;
+  }
   if (h === 'teams') {
     document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#teams' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
     app.innerHTML = teamsPage(); fillTeams(); document.title = 'Team stats · 2 Minute Drill'; window.scrollTo(0, 0); return;
@@ -853,7 +867,7 @@ app.addEventListener('click', e => {
 app.addEventListener('change', e => {
   if (e.target.id !== 'hw') return;
   state.hw = +e.target.value || 0;
-  const y = window.scrollY; app.innerHTML = home(); window.scrollTo(0, y);
+  const y = window.scrollY; app.innerHTML = location.hash === '#moments' ? momentsPage() : home(); window.scrollTo(0, y);
 });
 app.addEventListener('input', e => {
   if (e.target.id === 'gq') { state.gq = e.target.value; fillSearch(); return; }
