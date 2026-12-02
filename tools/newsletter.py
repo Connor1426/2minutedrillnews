@@ -75,7 +75,7 @@ else:
     if not rc:
         print("NOTHING-NEW"); sys.exit(0)
     rc.sort(key=lambda p: (p["sport"] != "college", p["date"]))
-    H = next((w for w in HL if w.get("moments")), {"moments": [], "potw": []})
+    H = HL[0] if HL else {"moments": [], "potw": []}  # this week only; old weeks never resent
     body = ""
     g = H.get("gotw")
     if g:
@@ -83,7 +83,7 @@ else:
                  f'<div style="{F}font-weight:bold;font-size:13px;letter-spacing:2px;color:#e3a72f">GAME OF THE WEEK</div><div style="{F}font-weight:bold;font-size:28px;color:#f5efe2;margin:6px 0 4px">{e(g["headline"])}</div>'
                  f'<div style="{F}font-weight:bold;font-size:16px;color:#e3a72f">Read the recap &rarr;</div></a></td></tr>')
     body += head("FINAL SCORES") + block("".join(row(f"{SITE}/#{p['id']}", e(plain(p["final"]).replace("Final score ", "").rstrip(".")), "&rarr;") for p in rc))
-    if H["moments"]:
+    if H.get("moments"):
         lis = "".join(f'<tr><td style="padding:12px 0;border-bottom:1px solid #e3dccb;{F}font-size:18px;line-height:1.4">&#128293; {e(m["text"])}</td></tr>' for m in H["moments"][:3])
         body += head("CRAZY MOMENTS") + block(lis) + f'<tr><td style="padding:12px 18px 0"><a href="{SITE}/#moments" style="{F}font-weight:bold;font-size:18px;color:#a06a10">Watch all {len(H["moments"])} with video &rarr;</a></td></tr>'
     if H.get("potw"):
