@@ -50,6 +50,15 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .signup input{flex:1 1 220px;min-height:50px;padding:10px 14px;border-radius:8px;border:2px solid var(--pylon);font-size:19px;background:#fff;color:#1b2620}
 .signup .btn{min-height:50px;flex:0 0 auto}
 .signup .done{font-weight:700;color:var(--pylon)}
+.mailbtn{margin-inline-start:auto;order:2;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border-radius:999px;border:0;background:var(--pylon);color:#1a1200;font:700 16px "Source Sans 3",sans-serif;cursor:pointer;white-space:nowrap}
+.mshort{display:none}
+@media(max-width:560px){.mailbtn{font-size:15px;padding:5px 11px;min-height:36px}.mlong{display:none}.mshort{display:inline}}
+.bar nav{order:3;width:100%;margin-inline-start:0}
+.mailpanel{order:4;width:100%;background:var(--turf);border-radius:10px;padding:12px}
+.mailpanel p{margin:0 0 8px;font-size:16px;color:#d7d0bf}
+.mailpanel form{display:flex;gap:8px;flex-wrap:wrap}
+.mailpanel input{flex:1 1 200px;min-height:46px;padding:8px 12px;border-radius:8px;border:2px solid var(--pylon);font-size:18px;background:#fff;color:#1b2620}
+.mailpanel .done{margin:0;font-weight:700;color:var(--pylon);font-size:17px}
 .btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 /* moments */
@@ -296,6 +305,15 @@ footer .cspn{margin-inline-end:6px}
       <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="10" y="1" width="6" height="3" rx="1" fill="#ffb000"/><circle cx="13" cy="15" r="10" fill="none" stroke="#ffb000" stroke-width="2.6"/><path d="M13 15 L13 8.5" stroke="#ff3b30" stroke-width="2.6" stroke-linecap="round"/><path d="M13 15 L18 15" stroke="#ffb000" stroke-width="2.2" stroke-linecap="round"/></svg>
       <span class="bname">2 Minute Drill<span class="bnet">a <span class="cspn" aria-label="CSPN">CSPN</span> show</span></span>
     </a>
+    <button class="mailbtn" id="mailbtn" type="button" aria-expanded="false" aria-controls="mailpanel">📬 <span class="mlong">Get the emails</span><span class="mshort">Sign up</span></button>
+    <div class="mailpanel" id="mailpanel" hidden>
+      <p>Saturday 8 AM when the previews drop, Monday 8 AM when the recaps and crazy moments are up. Just your email.</p>
+      <form id="hdrform" action="https://buttondown.com/api/emails/embed-subscribe/2minutedrill" method="post" target="_blank">
+        <input type="email" name="email" required placeholder="you@email.com" aria-label="Your email" autocomplete="email">
+        <input type="hidden" name="embed" value="1">
+        <button class="btn" type="submit">Sign me up</button>
+      </form>
+    </div>
     <nav aria-label="Sections">
       <a class="navlink" href="#home">Home</a>
       <a class="navlink" href="#nfl">NFL</a>
@@ -452,7 +470,6 @@ function home() {
     </div>
     ${field}
   </div></section>
-  ${signup()}
   ${gameOfWeek(H)}
   <section class="band sec"><div class="wrap">
     <h2>Players of the week</h2>
@@ -860,6 +877,9 @@ function route() {
   window.scrollTo(0, 0);
 }
 
+const mailbtn = document.getElementById('mailbtn'), mailpanel = document.getElementById('mailpanel');
+mailbtn.addEventListener('click', () => { const open = mailpanel.hidden; mailpanel.hidden = !open; mailbtn.setAttribute('aria-expanded', open); if (open) mailpanel.querySelector('input').focus(); });
+document.getElementById('hdrform').addEventListener('submit', e => { const f = e.target; setTimeout(() => { f.outerHTML = '<p class="done">You\'re in! Check your email to confirm your sign-up.</p>'; }, 300); });
 app.addEventListener('submit', e => {
   if (e.target.classList.contains('sform')) { const f = e.target; setTimeout(() => { f.outerHTML = '<p class="done">You\'re in! Check your email to confirm your sign-up.</p>'; }, 300); return; }
   e.preventDefault();
