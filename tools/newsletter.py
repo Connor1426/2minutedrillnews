@@ -110,5 +110,12 @@ label = "Preview day" if kind == "saturday" else "Recap day"
 xml = (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>2 Minute Drill: {label}</title>'
        f"<link>{SITE}</link><description>2 Minute Drill {label.lower()} email</description>\n" + "\n".join([item] + items) + "\n</channel></rss>\n")
 open(fp, "w", encoding="utf-8").write(xml)
+# combined feed (one Buttondown connection handles both Saturday and Monday emails)
+fa = os.path.join(ROOT, "feeds", "all.xml")
+olda = open(fa, encoding="utf-8").read() if os.path.exists(fa) else ""
+itemsa = [i for i in re.findall(r"<item>.*?</item>", olda, re.S) if guid not in i][:13]
+xmla = (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>2 Minute Drill</title>'
+        f"<link>{SITE}</link><description>2 Minute Drill emails: Saturday previews and Monday recaps</description>\n" + "\n".join([item] + itemsa) + "\n</channel></rss>\n")
+open(fa, "w", encoding="utf-8").write(xmla)
 open(os.path.join(ROOT, "feeds", f"{kind}-latest.html"), "w", encoding="utf-8").write(f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>{e(subject)}</title></head><body style='margin:0'>{content}</body></html>")
 print("WROTE", fp, "|", subject)
