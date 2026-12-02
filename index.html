@@ -497,7 +497,8 @@ function home() {
     <h2>Latest</h2>
     <p class="sub">${DATA.length} recaps and previews so far.</p>
     <div class="grid">${latest.map(card).join('')}</div>
-  </div></section>`;
+  </div></section>
+  ${signup()}`;
 }
 
 const vid = v => v && /^https:\/\//.test(v.url) ? `<a class="watch" href="${esc(v.url)}" target="_blank" rel="noopener">▶ ${v.kind === 'game' ? 'Full game highlights' : 'Watch the play'} on ${esc(v.source)}</a>` : '';
