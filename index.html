@@ -59,6 +59,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .mailpanel form{display:flex;gap:8px;flex-wrap:wrap}
 .mailpanel input{flex:1 1 200px;min-height:46px;padding:8px 12px;border-radius:8px;border:2px solid var(--pylon);font-size:18px;background:#fff;color:#1b2620}
 .mailpanel .done{margin:0;font-weight:700;color:var(--pylon);font-size:17px}
+.torecap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:22px 0 6px;padding:16px 18px;border-radius:12px;background:var(--turf);color:var(--chalk);text-decoration:none;border-left:6px solid var(--pylon)}
+.torecap .trk{width:100%;background:none;padding:0;border:0;text-align:left;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--pylon)}
+.torecap .trs{flex:1 1 auto;font-family:'Share Tech Mono',monospace;font-size:22px}
+.torecap .btn{flex:0 0 auto}
+.topreview{margin:18px 0 0;font-weight:700}.topreview a{color:var(--turf2)}
 .btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 /* moments */
@@ -844,9 +849,11 @@ function article(p) {
     ${shareHTML(p)}
     ${p.paras.map(t => `<p class="body">${fmt(t)}</p>`).join('')}
     ${p.hook ? `<p class="hook">${fmt(p.hook)}</p>` : ''}
+    ${(() => { const r = p.kind === 'preview' && byId[p.id.replace(/-preview$/, '-recap')]; return r ? `<a class="torecap" href="#${r.id}"><span class="trk">This game is over</span><span class="trs">${esc(r.final.replace(/^Final score /, '').replace(/\.$/, ''))}</span><span class="btn">Read the recap →</span></a>` : ''; })()}
     ${p.final ? finalHTML(p) : ''}
     ${p.stats.length ? `<section class="stats" aria-label="Stats"><h2>Stats</h2><ul>${p.stats.map(s => `<li>${fmt(s)}</li>`).join('')}</ul></section>` : ''}
     ${p.next ? `<p class="next">${fmt(p.next)}</p>` : ''}
+    ${(() => { const v = p.kind === 'recap' && byId[p.id.replace(/-recap$/, '-preview')]; return v ? `<p class="topreview"><a href="#${v.id}">← Read my preview of this game</a></p>` : ''; })()}
     <nav class="prevnext" aria-label="More stories">
       ${newer ? `<a class="back" href="#${newer.id}">← ${esc(newer.title)}</a>` : '<span></span>'}
       ${older ? `<a class="back" href="#${older.id}">${esc(older.title)} →</a>` : ''}
