@@ -1248,5 +1248,62 @@
   "pick": "Cavaliers",
   "time": "8:00",
   "tv": "NBA TV"
+ },
+ {
+  "id": "nuggets-vs-76ers-recap",
+  "title": "Nuggets vs. 76ers Recap (Dec. 2)",
+  "name": "Nuggets vs. 76ers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Nov. 29",
+  "date": "2026-12-02",
+  "paras": [
+   "The Nuggets got embarrassed in Philly, losing **119-103** to a 76ers team that didn't have LeBron, Embiid or Jaylen Brown, and Denver has now lost **3 straight** and falls to **11-9**. Philly is **18-5** and still on top of the East.",
+   "This game was over by halftime. The 76ers went on a **13-0** run that went from the 1st into the 2nd, scored **36** in the 1st quarter and **34** in the 2nd, and led **70-48** at half. They were up **101-75** going into the 4th and the lead got as big as **29**, so the 28-18 4th quarter for Denver didn't mean anything.",
+   "The crazy thing is Denver actually shot it better, going **45.8%** from the field and **13 for 33** from three while Philly shot 42%. The problem was the turnovers again, as the Nuggets gave it away **16 times** and Philly turned that into **24 points**. The 76ers also had **19 offensive rebounds** to Denver's **5**, and they won fast break points **32-11**, which is just a team playing harder than you.",
+   "One thing that stood out for me was Jamal Murray, who was unreal with **39 points** on **14 of 23** shooting and **7 of 9** from three, and **30** of those came after halftime. Jokic got his **203rd** career triple double with **18 points, 13 rebounds and 11 assists**, but he also had **6 turnovers** and got outrebounded by Adem Bona, who had **14 points and 15 rebounds** with **8** on the offensive glass. For Philly, Maxey had **26 points, 11 rebounds, 7 assists and 4 steals** and didn't turn it over once, and he was **11 for 11** at the line. VJ Edgecombe matched him with **26** and hit **5 of 8** threes, and he even dunked on Jokic in transition. In my preview I picked the Nuggets because Philly was on a back to back and missing guys, and I was really wrong. I think Adelman has to figure out his rotations, because he kept changing lineups and the units with Jokic in the 2nd quarter got killed.",
+   "Overall, this was a really bad loss and Denver has now lost **4 of 5**. They have to clean up the ball security and the rebounding fast or they are going to keep sliding in the West."
+  ],
+  "stats": [
+   "Jamal Murray **39 points**, **14/23 FG 7/9 3PT**",
+   "Nikola Jokic **18 points 13 rebounds 11 assists**, 6 turnovers",
+   "Tyrese Maxey **26 points 11 rebounds 7 assists 4 steals**, **11/11 FT**",
+   "VJ Edgecombe **26 points** 4 assists 2 steals, **5/8 3PT**",
+   "Adem Bona 14 points **15 rebounds**, 7/11 FG",
+   "Nuggets 45.8% FG, 13/33 3PT | 76ers 42.3% FG, 34.1% 3PT",
+   "Turnovers Nuggets **16**, 76ers 9 | Offensive rebounds 76ers **19**, Nuggets 5 | Fast break points 76ers **32**, Nuggets 11"
+  ],
+  "final": "Final score 76ers 119 Nuggets 103.",
+  "next": "The 18-5 76ers will travel to the Hawks Friday at 7:00 on Prime Video in the NBA Cup quarterfinals, while the 11-9 Nuggets will host the Kings Sunday at 9:00.",
+  "hook": ""
+ },
+ {
+  "id": "grizzlies-vs-pistons-recap",
+  "title": "Grizzlies vs. Pistons Recap (Dec. 2)",
+  "name": "Grizzlies vs. Pistons Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Nov. 29",
+  "date": "2026-12-02",
+  "paras": [
+   "The Pistons won an ugly one at home, beating the Grizzlies **97-89** without Cade or Duren to move to **14-7** and stay first in the Central. Memphis has now lost **3 straight** and falls to **15-8**.",
+   "This game was close the whole way, with **9 lead changes and 10 ties** through the first three quarters. Memphis went on a **14-0** run in the 2nd to go up **39-29** and led **44-38** at half, but Detroit came out and scored **29** in the 3rd to take a **67-65** lead. The 4th went back and forth until Daniss Jenkins took over, scoring **10 straight points** to push the lead to 12, and Memphis couldn't get it back from there.",
+   "Neither team could buy a bucket, as Detroit shot **8 for 36** from three which was a season low, and Memphis shot 40% from the field. The difference was ball security, as the Grizzlies turned it over **25 times** and the Pistons scored **24 points** off those turnovers while Memphis only got **4**. Detroit also went **27 for 34** at the line.",
+   "One thing that stood out for me was Daniss Jenkins, who had **24 points** and scored **17** of them in the 4th quarter. He only shot **6 for 18**, but he went **10 for 11** at the line and made every big play late. Isaiah Joe added **13 points** with **4 threes**, Duncan Robinson had **12**, and Ausar Thompson was all over the place with **11 points, 6 assists and 2 blocks**. For Memphis, Ty Jerome led the way with **17 points** on **7 of 14** shooting and Cedric Coward had **12 points and 10 rebounds**. The Grizzlies killed Detroit on the glass **52-33**, but they gave all of it back with the turnovers. Isaiah Stewart also came back to Detroit for the first time and got a big ovation, and he had **6 points and 5 rebounds**. In my preview I said the Pistons would win at home with their defense even without Cade, and that's exactly what happened. I think Memphis was tired on the back to back and it showed late.",
+   "Overall, Detroit keeps finding ways to win with guys hurt, and Jenkins stepped up big. Memphis has to take care of the ball if they want to stop this losing streak."
+  ],
+  "stats": [
+   "Daniss Jenkins **24 points**, 6/18 FG 2/8 3PT, **10/11 FT**",
+   "Isaiah Joe 13 points, 4/11 FG 4/10 3PT",
+   "Ausar Thompson 11 points 4 rebounds **6 assists 2 blocks**, 3/5 FG",
+   "Ty Jerome **17 points**, 7/14 FG",
+   "Cedric Coward **12 points 10 rebounds**, 4/10 FG 2/6 3PT",
+   "Taylor Hendricks 12 points, 4/8 FG 2/5 3PT",
+   "Pistons 41% FG, **8/36 3PT**, 27/34 FT | Grizzlies 40% FG, 11/35 3PT, 16/23 FT",
+   "Turnovers Grizzlies **25**, Pistons 13 | Rebounds Grizzlies **52**, Pistons 33 | Points off turnovers Pistons **24**, Grizzlies 4"
+  ],
+  "final": "Final score Pistons 97 Grizzlies 89.",
+  "next": "The 14-7 Pistons will host the Celtics Saturday at 7:30 on Prime Video in the NBA Cup quarterfinals, while the 15-8 Grizzlies will travel to the Trail Blazers Saturday at 10:00 on Prime Video in the NBA Cup quarterfinals.",
+  "hook": ""
  }
 ]
