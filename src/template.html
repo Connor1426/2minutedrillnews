@@ -600,6 +600,7 @@ function startDrive() {
 function introOnce() {
   let seen = false;
   try { seen = localStorage.getItem('2md_intro_seen') === '1'; localStorage.setItem('2md_intro_seen', '1'); } catch (e) { seen = true; }
+  if (/[?&]intro\b/.test(location.search)) { seen = false; history.replaceState(null, '', location.pathname + location.hash); }
   if (!seen) startDrive();
 }
 function home() {
