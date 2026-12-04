@@ -64,6 +64,42 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .torecap .trs{flex:1 1 auto;font-family:'Share Tech Mono',monospace;font-size:22px}
 .torecap .btn{flex:0 0 auto}
 .topreview{margin:18px 0 0;font-weight:700}.topreview a{color:var(--turf2)}
+#drive{position:fixed;inset:0;z-index:100;background:#040806;overflow:hidden;transition:opacity .6s;font-family:'Source Sans 3',sans-serif}
+#drive.out{opacity:0;pointer-events:none}
+#drive .cam{position:absolute;left:0;top:0;will-change:transform}
+#drive .fld{position:absolute;left:0;top:0;background:#2a7a45;box-shadow:0 0 0 2000px #071209,0 0 80px 20px rgba(0,0,0,.6) inset}
+#drive .stripe{position:absolute;left:0;right:0;background:rgba(0,0,0,.06)}
+#drive .yl{position:absolute;left:0;right:0;height:2px;background:rgba(255,255,255,.8)}
+#drive .num{position:absolute;color:rgba(255,255,255,.85);font:800 22px 'Barlow Condensed',sans-serif;transform:translate(-50%,-50%) rotate(-90deg)}
+#drive .num.r{transform:translate(-50%,-50%) rotate(90deg)}
+#drive .ez{position:absolute;left:0;right:0;background:#14331f;display:grid;place-items:center;color:#e3a72f;font:900 italic 44px 'Barlow Condensed',sans-serif;letter-spacing:6px;border-bottom:3px solid #fff}
+#drive .los{position:absolute;left:0;right:0;height:4px;background:#3b82f6;box-shadow:0 0 8px #3b82f6;transition:opacity .3s}
+#drive .fdl{position:absolute;left:0;right:0;height:4px;background:#facc15;box-shadow:0 0 8px #facc15;transition:opacity .3s}
+#drive .pl{position:absolute;width:var(--ps);height:var(--ps);margin:calc(var(--ps) / -2) 0 0 calc(var(--ps) / -2);border-radius:50%;box-shadow:0 3px 6px rgba(0,0,0,.5)}
+#drive .pl.o{background:#e3a72f;border:3px solid #fff4d6}
+#drive .pl.d{background:#f5efe2;border:3px solid #b5412b}
+#drive .ball{position:absolute;width:calc(var(--ps) * .8);height:calc(var(--ps) * .5);margin:calc(var(--ps) * -.25) 0 0 calc(var(--ps) * -.4);border-radius:50%;background:#8a4b2a;border:2px solid #f5efe2;z-index:3}
+#drive .shadow{position:absolute;width:calc(var(--ps) * .7);height:calc(var(--ps) * .35);margin:calc(var(--ps) * -.17) 0 0 calc(var(--ps) * -.35);border-radius:50%;background:rgba(0,0,0,.35);z-index:2}
+#drive .posts{position:absolute;height:6px;background:#e3a72f;box-shadow:0 0 12px #e3a72f;z-index:2}
+#drive .posts::before,#drive .posts::after{content:"";position:absolute;bottom:0;width:6px;height:calc(var(--ps) * 2.2);background:#e3a72f;box-shadow:0 0 12px #e3a72f}
+#drive .posts::before{left:0}#drive .posts::after{right:0}
+#drive .board{position:absolute;left:50%;top:14px;transform:translateX(-50%);width:max-content;display:grid;grid-template-columns:auto auto auto auto;align-items:center;gap:12px;padding:8px 14px;border-radius:10px;background:rgba(8,12,10,.92);border:2px solid #3a5a45;z-index:5;color:#f5efe2;font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:1.5px}
+#drive .board>div{text-align:center}#drive .board b{display:block;min-width:2ch;font:400 30px 'Share Tech Mono',monospace;color:#ff3b30;letter-spacing:0;text-align:center}
+#drive .board .clk b{color:#ffb000;font-size:34px}
+#drive .lower{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:min(92vw,560px);z-index:5;display:flex;border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#drive .lower .dd{background:#e3a72f;color:#1a1200;font:900 20px 'Barlow Condensed',sans-serif;padding:10px 14px;white-space:nowrap;display:grid;place-items:center}
+#drive .lower .pt{flex:1;background:rgba(10,16,12,.95);color:#f5efe2;font-weight:700;font-size:18px;padding:10px 14px;display:flex;align-items:center}
+#drive .big{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) scale(var(--bs,1));z-index:6;font:900 italic clamp(52px,15vw,130px)/.9 'Barlow Condensed',sans-serif;color:#e3a72f;text-align:center;text-shadow:0 5px 0 #14331f,0 0 40px rgba(227,167,47,.75);opacity:0;pointer-events:none;letter-spacing:2px}
+#drive .big.sack{color:#ff3b30;text-shadow:0 5px 0 #2a0a06,0 0 40px rgba(255,59,48,.7)}
+#drive .flash{position:absolute;inset:0;background:#ff3b30;opacity:0;z-index:4;pointer-events:none}
+#drive .card{position:absolute;inset:0;z-index:7;display:grid;place-content:center;text-align:center;background:radial-gradient(80% 60% at 50% 40%,rgba(20,51,31,.92),rgba(4,8,6,.97));opacity:0;pointer-events:none;color:#f5efe2;padding:20px}
+#drive .card .nm{font:900 clamp(52px,14vw,120px)/.9 'Barlow Condensed',sans-serif}
+#drive .card .sb{margin-top:12px;font-size:clamp(17px,4.4vw,22px);color:#e9e2d2}
+#drive .conf{position:absolute;inset:0;z-index:6;pointer-events:none;overflow:hidden}
+#drive .conf i{position:absolute;top:-4%;width:9px;height:14px;opacity:0}
+#drive .skip{position:absolute;right:14px;top:14px;z-index:9;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid #f5efe2;background:rgba(0,0,0,.45);color:#f5efe2;font:800 16px 'Source Sans 3',sans-serif;letter-spacing:1px;cursor:pointer}
+#drive .skip:hover,#drive .skip:focus-visible{background:#f5efe2;color:#14331f;outline:none}
+@media(max-width:600px){#drive .board{top:70px;gap:9px;padding:6px 10px}#drive .board b{font-size:24px}#drive .board .clk b{font-size:28px}#drive .lower .dd{font-size:17px;padding:8px 10px}#drive .lower .pt{font-size:16px}}
 .btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 /* moments */
@@ -453,6 +489,118 @@ function momentsPage() {
   const H = HIGHLIGHTS[state.hw] || HIGHLIGHTS[0] || {moments:[], potw:[], label:''};
   const tabs = `<div class="wtabs" role="tablist" aria-label="Pick a week">${HIGHLIGHTS.map((w, i) => `<button type="button" role="tab" data-mw="${i}" aria-selected="${i === state.hw}">${i === 0 ? 'This week' : esc(w.label.replace(/^Week of /, ''))}<small>${esc(w.label)}</small></button>`).join('')}</div>`;
   return momentsSection(H, state.hw === 0, tabs) + signup();
+}
+function startDrive() {
+  if (document.getElementById('drive')) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const D = document.createElement('div'); D.id = 'drive'; D.setAttribute('role', 'dialog'); D.setAttribute('aria-label', 'Intro: the final two-minute drive');
+  const C = 26.65, FW = 53.3;
+  const O = ['ol1','ol2','ol3','qb','rb','wr1','wr2'], DF = ['dl1','dl2','dl3','lb','cb','s'];
+  D.innerHTML = `<div class="cam"><div class="fld"></div></div>
+    <div class="flash"></div>
+    <div class="board" aria-hidden="true"><div>HOME<b class="hs">24</b></div><div class="clk">4TH<b class="ck">2:00</b></div><div>AWAY<b>26</b></div><div>TO<b style="color:#f5efe2">0</b></div></div>
+    <div class="big"></div>
+    <div class="conf">${Array.from({length: 46}, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${['#e3a72f','#f5efe2','#2a7a4b','#d9472b'][i % 4]}"></i>`).join('')}</div>
+    <div class="lower" aria-live="polite"><div class="dd"></div><div class="pt"></div></div>
+    <div class="card"><div class="nm">2 Minute Drill</div><div class="sb"><span class="cspn" style="font-size:1.4em">CSPN</span> presents previews, recaps and the craziest moments in sports</div></div>
+    <button class="skip" type="button">Skip intro ›</button>`;
+  document.body.appendChild(D); document.body.style.overflow = 'hidden';
+  const cam = D.querySelector('.cam'), fld = D.querySelector('.fld');
+  let ppy = 16, ps = 26;
+  const P = {};
+  function layout() {
+    const H = D.clientHeight; ppy = Math.max(12, H / 50); ps = ppy * 1.55;
+    D.style.setProperty('--ps', ps + 'px');
+    fld.style.width = FW * ppy + 'px'; fld.style.height = 120 * ppy + 'px';
+    let h = `<div class="ez" style="top:0;height:${10 * ppy}px">2MD</div>`;
+    for (let y = 0; y <= 100; y += 5) h += `<div class="yl" style="top:${(110 - y) * ppy}px"></div>`;
+    for (let y = 0; y < 100; y += 10) h += `<div class="stripe" style="top:${(110 - y - 5) * ppy}px;height:${5 * ppy}px"></div>`;
+    for (let y = 10; y < 100; y += 10) { const n = y <= 50 ? y : 100 - y; h += `<div class="num" style="left:${7 * ppy}px;top:${(110 - y) * ppy}px">${n}</div><div class="num r" style="left:${(FW - 7) * ppy}px;top:${(110 - y) * ppy}px">${n}</div>`; }
+    h += `<div class="posts" style="left:${(C - 3.1) * ppy}px;width:${6.2 * ppy}px;top:${0.4 * ppy}px"></div><div class="los"></div><div class="fdl"></div>`;
+    h += O.map(k => `<div class="pl o" data-k="${k}"></div>`).join('') + DF.map(k => `<div class="pl d" data-k="${k}"></div>`).join('') + '<div class="shadow"></div><div class="ball"></div>';
+    fld.innerHTML = h;
+    fld.querySelectorAll('.pl').forEach(e => P[e.dataset.k] = e);
+  }
+  layout();
+  const lerp = (a, b, f) => a + (b - a) * f, cl = (v, a, b) => Math.min(b, Math.max(a, v));
+  function path(pts, s) { if (s <= pts[0][0]) return [pts[0][1], pts[0][2]]; for (let i = 1; i < pts.length; i++) if (s <= pts[i][0]) { const f = (s - pts[i - 1][0]) / (pts[i][0] - pts[i - 1][0]); return [lerp(pts[i - 1][1], pts[i][1], f), lerp(pts[i - 1][2], pts[i][2], f)]; } const l = pts[pts.length - 1]; return [l[1], l[2]]; }
+  function base(L, fg) {
+    const b = { ol1: [C - 3, L - 1], ol2: [C, L - 1], ol3: [C + 3, L - 1], qb: [C, L - 4], rb: [C + 2, L - 6.5], wr1: [C - 18, L - 1], wr2: [C + 18, L - 1], dl1: [C - 3, L + 1.2], dl2: [C, L + 1.2], dl3: [C + 3, L + 1.2], lb: [C, L + 5], cb: [C - 17, L + 7], s: [C + 10, L + 13] };
+    if (fg) Object.assign(b, { wr1: [C - 5.5, L - 1], wr2: [C + 5.5, L - 1], qb: [C, L - 7], rb: [C - 2.5, L - 9.5], dl1: [C - 4.5, L + 1.2], dl3: [C + 4.5, L + 1.2], lb: [C - 1.5, L + 1.2], cb: [C + 1.5, L + 1.2], s: [C, L + 12] });
+    return b;
+  }
+  const clockK = [[0, 120], [1, 120], [4, 91], [4.9, 91], [7.3, 52], [8.2, 52], [10.4, 6], [11.3, 6], [12.9, 0]];
+  const lines = [[0, '1st & 10 · OWN 25', 'Down 2 with 2:00 left. Need a field goal to win.'], [1.3, '1st & 10 · OWN 25', 'Drops back... looking deep...'], [3.3, '1st & 10 · OWN 25', 'Complete! A 35-yard strike to the 40!'], [4.3, '1st & 10 · OPP 40', 'Clock is running. Hand it off...'], [6.6, '1st & 10 · OPP 40', 'Breaks a tackle! 15 more yards to the 25!'], [7.6, '1st & 10 · OPP 25', 'Already in range. One more play...'], [9.6, '1st & 10 · OPP 25', 'SACKED! Loss of 8. Spike it with 6 seconds left!'], [10.7, '4th & 18 · OPP 33', 'Lining up a 51-yard field goal to win it...'], [12.9, 'FINAL', 'IT\'S GOOD! Home wins it 27-26!']];
+  let camX = null, camY = null, last = 0, t0 = null, done = false;
+  const ballEl = fld.querySelector('.ball'), sh = fld.querySelector('.shadow'), los = fld.querySelector('.los'), fdl = fld.querySelector('.fdl');
+  const big = D.querySelector('.big'), flash = D.querySelector('.flash'), card = D.querySelector('.card'), conf = [...D.querySelectorAll('.conf i')];
+  const ck = D.querySelector('.ck'), hs = D.querySelector('.hs'), dd = D.querySelector('.dd'), pt = D.querySelector('.pt');
+  function state(t) {
+    let L, F, fg = false, s, pos, ball, h = 0;
+    if (t < 4.3) { // PASS
+      L = 25; F = 35; s = t - 1; const b = base(L);
+      pos = { ...b, qb: path([[0, C, L - 4], [0.8, C, L - 7.5]], s), wr1: path([[0, C - 18, L - 1], [2.3, C - 14, L + 35], [2.8, C - 13.5, L + 36]], s), cb: path([[0, C - 17, L + 7], [2.4, C - 15.5, L + 33.5], [2.8, C - 14.5, L + 35]], s), wr2: path([[0, C + 18, L - 1], [2.5, C + 15, L + 14]], s), s: path([[0, C + 10, L + 13], [2.6, C - 6, L + 30]], s), lb: path([[0, C, L + 5], [1.5, C + 2, L + 9]], s), dl1: path([[0, C - 3, L + 1.2], [1.5, C - 3, L - 1.5]], s), dl2: path([[0, C, L + 1.2], [1.5, C, L - 1]], s), dl3: path([[0, C + 3, L + 1.2], [1.5, C + 3.5, L - 1.5]], s), rb: path([[0, C + 2, L - 6.5], [1, C + 5, L - 3]], s) };
+      if (s < 0.2) ball = path([[0, C, L - 1], [0.2, C, L - 4]], s); else if (s < 1.2) ball = pos.qb; else if (s < 2.3) { const f = (s - 1.2) / 1.1; ball = [lerp(pos.qb[0], C - 14, f), lerp(L - 7.5, L + 35, f)]; h = Math.sin(Math.PI * f); } else ball = pos.wr1;
+      if (t >= 4) ball = pos.wr1;
+    } else if (t < 7.6) { // RUN
+      L = 60; F = 70; s = t - 4.9; const b = base(L);
+      pos = { ...b, qb: path([[0, C, L - 4], [0.4, C + 0.5, L - 4.5], [1, C - 1.5, L - 6]], s), rb: path([[0, C + 2, L - 6.5], [0.45, C + 1, L - 3], [1.3, C + 4, L + 6], [2.1, C + 2, L + 15]], s), lb: path([[0, C, L + 5], [1.3, C + 3, L + 7], [2.1, C + 2.5, L + 15.8]], s), s: path([[0, C + 10, L + 13], [2.1, C + 3.5, L + 16]], s), dl2: path([[0, C, L + 1.2], [1, C + 1, L + 2.5]], s), cb: path([[0, C - 17, L + 7], [2.1, C - 8, L + 13]], s), wr1: path([[0, C - 18, L - 1], [2, C - 16, L + 9]], s), wr2: path([[0, C + 18, L - 1], [2, C + 15, L + 8]], s) };
+      ball = s < 0.2 ? path([[0, C, L - 1], [0.2, C, L - 4]], s) : s < 0.45 ? pos.qb : pos.rb;
+    } else if (t < 10.7) { // SACK
+      L = 75; F = 85; s = t - 8.2; const b = base(L);
+      pos = { ...b, qb: path([[0, C, L - 4], [0.9, C, L - 8], [1.3, C - 1, L - 8.2], [1.45, C - 1.6, L - 8.6]], s), dl3: path([[0, C + 3, L + 1.2], [0.6, C + 6.5, L - 2], [1.4, C - 0.6, L - 8.3], [1.6, C - 1.4, L - 8.8]], s), ol3: path([[0, C + 3, L - 1], [0.6, C + 4, L - 1.5]], s), wr1: path([[0, C - 18, L - 1], [2, C - 16, L + 14]], s), wr2: path([[0, C + 18, L - 1], [2, C + 15, L + 13]], s), cb: path([[0, C - 17, L + 7], [2, C - 16, L + 15]], s), lb: path([[0, C, L + 5], [1.4, C - 0.5, L + 1]], s) };
+      ball = s < 0.2 ? path([[0, C, L - 1], [0.2, C, L - 4]], s) : pos.qb;
+    } else { // FIELD GOAL
+      L = 67; F = 85; fg = true; s = t - 10.7; const b = base(L, true);
+      pos = { ...b, rb: path([[0, C - 2.5, L - 9.5], [0.45, C - 2.5, L - 9.5], [0.6, C - 0.6, L - 7.6]], s), dl2: path([[0, C, L + 1.2], [0.8, C, L - 1]], s), dl1: path([[0, C - 4.5, L + 1.2], [0.8, C - 5.5, L - 3]], s) };
+      const k0 = 0.6, k1 = 2.2;
+      if (s < 0.2) ball = path([[0, C, L - 1], [0.2, C, L - 7]], s); else if (s < k0) ball = [C, L - 7]; else if (s < k1) { const f = (s - k0) / (k1 - k0); ball = [C + Math.sin(f * 3) * 0.4, lerp(L - 7, 109.5, f)]; h = Math.sin(Math.PI * Math.min(1, f * 0.9)) * 1.6; } else ball = [C, 111];
+    }
+    return { L, F, pos, ball, h, fg };
+  }
+  function frame(now) {
+    if (done) return;
+    if (t0 === null) t0 = now;
+    const t = (now - t0) / 1000, dt = Math.min(0.05, (now - (last || now)) / 1000); last = now;
+    const st = state(Math.min(t, 13.4));
+    const reset = [4.3, 7.6, 10.7].some(r => t > r - 0.12 && t < r + 0.18);
+    for (const k in P) { const [x, y] = st.pos[k]; P[k].style.transform = `translate(${x * ppy}px,${(110 - y) * ppy}px)`; P[k].style.opacity = reset ? 0 : 1; }
+    const [bx, by] = st.ball; const sc = 1 + st.h * 1.4;
+    ballEl.style.transform = `translate(${bx * ppy}px,${(110 - by - st.h * 2.5) * ppy}px) scale(${sc}) rotate(${t * 900}deg)`;
+    sh.style.transform = `translate(${bx * ppy}px,${(110 - by) * ppy}px) scale(${1 - st.h * .3})`; sh.style.opacity = st.h > 0.02 ? .8 : 0; ballEl.style.opacity = reset || t > 13 ? 0 : 1;
+    los.style.top = (110 - st.L) * ppy + 'px'; fdl.style.top = (110 - st.F) * ppy + 'px'; fdl.style.opacity = st.fg || st.F > 100 ? 0 : 1; los.style.opacity = t > 13 ? 0 : 1;
+    const W = D.clientWidth, H = D.clientHeight, fwpx = FW * ppy;
+    const fy = st.fg ? Math.max(st.L + 4, by + 7) : Math.max(st.L + 5, by + 2);
+    let tx = W / 2 - (C + (bx - C) * 0.7) * ppy; tx = fwpx > W ? cl(tx, W - fwpx, 0) : (W - fwpx) / 2;
+    let ty = H * 0.52 - (110 - fy) * ppy; ty = cl(ty, H - 120 * ppy, H * 0.24);
+    if (camX === null) { camX = tx; camY = ty; }
+    const k = 1 - Math.exp(-dt * 5); camX += (tx - camX) * k; camY += (ty - camY) * k;
+    const shake = t > 9.6 && t < 10 ? Math.sin(t * 90) * 6 : 0;
+    cam.style.transform = `translate(${camX + shake}px,${camY}px)`;
+    flash.style.opacity = t > 9.6 && t < 9.9 ? .35 * (1 - (t - 9.6) / .3) : 0;
+    let c = 120; for (let i = 1; i < clockK.length; i++) if (t <= clockK[i][0]) { const a = clockK[i - 1], b = clockK[i]; c = lerp(a[1], b[1], cl((t - a[0]) / (b[0] - a[0]), 0, 1)); break; } else c = clockK[i][1];
+    c = Math.ceil(c); ck.textContent = `${Math.floor(c / 60)}:${String(c % 60).padStart(2, '0')}`; ck.style.color = c === 0 ? '#ff3b30' : '';
+    let ln = lines[0]; for (const l of lines) if (t >= l[0]) ln = l; if (dd.textContent !== ln[1]) dd.textContent = ln[1]; if (pt.textContent !== ln[2]) pt.textContent = ln[2];
+    hs.textContent = t >= 12.9 ? '27' : '24';
+    if (t > 9.6 && t < 10.5) { big.className = 'big sack'; big.textContent = 'SACK!'; big.style.opacity = 1; big.style.setProperty('--bs', 1 + Math.max(0, .3 - (t - 9.6))); }
+    else if (t > 12.9 && t < 14.2) { big.className = 'big'; big.innerHTML = "IT'S<br>GOOD!"; big.style.opacity = 1; big.style.setProperty('--bs', .7 + Math.min(.3, (t - 12.9) * 1.5)); }
+    else big.style.opacity = 0;
+    conf.forEach((e, i) => { const f = Math.max(0, t - 12.9 - (i % 9) * 0.05); e.style.opacity = f > 0 && t < 15 ? 1 : 0; e.style.transform = `translateY(${f * 70}vh) rotate(${f * 600}deg)`; });
+    card.style.opacity = cl((t - 13.9) / 0.5, 0, 1);
+    if (t > 15.2) return close();
+    requestAnimationFrame(frame);
+  }
+  function close() { if (done) return; done = true; D.classList.add('out'); document.body.style.overflow = ''; setTimeout(() => D.remove(), 650); }
+  D.querySelector('.skip').addEventListener('click', close);
+  addEventListener('keydown', function esc(e) { if (e.key === 'Escape') { close(); removeEventListener('keydown', esc); } });
+  addEventListener('resize', () => { if (!done) { layout(); camX = null; } });
+  D.querySelector('.skip').focus();
+  requestAnimationFrame(frame);
+}
+function introOnce() {
+  let seen = false;
+  try { seen = localStorage.getItem('2md_intro_seen') === '1'; localStorage.setItem('2md_intro_seen', '1'); } catch (e) { seen = true; }
+  if (!seen) startDrive();
 }
 function home() {
   const latest = DATA.slice(0, 6);
@@ -881,7 +1029,7 @@ function route() {
   document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#' + active ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (p) { app.innerHTML = article(p); document.title = p.title + ' · 2 Minute Drill'; }
   else if (sport) { app.innerHTML = section(sport); fillList(sport); document.title = SPORT[sport] + ' · 2 Minute Drill'; }
-  else { app.innerHTML = home(); fillSearch(); document.title = '2 Minute Drill'; }
+  else { app.innerHTML = home(); fillSearch(); introOnce(); document.title = '2 Minute Drill'; }
   window.scrollTo(0, 0);
 }
 
