@@ -337,6 +337,22 @@ footer .cspn{margin-inline-end:6px}
 .wtabs button[aria-selected=true]{background:var(--turf);border-color:var(--turf);color:#fff}
 .wtabs button[aria-selected=true] small{color:#d9e6dc}
 .pastlink{display:inline-block;margin:0 0 14px;font-weight:700;color:var(--goldtext)}
+
+/* picks tracker */
+.pk-hero{display:grid;grid-template-columns:auto 1fr;gap:18px 28px;align-items:center;background:var(--board,#0b0f14);color:#fff;border-radius:14px;padding:22px 24px;margin:0 0 18px}
+.pk-rec{font-family:"Share Tech Mono",monospace;font-size:64px;line-height:1;color:var(--pylon,#ffb000)}
+.pk-sub{font-size:15px;opacity:.85}
+.pk-splits{display:flex;gap:10px;flex-wrap:wrap;grid-column:1/-1}
+.pk-splits span{background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px;font-weight:700;font-size:15px}
+.pk-list{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:8px}
+.pk-list li a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;border:1px solid rgba(0,0,0,.12);border-radius:10px;text-decoration:none;color:inherit;background:#fff}
+.pk-list li a:hover{border-color:var(--pylon,#ffb000)}
+.pk-ic{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}
+.pk-w{background:#2f855a}.pk-l{background:#c53030}.pk-p{background:#718096}
+.pk-g{font-weight:700}.pk-m{font-size:14px;opacity:.75}
+.pk-pick{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:18px;white-space:nowrap}
+.pickchip{display:inline-block;margin:6px 0 14px;padding:8px 14px;border-radius:8px;background:var(--pylon,#ffb000);color:#1a1200;font-weight:800}
+@media(max-width:560px){.pk-hero{grid-template-columns:1fr}.pk-rec{font-size:54px}}
 </style>
 </head>
 <body>
@@ -361,6 +377,7 @@ footer .cspn{margin-inline-end:6px}
       <a class="navlink" href="#college">College</a>
       <a class="navlink" href="#nba">NBA</a>
       <a class="navlink" href="#moments">Moments</a>
+      <a class="navlink" href="#picks">Picks</a>
       <a class="navlink" href="#teams">Teams</a>
       <a class="navlink" href="#players">Players</a>
     </nav>
@@ -987,6 +1004,37 @@ function fillSearch() {
     ${res.length > 12 ? `<p class="gcount">Showing the top 12. Add another word to narrow it down.</p>` : ''}`;
 }
 
+
+function pickResult(p) {
+  const r = byId[p.id.replace(/-preview$/, '-recap')];
+  if (!r || !r.final) return null;
+  const m = r.final.replace(/^Final score /, '').match(/^(.+?)\s+(\d+),?\s+(.+?)\s+(\d+)/);
+  if (!m) return null;
+  const a = m[1].trim(), b = m[3].trim(), sa = +m[2], sb = +m[4];
+  const win = sa >= sb ? a : b, k = x => x.toLowerCase().replace(/^(no\.\s*\d+|#\d+)\s+/, '');
+  const pk = k(p.pick), w = k(win);
+  return {won: w.includes(pk) || pk.includes(w), score: r.final.replace(/^Final score /, '').replace(/\.$/, ''), recap: r.id};
+}
+function tkey(t) { const m = (t || '').match(/(\d+):(\d+)/); if (!m) return '9999'; let h = +m[1] % 12; if (h < 11) h += 12; return String(h * 60 + +m[2]).padStart(4, '0'); }
+function picksPage() {
+  const ps = DATA.filter(p => p.kind === 'preview' && p.pick).sort((x, y) => y.date.localeCompare(x.date));
+  const rows = ps.map(p => ({p, r: pickResult(p)}));
+  const done = rows.filter(x => x.r), W = done.filter(x => x.r.won).length, L = done.length - W;
+  const split = s => { const d = done.filter(x => x.p.sport === s); const w = d.filter(x => x.r.won).length; return d.length ? `<span>${SPORT[s]} ${w}-${d.length - w}</span>` : ''; };
+  const pct = done.length ? Math.round(100 * W / done.length) + '% right' : 'No results yet';
+  const pend = rows.filter(x => !x.r), fin = rows.filter(x => x.r);
+  const li = x => { const p = x.p, r = x.r; const ic = r ? (r.won ? '<span class="pk-ic pk-w" aria-label="Win">✓</span>' : '<span class="pk-ic pk-l" aria-label="Loss">✗</span>') : '<span class="pk-ic pk-p" aria-label="Pending">•</span>';
+    return `<li><a href="#${r ? r.recap : p.id}">${ic}<span><span class="pk-g">${esc(p.name.replace(/ (Preview|Recap)$/, ''))}</span><br><span class="pk-m">${SPORT[p.sport]} · ${fdate(p.date)}${r ? ' · ' + esc(r.score) : (p.time ? ' · ' + esc(p.time) + (p.tv ? ' on ' + esc(p.tv) : '') : '')}</span></span><span class="pk-pick">${esc(p.pick)}</span></a></li>`; };
+  return `<section class="band"><div class="wrap">
+    <h1>My Picks</h1>
+    <p class="lede">Every game I preview, I make a pick. Here's how I'm doing. Started fresh on Dec. 4, 2026.</p>
+    <div class="pk-hero"><div class="pk-rec">${W}-${L}</div><div><b>${pct}</b><div class="pk-sub">${pend.length} pick${pend.length === 1 ? '' : 's'} still to be played</div></div>
+      <div class="pk-splits">${['nfl','college','nba'].map(split).join('')}</div></div>
+    ${pend.length ? `<h2>Upcoming picks</h2><ul class="pk-list">${pend.slice().sort((x, y) => (x.p.date + tkey(x.p.time)).localeCompare(y.p.date + tkey(y.p.time))).map(li).join('')}</ul>` : ''}
+    ${fin.length ? `<h2>Results</h2><ul class="pk-list">${fin.map(li).join('')}</ul>` : ''}
+    ${signup()}
+  </div></section>`;
+}
 function article(p) {
   const same = DATA.filter(x => x.sport === p.sport);
   const i = same.indexOf(p);
@@ -998,6 +1046,7 @@ function article(p) {
     ${shareHTML(p)}
     ${p.paras.map(t => `<p class="body">${fmt(t)}</p>`).join('')}
     ${p.hook ? `<p class="hook">${fmt(p.hook)}</p>` : ''}
+    ${p.kind === 'preview' && p.pick ? `<a class="pickchip" href="#picks">My pick: ${esc(p.pick)}</a>` : ''}
     ${(() => { const r = p.kind === 'preview' && byId[p.id.replace(/-preview$/, '-recap')]; return r ? `<a class="torecap" href="#${r.id}"><span class="trk">This game is over</span><span class="trs">${esc(r.final.replace(/^Final score /, '').replace(/\.$/, ''))}</span><span class="btn">Read the recap →</span></a>` : ''; })()}
     ${p.final ? finalHTML(p) : ''}
     ${p.stats.length ? `<section class="stats" aria-label="Stats"><h2>Stats</h2><ul>${p.stats.map(s => `<li>${fmt(s)}</li>`).join('')}</ul></section>` : ''}
@@ -1015,6 +1064,10 @@ function route() {
   if (h === 'moments') {
     document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#moments' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
     app.innerHTML = momentsPage(); document.title = 'Crazy moments · 2 Minute Drill'; window.scrollTo(0, 0); return;
+  }
+  if (h === 'picks') {
+    document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#picks' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    app.innerHTML = picksPage(); document.title = 'My Picks · 2 Minute Drill'; window.scrollTo(0, 0); return;
   }
   if (h === 'teams') {
     document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#teams' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));

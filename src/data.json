@@ -75,7 +75,6 @@
   "final": "",
   "next": "",
   "hook": "Auburn @ Alabama Saturday at 7:30. Can Golesh win his first Iron Bowl, or will Alabama keep its playoff hopes alive?",
-  "pick": "Alabama",
   "time": "7:30",
   "tv": "ABC"
  },
@@ -97,7 +96,6 @@
   "final": "",
   "next": "",
   "hook": "Washington @ Oregon Saturday night. Can the Ducks punch their ticket to the Big Ten title game, or will the Huskies ruin their season?",
-  "pick": "Oregon",
   "time": "",
   "tv": ""
  },
@@ -119,7 +117,6 @@
   "final": "",
   "next": "",
   "hook": "Lakers @ Grizzlies - can Luka keep his MVP case going or will Memphis win 4 straight?",
-  "pick": "Lakers",
   "time": "4:00",
   "tv": ""
  },
@@ -141,7 +138,6 @@
   "final": "",
   "next": "",
   "hook": "Celtics @ Spurs - can Boston finally win a close game or will Wemby and the Spurs keep rolling?",
-  "pick": "Spurs",
   "time": "4:00",
   "tv": "NBA TV"
  },
@@ -255,7 +251,6 @@
   "final": "",
   "next": "",
   "hook": "LSU @ Tennessee Saturday at 3:30. Can Kiffin finally win a big road game, or will Neyland and Bishop send him home with another loss?",
-  "pick": "Tennessee",
   "time": "3:30",
   "tv": "ABC"
  },
@@ -335,7 +330,6 @@
   "final": "",
   "next": "",
   "hook": "Black Friday Broncos @ Steelers. Can Rudolph save the Steelers season, or will the Broncos make it 7 straight?",
-  "pick": "Broncos",
   "time": "3:00",
   "tv": "Prime Video"
  },
@@ -357,7 +351,6 @@
   "final": "",
   "next": "",
   "hook": "Saints @ Bengals Sunday at 1:00. Can the Bengals bounce back from Monday night, or will the rested Saints pull off the upset?",
-  "pick": "Bengals",
   "time": "1:00",
   "tv": "CBS"
  },
@@ -379,7 +372,6 @@
   "final": "",
   "next": "",
   "hook": "Ravens @ Texans Sunday at 1:00. Can the Ravens end their 6 game losing streak, or will the Texans keep climbing?",
-  "pick": "Texans",
   "time": "1:00",
   "tv": "CBS"
  },
@@ -401,7 +393,6 @@
   "final": "",
   "next": "",
   "hook": "Giants @ Colts Sunday at 1:00. Can the Giants keep rolling, or will Richardson give the Colts a spark?",
-  "pick": "Giants",
   "time": "1:00",
   "tv": "FOX"
  },
@@ -423,7 +414,6 @@
   "final": "",
   "next": "",
   "hook": "Jets @ Dolphins Sunday at 1:00. Can the Jets get revenge and win 2 straight, or will McCord finally get his first touchdown?",
-  "pick": "Jets",
   "time": "1:00",
   "tv": "CBS"
  },
@@ -445,7 +435,6 @@
   "final": "",
   "next": "",
   "hook": "Falcons @ Vikings Sunday at 1:00. Will Cousins get his revenge, or can Penix and Bijan pull off the upset?",
-  "pick": "Vikings",
   "time": "1:00",
   "tv": "FOX"
  },
@@ -467,7 +456,6 @@
   "final": "",
   "next": "",
   "hook": "Titans @ Jaguars Sunday at 1:00. Will the Jaguars bounce back in a big way, or can the Titans finally keep a game close?",
-  "pick": "Jaguars",
   "time": "1:00",
   "tv": "FOX"
  },
@@ -489,7 +477,6 @@
   "final": "",
   "next": "",
   "hook": "Patriots @ Chargers Sunday at 4:05. Can DeVito get the Patriots back on track, or will the Chargers finally get win number 2?",
-  "pick": "Patriots",
   "time": "4:05",
   "tv": "CBS"
  },
@@ -511,7 +498,6 @@
   "final": "",
   "next": "",
   "hook": "Commanders @ Cardinals Sunday at 4:25. Can Washington make it 3 straight, or will the Cardinals finally find some offense?",
-  "pick": "Commanders",
   "time": "4:25",
   "tv": "FOX"
  },
@@ -533,7 +519,6 @@
   "final": "",
   "next": "",
   "hook": "Seahawks @ 49ers Sunday at 4:25. Will the Niners pull away in the NFC West, or can Seattle get revenge?",
-  "pick": "49ers",
   "time": "4:25",
   "tv": "FOX"
  },
@@ -555,7 +540,6 @@
   "final": "",
   "next": "",
   "hook": "Raiders @ Browns Sunday Night Football. Can Mendoza get his first career win in primetime, or will Watson pull off another 4th quarter comeback?",
-  "pick": "Browns",
   "time": "8:20",
   "tv": "NBC"
  },
@@ -805,7 +789,6 @@
   "final": "",
   "next": "",
   "hook": "MNF Panthers @ Bucs - can Carolina stop the run and take control of the NFC South, or will Bucky and the Bucs run all over them again?",
-  "pick": "Panthers",
   "time": "8:15",
   "tv": "ESPN"
  },
@@ -827,7 +810,6 @@
   "final": "",
   "next": "",
   "hook": "Nuggets @ Pistons - can Murray and Jokic win in Detroit or will the Pistons defense shut them down again?",
-  "pick": "Nuggets",
   "time": "7:00",
   "tv": ""
  },
@@ -849,7 +831,6 @@
   "final": "",
   "next": "",
   "hook": "Celtics @ Mavericks - can Boston finally get a spark or will Flagg and the Mavs make it 6 straight?",
-  "pick": "Mavericks",
   "time": "8:00",
   "tv": ""
  },
@@ -988,7 +969,6 @@
   "next": "",
   "hook": "Grizzlies @ 76ers - can LeBron and Embiid get Philly back on track or will Memphis keep winning on the road?",
   "week": "Week of Nov. 29",
-  "pick": "76ers",
   "time": "7:00",
   "tv": ""
  },
@@ -1010,7 +990,6 @@
   "next": "",
   "hook": "Hawks @ Heat - can Atlanta make it 7 straight or will Giannis and the Heat beat them again?",
   "week": "Week of Nov. 29",
-  "pick": "Heat",
   "time": "7:30",
   "tv": ""
  },
@@ -1118,7 +1097,6 @@
   "final": "",
   "next": "",
   "hook": "TNF Chiefs @ Rams - can Mahomes bounce back from Buffalo, or will the Rams run their win streak to 6?",
-  "pick": "Chiefs",
   "time": "8:15",
   "tv": "Prime Video"
  },
@@ -1140,7 +1118,6 @@
   "final": "",
   "next": "",
   "hook": "Nuggets @ 76ers - can Murray and Jokic stop the losing streak, or will Maxey keep Philly on top of the East?",
-  "pick": "Nuggets",
   "time": "7:00",
   "tv": "NBA TV"
  },
@@ -1162,7 +1139,6 @@
   "final": "",
   "next": "",
   "hook": "Grizzlies @ Pistons - can Memphis keep winning on the road on a back to back, or will Detroit keep winning without Cade?",
-  "pick": "Pistons",
   "time": "7:00",
   "tv": ""
  },
@@ -1245,7 +1221,6 @@
   "final": "",
   "next": "",
   "hook": "Cavaliers @ Bulls - can Mitchell end the Cavs losing streak, or will the Bulls make it 5 straight?",
-  "pick": "Cavaliers",
   "time": "8:00",
   "tv": "NBA TV"
  },
@@ -1340,13 +1315,13 @@
    "The ACC title game is Saturday at noon on ABC in Charlotte, and it is a rematch from September. Both teams are **11-1**, and Wake's only loss was **33-20** to Miami back on Sept. 18. Since then Wake has won **9 straight**, and Miami is trying to win its first ACC title ever since joining the league in 2004.",
    "Wake Forest has a really good offense that scores **43.3 points** a game, and Gio Lopez has been great with **23 touchdown passes and just 1 pick** plus **11 rushing touchdowns**. The bad news is that leading rusher Ty Clark III is out for the season, so freshman Deuce Lawrence has to step up. In the first game Miami held Wake to only **22 rushing yards** and pressured Lopez on more than half his dropbacks, so the line has to be way better this time.",
    "Miami has Darian Mensah, who leads the country completing **75.1%** of his passes with **34 touchdowns and 4 picks**. The big news is Malachi Toney is back from ankle surgery and he has **1,027 yards and 13 touchdowns** in only 8 games. Miami's offense didn't score 38 in any game he missed, so having him back is huge. Their run defense is also really good, giving up just **68.6 yards** a game which is second in the country.",
-   "Miami is favored by 3, and I think this one is close the whole way. I expect Miami to win because of Toney and because their defense already shut down Wake once, but if Lopez gets time this could go the other way."
+   "Miami is favored by 3, and I think this one is close the whole way. I'm going with Wake Forest though, because they have won 9 straight since that loss to Miami and I think Gio Lopez gets his revenge with the ACC title on the line."
   ],
   "stats": [],
   "final": "",
   "next": "",
   "hook": "Wake Forest vs. Miami - can Wake get revenge, or will Miami finally win the ACC?",
-  "pick": "Miami",
+  "pick": "Wake Forest",
   "time": "12:00",
   "tv": "ABC"
  },
@@ -1575,13 +1550,13 @@
    "This is one of the best games of the week, as the Jaguars go to Soldier Field Sunday at 1:00 on FOX to play the Bears. Chicago is **9-2** and has won **6 straight**, most recently that crazy 39-35 win over the Lions where they took their first lead with 3 seconds left. The Jaguars are **8-3** and lead the AFC South after rolling the Titans 37-20.",
    "Caleb Williams is playing really well right now and threw for **345 yards** on Thanksgiving, with Rome Odunze making the game winner. The worry for Chicago is turnovers, as they have **20 giveaways** this season, and the Jaguars defense only gives up **17 points a game**.",
    "Trevor Lawrence was super efficient last week going **25 for 31**, and Chris Rodriguez ran for 3 touchdowns. Jacksonville might be without Brenton Strange who got a concussion, so Travis Hunter and Jakobi Meyers have to step up.",
-   "The Bears are favored by **3.5**. I think this is a really close game and could be a Super Bowl preview, but I'll take the Bears at home since Caleb keeps finding ways to win late."
+   "The Bears are favored by **3.5**. I think this is a really close game and could be a Super Bowl preview, but I'm taking the Jaguars on the road, since their defense only gives up 17 a game and the Bears turn it over way too much."
   ],
   "stats": [],
   "final": "",
   "next": "",
   "hook": "Jaguars @ Bears - can Chicago make it 7 straight, or will the Jaguars defense cool off Caleb?",
-  "pick": "Bears",
+  "pick": "Jaguars",
   "time": "1:00",
   "tv": "FOX"
  },
@@ -1782,5 +1757,49 @@
   "pick": "Seahawks",
   "time": "8:15",
   "tv": "ESPN/ABC"
+ },
+ {
+  "id": "celtics-vs-pistons-preview",
+  "title": "NBA Cup Quarterfinal: Celtics vs. Pistons Preview",
+  "name": "Celtics vs. Pistons Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Nov. 29",
+  "date": "2026-12-05",
+  "time": "7:30",
+  "tv": "Prime Video",
+  "paras": [
+   "The NBA Cup quarterfinals finish up Saturday night, starting with the Celtics going to Detroit at 7:30 on Prime Video. The Pistons are **14-7** and the 1 seed in the East bracket, and they have been winning even without their best guys, beating the Grizzlies 97-89 and the Nuggets 112-99 this week without Cade or Duren. The Celtics are **14-8** and finally found a spark, blowing out the Mavs 125-101 after losing 6 of 7.",
+   "The big question is who plays for Detroit. Cade missed the last few games with a knee injury and Duren was out with a hamstring, and there is talk they could both be back for this one. Even without them, guys keep stepping up, like Daniss Jenkins with **24 points** against Memphis and John Collins with a season high **33** against Denver.",
+   "Boston has to make threes to win this, and they make **16 a game** which is the most in the NBA. Tatum was great against Dallas with **22 points, 7 rebounds and 10 assists**, and he finally got help from Pritchard and Scheierman. The Celtics also have to take care of the ball, because Detroit gets **9.8 steals a game** and lives off turnovers.",
+   "The Pistons already beat Boston once this season. I think Detroit wins at home and moves on to the semis, especially if Cade is back, since that defense is just too good right now."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Celtics @ Pistons - can Tatum and the Celtics shoot their way to the semis, or will Detroit keep winning no matter who plays?",
+  "pick": "Pistons"
+ },
+ {
+  "id": "grizzlies-vs-trail-blazers-preview",
+  "title": "NBA Cup Quarterfinal: Grizzlies vs. Trail Blazers Preview",
+  "name": "Grizzlies vs. Trail Blazers Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Nov. 29",
+  "date": "2026-12-05",
+  "time": "10:00",
+  "tv": "Prime Video",
+  "paras": [
+   "The last NBA Cup quarterfinal is Saturday night at 10:00 on Prime Video, as the Grizzlies go to Portland to play the Trail Blazers. Portland is **15-7** and has been one of the best stories in the league, and they just beat Utah 118-109 on Thursday. Memphis is **15-8** but comes in on a **3 game losing streak** after losses to the Lakers, 76ers and Pistons.",
+   "Portland is banged up, as Damian Lillard has missed games with a calf injury and his status is unclear, and Shaedon Sharpe still hasn't played this season. They have been fine without them though, because Deni Avdija is playing like an All-Star, averaging **23.9 points a game**, and he had **27 points, 8 rebounds and 10 assists** against Utah. Ja Morant is also back from his injury, so they have plenty of guys who can score.",
+   "Memphis has to fix the turnovers, because they gave it away **25 times** against Detroit and lost a game they could have won. Cedric Coward has been their best player lately with **24 points** against Philly, but they have to finish games better, as they only scored 12 points in the 4th quarter against the Sixers.",
+   "Portland gets this one at home. I think the Blazers win and move on to the semis, since Avdija is playing at a really high level and Memphis has been sloppy with the ball."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Grizzlies @ Trail Blazers - can Memphis snap its 3 game skid, or will Avdija carry Portland to the semis?",
+  "pick": "Trail Blazers"
  }
 ]
