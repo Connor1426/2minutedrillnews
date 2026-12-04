@@ -52,21 +52,44 @@ def row(href, left, right=""):
 def block(rows):
     return f'<tr><td style="padding:0 18px"><table width="100%" cellpadding="0" cellspacing="0">{rows}</table></td></tr>'
 
+
+def pick_record():
+    import re as _re
+    byid = {p["id"]: p for p in DATA}
+    w = l = 0
+    k = lambda x: _re.sub(r"^(no\.\s*\d+|#\d+)\s+", "", x.lower())
+    for p in DATA:
+        if p["kind"] != "preview" or not p.get("pick"): continue
+        r = byid.get(p["id"].replace("-preview", "-recap"))
+        if not r or not r.get("final"): continue
+        m = _re.match(r"^(.+?)\s+(\d+),?\s+(.+?)\s+(\d+)", _re.sub(r"^Final score ", "", r["final"]))
+        if not m: continue
+        win = m.group(1) if int(m.group(2)) >= int(m.group(4)) else m.group(3)
+        if k(p["pick"]) in k(win) or k(win) in k(p["pick"]): w += 1
+        else: l += 1
+    return w, l
+
 if kind == "saturday":
     # previews for games from this Saturday through Monday
     lo, hi = today, today + dt.timedelta(days=2)
-    pv = [p for p in DATA if p["kind"] == "preview" and p["sport"] in ("college", "nfl") and lo.isoformat() <= p["date"] <= hi.isoformat()]
+    pv = [p for p in DATA if p["kind"] == "preview" and p["sport"] in ("college", "nfl", "nba") and lo.isoformat() <= p["date"] <= hi.isoformat()]
     if not pv:
         print("NOTHING-NEW"); sys.exit(0)
     body = ""
-    for sp, name in (("college", "COLLEGE FOOTBALL"), ("nfl", "NFL")):
+    W, Lo = pick_record()
+    if any(p.get("pick") for p in pv):
+        body += (f'<tr><td style="padding:16px 18px 0"><a href="{SITE}/#picks" style="display:block;background:#0b0f14;border-radius:12px;padding:14px 18px;text-decoration:none">'
+                 f'<span style="{F}font-weight:bold;font-size:13px;letter-spacing:1.5px;color:#e3a72f">MY PICKS RECORD</span><br>'
+                 f'<span style="font-family:Menlo,Consolas,monospace;font-size:34px;font-weight:bold;color:#ffb000">{W}-{Lo}</span>'
+                 f'<span style="{F}font-size:15px;color:#f5efe2"> &nbsp;See every pick &rarr;</span></a></td></tr>')
+    for sp, name in (("college", "COLLEGE FOOTBALL"), ("nfl", "NFL"), ("nba", "NBA")):
         L = sorted([p for p in pv if p["sport"] == sp], key=lambda p: p["date"])
         if L:
-            body += head(f"{name} &middot; {len(L)} PREVIEW{'S' if len(L) > 1 else ''}") + block("".join(row(f"{SITE}/#{p['id']}", e(short_title(p)), "Read &rarr;") for p in L))
+            body += head(f"{name} &middot; {len(L)} PREVIEW{'S' if len(L) > 1 else ''}") + block("".join(row(f"{SITE}/#{p['id']}", e(short_title(p)), (f"Pick: {e(p['pick'])}" if p.get("pick") else "Read &rarr;")) for p in L))
     subject = f"This weekend's previews are out ({today.strftime('%b')}. {today.day})"
-    content = shell("Every college and NFL preview for this weekend is up.", "SATURDAY &middot; PREVIEW DAY",
+    content = shell("Every preview for this weekend is up, with my picks.", "SATURDAY &middot; PREVIEW DAY",
                     "This weekend's previews are out",
-                    "Every college and NFL game I'm watching this weekend, with the key stats, injuries and storylines. Tap a game to read it.",
+                    "Every game I'm watching this weekend, with the key stats, injuries, storylines and my pick. Tap a game to read it.",
                     body, "Read every preview", SITE)
 else:
     # recaps for games from last Thursday through Sunday
