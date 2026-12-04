@@ -1437,5 +1437,64 @@
   "pick": "Spurs",
   "time": "9:30",
   "tv": "Prime Video"
+ },
+ {
+  "id": "chiefs-vs-rams-recap",
+  "title": "Week 13: Chiefs vs. Rams Recap",
+  "name": "Chiefs vs. Rams Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 13",
+  "date": "2026-12-03",
+  "paras": [
+   "The Chiefs bounced back from Buffalo, beating the Rams **17-10** on Thursday Night Football to move to **9-3** and first in the AFC West. The Rams fall to **7-5** and their **5 game winning streak** is over.",
+   "This was the low scoring game I expected. Justin Tucker, who the Chiefs just brought up to replace Harrison Butker, hit **3 field goals** in the first half and Kansas City led 9-7 at the break after Stafford found rookie Max Klare for a touchdown. McManus put the Rams up 10-9 in the 3rd, but Kenneth Walker punched in a 5 yard touchdown with 10:55 left and Mahomes hit Kelce for the 2 point conversion.",
+   "The Chiefs moved the ball fine with **399 total yards** and went **9 for 16** on third down, way better than the 2 for 11 in Buffalo. The problem was finishing drives, as Mahomes threw **2 interceptions** and Tucker missed a 49 yarder. The Rams couldn't get anything going through the air with just **126 passing yards**.",
+   "One thing that stood out for me was the Chiefs defense, who held the Rams to only 10 points. Chris Jones was a monster with **2 sacks**, and the biggest one came on 4th and 2 with about 4:30 left to end the Rams last real chance. Blake Corum was the one guy they couldn't stop, as he ran for **107 yards** for his third straight 100 yard game. Mahomes went **28 for 43 for 315 yards** and Walker had **60 yards and the go ahead touchdown** in his first game back. In my preview I picked the Chiefs to win a low scoring game and that's exactly what happened, but I was wrong about Stafford, as he didn't throw a pick for the first time in 6 games. I think the Rams really miss Puka and Adams, because nobody on that team can get open.",
+   "Overall, this was not pretty, but after Buffalo the Chiefs just needed a win and the defense got it done. The Rams have to fix the passing game fast, especially with Myles Garrett leaving with a hamstring injury and a trip to San Francisco next."
+  ],
+  "stats": [
+   "Patrick Mahomes **28/43 315 passing yards** 2 interceptions",
+   "Matthew Stafford 14/22 126 passing yards 1 passing TD",
+   "Kenneth Walker III 20 carries 60 rushing yards **1 rushing TD**",
+   "Blake Corum **19 carries 107 rushing yards**",
+   "Josh Downs 8 receptions 86 receiving yards",
+   "Max Klare 1 reception 16 receiving yards 1 receiving TD",
+   "Chris Jones **2 sacks**",
+   "Justin Tucker 3/4 field goals (49, 34 and 32 yards)",
+   "Total yards **Chiefs 399, Rams 238**"
+  ],
+  "final": "Final score Chiefs 17 Rams 10.",
+  "next": "The 9-3 Chiefs will travel to the Bengals Sunday, December 13 at 1:00 on FOX.",
+  "hook": ""
+ },
+ {
+  "id": "cavaliers-vs-bulls-recap",
+  "title": "Cavaliers vs. Bulls Recap (Dec. 3)",
+  "name": "Cavaliers vs. Bulls Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Nov. 29",
+  "date": "2026-12-03",
+  "paras": [
+   "The Cavs finally stopped the bleeding, beating the Bulls **116-104** in Chicago to snap their **4 game losing streak** and move to **10-12**. The Bulls fall to **8-13** and their own **4 game win streak** is over.",
+   "This one was close in the first half with **9 lead changes**, and Cleveland only led 58-54 at half. The Cavs opened the 3rd on a **21-8** run, Chicago answered to cut it to 85-78 after three, and then the Cavs started the 4th on another **21-9** run to put it away.",
+   "Neither team shot it great, as the Cavs went **42.6%** from the field and just **12 for 37** from three, but they killed Chicago inside with **54 points in the paint** to just 30. The Bulls actually shot better from three at **16 for 43**, but they turned it over **21 times** and that was the difference.",
+   "One thing that stood out for me was Jarrett Allen, who I said had to dominate inside and he did with **22 points and 12 rebounds** on **7 for 9** shooting. Mitchell also had **22**, but he needed 21 shots and didn't go off like last time. The big news was Harden playing after being sick, and he had **19 points and 9 assists**. Sam Merrill gave them 14 off the bench with **4 steals**. For Chicago, Buddy Hield went **5 for 6** from three for 17, but Buzelis couldn't buy a bucket going 4 for 15 and Norman Powell was out again. In my preview I picked the Cavs to snap the streak and worried about Harden, but he played and that was the difference. I think Cleveland is a different team with Harden on the floor.",
+   "Overall, this was a win the Cavs needed bad, and now they go home and try to start a streak of their own. The Bulls have to take care of the ball, because 21 turnovers is way too many against anybody."
+  ],
+  "stats": [
+   "Jarrett Allen **22 points 12 rebounds** 2 blocks, 7/9 FG",
+   "Donovan Mitchell 22 points 6 rebounds 4 assists 3 steals, 9/21 FG 2/6 3PT",
+   "James Harden **19 points 9 assists**, 5/10 FG 4/7 3PT",
+   "Buddy Hield **17 points** 8 rebounds, 5/7 FG **5/6 3PT**",
+   "Matas Buzelis 16 points, 4/15 FG 1/5 3PT",
+   "Jalen Smith 13 points 10 rebounds, 5/9 FG 2/5 3PT",
+   "Cavaliers 42.6% FG, 12/37 3PT, 24/30 FT | Bulls 40.0% FG, 16/43 3PT, 20/26 FT",
+   "Turnovers Bulls **21**, Cavaliers 12 | Rebounds Bulls 49, Cavaliers 46 | Points in the paint Cavaliers **54**, Bulls 30"
+  ],
+  "final": "Final score Cavaliers 116 Bulls 104.",
+  "next": "The 10-12 Cavaliers will host the Magic Sunday, while the 8-13 Bulls will play the Nets Monday.",
+  "hook": ""
  }
 ]
