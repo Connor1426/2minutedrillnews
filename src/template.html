@@ -353,6 +353,7 @@ footer .cspn{margin-inline-end:6px}
 .pk-pick{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:18px;white-space:nowrap}
 .pickchip{display:inline-block;margin:6px 0 14px;padding:8px 14px;border-radius:8px;background:var(--pylon,#ffb000);color:#1a1200;font-weight:800}
 @media(max-width:560px){.pk-hero{grid-template-columns:1fr}.pk-rec{font-size:54px}}
+.aidisc{margin:22px 0 0;padding-top:10px;border-top:1px solid rgba(0,0,0,.12);font-size:13px;opacity:.65;font-style:italic}
 </style>
 </head>
 <body>
@@ -1051,6 +1052,7 @@ function article(p) {
     ${p.final ? finalHTML(p) : ''}
     ${p.stats.length ? `<section class="stats" aria-label="Stats"><h2>Stats</h2><ul>${p.stats.map(s => `<li>${fmt(s)}</li>`).join('')}</ul></section>` : ''}
     ${p.next ? `<p class="next">${fmt(p.next)}</p>` : ''}
+    <p class="aidisc">AI-assisted sports analysis</p>
     ${(() => { const v = p.kind === 'recap' && byId[p.id.replace(/-recap$/, '-preview')]; return v ? `<p class="topreview"><a href="#${v.id}">← Read my preview of this game</a></p>` : ''; })()}
     <nav class="prevnext" aria-label="More stories">
       ${newer ? `<a class="back" href="#${newer.id}">← ${esc(newer.title)}</a>` : '<span></span>'}
