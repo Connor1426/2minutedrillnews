@@ -585,9 +585,9 @@ function startDrive() {
     if (t > 9.6 && t < 10.5) { big.className = 'big sack'; big.textContent = 'SACK!'; big.style.opacity = 1; big.style.setProperty('--bs', 1 + Math.max(0, .3 - (t - 9.6))); }
     else if (t > 12.9 && t < 14.2) { big.className = 'big'; big.innerHTML = "IT'S<br>GOOD!"; big.style.opacity = 1; big.style.setProperty('--bs', .7 + Math.min(.3, (t - 12.9) * 1.5)); }
     else big.style.opacity = 0;
-    conf.forEach((e, i) => { const f = Math.max(0, t - 12.9 - (i % 9) * 0.05); e.style.opacity = f > 0 && t < 15 ? 1 : 0; e.style.transform = `translateY(${f * 70}vh) rotate(${f * 600}deg)`; });
+    conf.forEach((e, i) => { const f = Math.max(0, t - 12.9 - (i % 9) * 0.05); e.style.opacity = f > 0 && t < 14.6 ? 1 : 0; e.style.transform = `translateY(${f * 70}vh) rotate(${f * 600}deg)`; });
     card.style.opacity = cl((t - 13.9) / 0.5, 0, 1);
-    if (t > 15.2) return close();
+    if (t > 17.4) return close();
     requestAnimationFrame(frame);
   }
   function close() { if (done) return; done = true; D.classList.add('out'); document.body.style.overflow = ''; setTimeout(() => D.remove(), 650); }
