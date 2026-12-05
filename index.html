@@ -420,6 +420,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 const plain = s => String(s).replace(/\*\*/g, '');
 const fdate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'});
+const ftime = p => (p && p.kind === 'preview' && p.time) ? p.time + ' PM ET' + (p.tv ? ' on ' + p.tv : '') : '';
+const fwhen = p => fdate(p.date) + (ftime(p) ? ' · ' + ftime(p) : '');
 const byId = Object.fromEntries(DATA.map(p => [p.id, p]));
 let state = {kind:'all', q:'', week:'all', player:'', pweek:'all', hw:0, tsort:'rec', tview:'div', tq:'', tteam:'', tleague:'nfl'};
 try { const k = localStorage.getItem('4i-kind'); if (k) state.kind = k; } catch(e) {}
@@ -439,7 +441,7 @@ function strip(p, big) {
   const side = (name, score, cls) => `<span class="tm ${cls}" style="--tc:${teamColor(name)}"><i></i><b>${esc(cleanTeam(name))}</b>${score === '' ? '' : `<em>${score}</em>`}</span>`;
   if (r) return `<div class="sstrip${big ? ' big' : ''}">${side(r.w, r.ws, 'w')}${side(r.l, r.ls, 'l')}<span class="mid">FINAL${r.ot ? ' ' + esc(r.ot.replace(/[()]/g, '')) : ''}</span></div>`;
   const m = matchup(p);
-  if (m) return `<div class="sstrip pre${big ? ' big' : ''}">${side(m[0], '', 'a')}${side(m[1], '', 'h')}<span class="mid">${fdate(p.date).toUpperCase()}</span></div>`;
+  if (m) return `<div class="sstrip pre${big ? ' big' : ''}">${side(m[0], '', 'a')}${side(m[1], '', 'h')}<span class="mid">${(fdate(p.date).replace(/, \d{4}$/, '') + (p.time ? ' · ' + p.time + ' PM ET' : '')).toUpperCase()}</span></div>`;
   return '';
 }
 function topStories() {
@@ -453,7 +455,7 @@ function topStories() {
     <a class="lead" href="#${lead.id}">
       ${strip(lead, true)}
       <div class="leadbody">
-        <div class="meta"><span class="cspn" aria-label="CSPN">CSPN</span>${chips(lead)}<span>${fdate(lead.date)}</span><span class="by">By Connor Stern</span></div>
+        <div class="meta"><span class="cspn" aria-label="CSPN">CSPN</span>${chips(lead)}<span>${fwhen(lead)}</span><span class="by">By Connor Stern</span></div>
         <h2>${esc(lead.title.replace(/ Recap$/, ''))}</h2>
         <p>${esc(plain(lead.paras[0] || ''))}</p>
         ${(lead.stats || []).length ? `<div class="keystats"><h4>Key stats</h4><ul>${lead.stats.slice(0, 5).map(x => `<li>${fmt(x)}</li>`).join('')}</ul></div>` : ''}
@@ -462,14 +464,14 @@ function topStories() {
     </a>
     <aside class="toplist" aria-label="Top stories">
       <h3><span class="cspn" aria-label="CSPN">CSPN</span> Top Stories</h3>
-      <ol>${rest.map(p => { const r = parseFinal(p.final); return `<li><a href="#${p.id}"><span class="tmeta">${chips(p)}${r ? `<span class="tscore">${esc(cleanTeam(r.w))} ${r.ws}, ${esc(cleanTeam(r.l))} ${r.ls}</span>` : `<span class="tscore up">Up next · ${fdate(p.date)}</span>`}</span><span class="th">${esc(p.title)}</span></a></li>`; }).join('')}</ol>
+      <ol>${rest.map(p => { const r = parseFinal(p.final); return `<li><a href="#${p.id}"><span class="tmeta">${chips(p)}${r ? `<span class="tscore">${esc(cleanTeam(r.w))} ${r.ws}, ${esc(cleanTeam(r.l))} ${r.ls}</span>` : `<span class="tscore up">Up next · ${fwhen(p)}</span>`}</span><span class="th">${esc(p.title)}</span></a></li>`; }).join('')}</ol>
     </aside>
   </div></section>`;
 }
 
 const card = p => `<a class="card" href="#${p.id}">
   ${strip(p)}
-  <div class="meta">${chips(p)}<span>${fdate(p.date)}</span></div>
+  <div class="meta">${chips(p)}<span>${fwhen(p)}</span></div>
   <h3>${esc(p.title)}</h3>
   <p>${esc(plain(p.paras[0] || ''))}</p></a>`;
 
@@ -738,7 +740,7 @@ function gameOfWeek(H) {
     </div>
     <div class="gbody">
       <h3>${esc(p.title)}</h3>
-      <div class="byline"><span>By Connor Stern · ${fdate(p.date)}</span></div>
+      <div class="byline"><span>By Connor Stern · ${fwhen(p)}</span></div>
       ${lead.map(t => `<p class="body">${fmt(t)}</p>`).join('')}
       <details>
         <summary><span class="more">Keep reading the recap ↓</span><span class="less">Show less ↑</span></summary>
@@ -848,7 +850,7 @@ function fillPlayers() {
   const nStats = res.reduce((a, r) => a + r.stats.length, 0), nMoms = res.reduce((a, r) => a + r.moms.length, 0);
   el.innerHTML = tabs + `<p class="sub">${esc(state.player)}${state.pweek === 'all' ? '' : ' in ' + esc(state.pweek)} shows up in ${res.length} ${res.length === 1 ? 'piece' : 'pieces'}, with ${nStats} stat ${nStats === 1 ? 'line' : 'lines'} and ${nMoms} ${nMoms === 1 ? 'moment' : 'moments'}.</p>` +
     res.map(r => `<div class="pgroup">
-      <div class="meta">${chips(r.p)}<span>${esc(r.p.week)} · ${fdate(r.p.date)}</span></div>
+      <div class="meta">${chips(r.p)}<span>${esc(r.p.week)} · ${fwhen(r.p)}</span></div>
       <h3><a href="#${r.p.id}">${esc(r.p.title)}</a></h3>
       ${r.stats.length ? `<ul class="pstats">${r.stats.map(s => `<li>${fmt(s)}</li>`).join('')}</ul>` : ''}
       ${r.moms.length ? `<ul class="pmom">${r.moms.map(m => `<li>${hl(m, r.terms)}</li>`).join('')}</ul>` : ''}
@@ -1050,7 +1052,7 @@ function fillSearch() {
   const hl = t => { let h = esc(t); q.split(/\s+/).filter(w => w.length > 1).forEach(w => { h = h.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>'); }); return h; };
   box.innerHTML = `<p class="gcount">${res.length ? `${res.length} result${res.length === 1 ? '' : 's'} for “${esc(q)}”` : `Nothing yet for “${esc(q)}”. Try a team name or a last name.`}</p>
     ${pl ? `<a class="gplayer" href="#players" data-goplayer="${esc(pl)}">See every stat and moment for ${esc(pl)} →</a>` : ''}
-    <div class="grid">${res.slice(0, 12).map(p => `<a class="card" href="#${p.id}">${strip(p)}<div class="meta">${chips(p)}<span>${fdate(p.date)}</span></div><h3>${hl(p.title)}</h3><p>${hl(plain(p.paras[0] || ''))}</p></a>`).join('')}</div>
+    <div class="grid">${res.slice(0, 12).map(p => `<a class="card" href="#${p.id}">${strip(p)}<div class="meta">${chips(p)}<span>${fwhen(p)}</span></div><h3>${hl(p.title)}</h3><p>${hl(plain(p.paras[0] || ''))}</p></a>`).join('')}</div>
     ${res.length > 12 ? `<p class="gcount">Showing the top 12. Add another word to narrow it down.</p>` : ''}`;
 }
 
@@ -1092,7 +1094,7 @@ function article(p) {
   return `<article class="band"><div class="article">
     <a class="back" href="#${p.sport}">← All ${SPORT[p.sport]}</a>
     <h1>${esc(p.title)}</h1>
-    <div class="byline">${chips(p)}<span>By Connor Stern · ${fdate(p.date)}</span><span class="aiby">AI-assisted sports analysis</span></div>
+    <div class="byline">${chips(p)}<span>By Connor Stern · ${fwhen(p)}</span><span class="aiby">AI-assisted sports analysis</span></div>
     ${shareHTML(p)}
     ${p.paras.map(t => `<p class="body">${fmt(t)}</p>`).join('')}
     ${p.hook ? `<p class="hook">${fmt(p.hook)}</p>` : ''}
