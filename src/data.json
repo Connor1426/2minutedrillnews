@@ -1801,5 +1801,35 @@
   "next": "",
   "hook": "Grizzlies @ Trail Blazers - can Memphis snap its 3 game skid, or will Avdija carry Portland to the semis?",
   "pick": "Trail Blazers"
+ },
+ {
+  "id": "76ers-vs-hawks-recap",
+  "title": "NBA Cup Quarterfinal: 76ers vs. Hawks Recap (Dec. 4)",
+  "name": "76ers vs. Hawks Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Nov. 29",
+  "date": "2026-12-04",
+  "paras": [
+   "The Hawks are heading to Vegas, as Atlanta came back from down 13 in the third quarter to beat the 76ers **107-98** and knock Philly out of the NBA Cup. The Hawks move to **14-8** and the 76ers fall to **18-6**, and I had Philly in this one so that pick did not age well.",
+   "This game looked like it was going Philly's way for a long time. They led 59-51 at the half and Embiid hit a free throw to make it **78-65** with 4:19 left in the third, but then Atlanta went on a 12-2 run and the whole game flipped. The Hawks outscored the Sixers **30-16** in the 4th quarter and Philly just ran out of gas.",
+   "The shooting was the difference. Atlanta shot **51.9%** from the field and scored **58 points in the paint**, while Philly shot just **38.8%**. Maxey was 5 of 21 and VJ Edgecombe struggled too, as those two went **11 for 37** combined. The Hawks also killed them on the glass, winning the rebound battle **49-32**.",
+   "One thing that stood out for me was Aaron Wiggins off the bench. He scored all **18 of his points in the 4th quarter**, including two threes in an 8-0 run and a putback with 1:19 left, and that is a guy nobody was talking about before the game. Jalen Johnson was great again with **23 points, 9 rebounds and 6 assists**, Nickeil Alexander-Walker had **21** on 7 of 11 shooting, and Dyson Daniels went **8 for 10** with 17 points and 10 boards. On the other side LeBron had a season high **28 points** and hit 5 of 7 from three, and Embiid had **24 points and 9 assists**, so it's not like the stars didn't show up. I think the problem was everyone else, and I don't know why Philly kept letting Maxey jack up shots when he couldn't buy a bucket all night.",
+   "Overall, this is a big win for Atlanta, who reaches the NBA Cup semifinals for the first time. Philly is still one of the best teams in the East at 18-6, but they have to figure out who besides LeBron and Embiid is going to make shots when it matters."
+  ],
+  "stats": [
+   "Aaron Wiggins **18 points** (all in the 4th) 7 rebounds 3 assists",
+   "Jalen Johnson **23 points** 9 rebounds 6 assists, 8/13 FG",
+   "Nickeil Alexander-Walker 21 points, 7/11 FG",
+   "Dyson Daniels 17 points 10 rebounds, 8/10 FG",
+   "LeBron James **28 points** 4 rebounds 4 assists, 10/16 FG **5/7 3PT**",
+   "Joel Embiid **24 points** 7 rebounds 9 assists 3 steals 2 blocks",
+   "Tyrese Maxey 15 points, **5/21 FG**",
+   "Hawks **51.9% FG** | 76ers **38.8% FG**",
+   "Rebounds Hawks **49**, 76ers 32 | Points in the paint Hawks **58** | Turnovers Hawks 14, 76ers 10"
+  ],
+  "final": "Final score Hawks 107 76ers 98.",
+  "next": "The 14-8 Hawks move on to the NBA Cup semifinals in Las Vegas against the winner of Celtics vs. Pistons.",
+  "hook": ""
  }
 ]
