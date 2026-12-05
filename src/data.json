@@ -1831,5 +1831,33 @@
   "final": "Final score Hawks 107 76ers 98.",
   "next": "The 14-8 Hawks move on to the NBA Cup semifinals in Las Vegas against the winner of Celtics vs. Pistons.",
   "hook": ""
+ },
+ {
+  "id": "texas-tech-vs-utah-recap",
+  "title": "Big 12 Championship: No. 9 Texas Tech vs. No. 2 Utah Recap",
+  "name": "Texas Tech vs. Utah Recap",
+  "sport": "college",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-04",
+  "paras": [
+   "Utah stays perfect and wins the last Big 12 title game ever, coming back from **19 points** down to beat Texas Tech 34-33 at AT&T Stadium on a touchdown with **2 seconds** left. The Utes move to **13-0** and lock up a first round bye in their first College Football Playoff, while Tech falls to **11-2** and has to wait until Sunday to see where it lands.",
+   "This game looked like it was going Tech's way for most of the night, as Thomas Castellanos hit Micah Hudson for a touchdown in the 1st quarter and John Curry took a tipped Devon Dampier pass back for a pick six to make it 17-7. Tech led 33-14 with 1:48 left in the 3rd quarter, but then the Red Raiders couldn't get anything going, as they went three and out on **4 straight drives** for **-2 yards** while Utah scored **20 unanswered points**.",
+   "Castellanos was good for three quarters with **206 passing yards and 3 touchdowns**, and he also ran it **17 times for 77 yards**, but the offense disappeared when Tech needed one more first down. For Utah, Braden Pegan caught a 44 yard touchdown on 4th down in the 2nd quarter and a 25 yard touchdown late in the 3rd, and Dampier punched in a 1 yard run with 8:15 left to make it 33-28. Then Utah went **69 yards on 13 plays** and Dampier found Wayshawn Parker for a 5 yard touchdown with 2 seconds left to win it.",
+   "One thing that stood out for me was Dampier, who threw for **401 yards and 4 touchdowns** on 23 of 40 passing even with Tech in his face all night. The Tech defense sacked him **7 times** and A.J. Holmes Jr. had **2 sacks**, so they did get after him like I thought they would, but Dampier kept standing in there and making throws. Pegan was the guy he kept going to, as he had **10 catches for 244 yards and 2 touchdowns**, which set a Big 12 title game record for receiving yards. Dampier now has **45 total touchdowns** this season, which is a Utah record, and I think this game puts him right at the top of the Heisman race since he did it on the biggest stage with his team down 19. I picked Tech to beat him again and win back to back, and for three quarters it looked like I was right, but he finally got them.",
+   "Overall, Utah showed it can win even when it doesn't play its best, and that comeback should give them a ton of confidence going into the playoff as a top seed. Tech should still get in, but they have to be able to finish games, because you can't go three and out four straight times with a 19 point lead in a title game."
+  ],
+  "stats": [
+   "Devon Dampier **23/40 401 passing yards 4 passing TDs** 1 interception, 1 rushing TD",
+   "Thomas Castellanos 206 passing yards 3 passing TDs, 17 carries 77 rushing yards",
+   "Braden Pegan **10 receptions 244 receiving yards 2 receiving TDs**",
+   "Wayshawn Parker game-winning 5 yard receiving TD with 2 seconds left",
+   "A.J. Holmes Jr. **2 sacks** 2 tackles for loss",
+   "Texas Tech defense **7 sacks**, John Curry pick six",
+   "Texas Tech last 4 drives **4 three and outs for -2 yards**"
+  ],
+  "final": "Final score Utah 34 Texas Tech 33.",
+  "next": "The No. 2 Utes will have a first round bye and find out their College Football Playoff quarterfinal matchup on Selection Sunday, December 6.",
+  "hook": ""
  }
 ]
