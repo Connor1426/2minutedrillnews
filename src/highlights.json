@@ -1,9 +1,43 @@
 [
  {
-  "label": "Week of Dec. 1",
-  "title": "NFL Week 13",
+  "label": "Week of Nov. 29",
+  "title": "Championship week",
   "moments": [],
-  "potw": []
+  "potw": [
+   {
+    "sport": "college",
+    "name": "Devon Dampier",
+    "team": "Utah QB · vs. Texas Tech",
+    "line": "401 pass yds, 4 TD, 1 rush TD",
+    "link": "texas-tech-vs-utah-recap",
+    "cta": "Read the Utah recap",
+    "why": "Dampier got sacked 7 times and still brought Utah back from 19 down in the 4th, and his TD pass with 2 seconds left kept the perfect season alive."
+   },
+   {
+    "sport": "nba",
+    "name": "Victor Wembanyama",
+    "team": "Spurs C · vs. Mavericks",
+    "line": "40 pts, 13/21 FG, 6 reb, 2 blk",
+    "link": "spurs-vs-mavericks-recap",
+    "cta": "Read the Spurs recap",
+    "why": "Wemby went for 40 in Dallas to send the Spurs to the NBA Cup semis, and he hit the three that finally put the Mavs away."
+   },
+   {
+    "sport": "nfl",
+    "name": "Chris Jones",
+    "team": "Chiefs DT · vs. Rams",
+    "line": "2 sacks, game-sealing 4th down sack",
+    "link": "chiefs-vs-rams-recap",
+    "cta": "Read the Chiefs recap",
+    "why": "Jones was a monster on Thursday night and his sack on 4th and 2 late in the game ended the Rams last real chance."
+   }
+  ],
+  "gotw": {
+   "sport": "college",
+   "id": "wake-forest-vs-miami-recap",
+   "headline": "Wake Forest 34, Miami 31",
+   "why": "Tied 31-31 with six minutes left in the last ACC title game ever, Miami ran a fake field goal and Wake blew it up, then Calvert hit a 45 yarder and Wake got revenge for its only loss and locked up a playoff spot."
+  }
  },
  {
   "label": "Week of Nov. 23",
@@ -94,7 +128,7 @@
    {
     "sport": "nfl",
     "name": "DeVonta Smith",
-    "team": "Eagles WR \u00b7 vs. Cowboys",
+    "team": "Eagles WR · vs. Cowboys",
     "line": "11 catches, 200 yards, 2 TDs",
     "link": "eagles-vs-cowboys-recap",
     "cta": "Read the Eagles recap",
@@ -103,7 +137,7 @@
    {
     "sport": "college",
     "name": "Byrum Brown",
-    "team": "Auburn QB \u00b7 at No. 6 Alabama",
+    "team": "Auburn QB · at No. 6 Alabama",
     "line": "127 rush yds, 2 TDs, 134 pass yds, 1 TD",
     "link": "auburn-vs-alabama-recap",
     "cta": "Read the Iron Bowl recap",
@@ -112,7 +146,7 @@
    {
     "sport": "nba",
     "name": "Victor Wembanyama",
-    "team": "Spurs C \u00b7 vs. Celtics",
+    "team": "Spurs C · vs. Celtics",
     "line": "40 pts, 10 reb, 7 blk",
     "link": "celtics-vs-spurs-recap",
     "cta": "Read the Spurs recap",
