@@ -1069,7 +1069,7 @@ function pickResult(p) {
 }
 function tkey(t) { const m = (t || '').match(/(\d+):(\d+)/); if (!m) return '9999'; let h = +m[1] % 12; if (h < 11) h += 12; return String(h * 60 + +m[2]).padStart(4, '0'); }
 function picksPage() {
-  const ps = DATA.filter(p => p.kind === 'preview' && p.pick).sort((x, y) => y.date.localeCompare(x.date));
+  const ps = DATA.filter(p => p.kind === 'preview' && p.pick && p.sport !== 'nba').sort((x, y) => y.date.localeCompare(x.date));
   const rows = ps.map(p => ({p, r: pickResult(p)}));
   const done = rows.filter(x => x.r), W = done.filter(x => x.r.won).length, L = done.length - W;
   const split = s => { const d = done.filter(x => x.p.sport === s); const w = d.filter(x => x.r.won).length; return d.length ? `<span>${SPORT[s]} ${w}-${d.length - w}</span>` : ''; };
@@ -1098,7 +1098,7 @@ function article(p) {
     ${shareHTML(p)}
     ${p.paras.map(t => `<p class="body">${fmt(t)}</p>`).join('')}
     ${p.hook ? `<p class="hook">${fmt(p.hook)}</p>` : ''}
-    ${p.kind === 'preview' && p.pick ? `<a class="pickchip" href="#picks">My pick: ${esc(p.pick)}</a>` : ''}
+    ${p.kind === 'preview' && p.pick && p.sport !== 'nba' ? `<a class="pickchip" href="#picks">My pick: ${esc(p.pick)}</a>` : ''}
     ${(() => { const r = p.kind === 'preview' && byId[p.id.replace(/-preview$/, '-recap')]; return r ? `<a class="torecap" href="#${r.id}"><span class="trk">This game is over</span><span class="trs">${esc(r.final.replace(/^Final score /, '').replace(/\.$/, ''))}</span><span class="btn">Read the recap →</span></a>` : ''; })()}
     ${p.final ? finalHTML(p) : ''}
     ${p.stats.length ? `<section class="stats" aria-label="Stats"><h2>Stats</h2><ul>${p.stats.map(s => `<li>${fmt(s)}</li>`).join('')}</ul></section>` : ''}

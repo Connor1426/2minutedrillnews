@@ -59,7 +59,7 @@ def pick_record():
     w = l = 0
     k = lambda x: _re.sub(r"^(no\.\s*\d+|#\d+)\s+", "", x.lower())
     for p in DATA:
-        if p["kind"] != "preview" or not p.get("pick"): continue
+        if p["kind"] != "preview" or not p.get("pick") or p.get("sport") == "nba": continue
         r = byid.get(p["id"].replace("-preview", "-recap"))
         if not r or not r.get("final"): continue
         m = _re.match(r"^(.+?)\s+(\d+),?\s+(.+?)\s+(\d+)", _re.sub(r"^Final score ", "", r["final"]))
@@ -85,7 +85,7 @@ if kind == "saturday":
     for sp, name in (("college", "COLLEGE FOOTBALL"), ("nfl", "NFL"), ("nba", "NBA")):
         L = sorted([p for p in pv if p["sport"] == sp], key=lambda p: p["date"])
         if L:
-            body += head(f"{name} &middot; {len(L)} PREVIEW{'S' if len(L) > 1 else ''}") + block("".join(row(f"{SITE}/#{p['id']}", e(short_title(p)), (f"Pick: {e(p['pick'])}" if p.get("pick") else "Read &rarr;")) for p in L))
+            body += head(f"{name} &middot; {len(L)} PREVIEW{'S' if len(L) > 1 else ''}") + block("".join(row(f"{SITE}/#{p['id']}", e(short_title(p)), (f"Pick: {e(p['pick'])}" if p.get("pick") and p.get("sport") != "nba" else "Read &rarr;")) for p in L))
     subject = f"This weekend's previews are out ({today.strftime('%b')}. {today.day})"
     content = shell("Every preview for this weekend is up, with my picks.", "SATURDAY &middot; PREVIEW DAY",
                     "This weekend's previews are out",
