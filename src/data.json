@@ -1370,6 +1370,38 @@
   "tv": "FOX"
  },
  {
+  "id": "ucla-vs-indiana-recap",
+  "title": "Big Ten Championship: No. 14 UCLA vs. No. 11 Indiana Recap",
+  "name": "UCLA vs. Indiana Recap",
+  "sport": "college",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-05",
+  "paras": [
+   "Back to back for the Hoosiers, as No. 11 Indiana beat No. 14 UCLA **31-21** in the last Big Ten title game ever to win back to back Big Ten championships for the first time in school history. Indiana moves to **11-2** and locks up the Big Ten's playoff spot, while UCLA falls to **10-3**.",
+   "This game was a lot closer than I thought it would be, as UCLA went up 7-0 in the 1st quarter when Sammy Omosigho stripped Hoover and took it back **58 yards** for a touchdown. Then Stephen Daley strip sacked Dieffenbach and Isaiah Jones returned it 27 yards for a score. Indiana only led 17-14 at the half. UCLA made it 24-21 with 5:41 left, but Hoover hit Tyler Morris for a **43 yard touchdown** and Amare Ferrell picked off Dieffenbach to end it.",
+   "Indiana didn't need to throw much, as they ran it **49 times for 188 yards**. Turbo Richard had 94 yards and Lee Beebe Jr. had 88 and a touchdown. Hoover only threw 13 passes but went **8 for 13 for 115 yards** and 2 touchdowns.",
+   "One thing that stood out for me was the Indiana defense, which only let the UCLA offense score twice and forced 2 turnovers including the strip sack touchdown. Dieffenbach was **23 for 44 for 169 yards** with a touchdown and a pick, and he lost a fumble again after turning it over 5 times last week, so the ball security problems showed up again. Wayne Knight was the best player on the UCLA side with **116 rushing yards** and a touchdown. Becker only had 3 catches but he still had **47 yards** and a touchdown and broke the Indiana single season receiving record on a 40 yard catch in the 2nd quarter. I picked Indiana to win pretty easily and they did win, but it was not easy, and I think UCLA deserves credit for fighting back after getting blown out by USC.",
+   "Overall, Indiana is going to the playoff for the third straight year under Cignetti. Hoover can't keep putting the ball on the ground though, and UCLA now has to wait and see if 10 wins is enough for an at large spot."
+  ],
+  "stats": [
+   "Josh Hoover **8/13 115 passing yards 2 passing TDs**, 1 fumble",
+   "Turbo Richard 17 carries 94 rushing yards",
+   "Lee Beebe Jr. 18 carries 88 rushing yards 1 rushing TD",
+   "**Charlie Becker 3 receptions 47 receiving yards 1 receiving TD**",
+   "Tyler Morris 1 reception 43 receiving yards 1 receiving TD",
+   "Stephen Daley 1 strip sack, Isaiah Jones **27 yard fumble return TD**, Amare Ferrell 1 interception",
+   "Ty Dieffenbach 23/44 169 passing yards 1 passing TD 1 interception, 1 fumble",
+   "**Wayne Knight 15 carries 116 rushing yards 1 rushing TD**",
+   "Semaj Morgan 8 receptions 57 receiving yards",
+   "Sammy Omosigho **58 yard fumble return TD**",
+   "Turnovers Indiana 1, UCLA 2 | Penalties UCLA 12 for 111 yards"
+  ],
+  "final": "Final score Indiana 31 UCLA 21.",
+  "next": "The 11-2 Hoosiers and 10-3 Bruins will find out their College Football Playoff fate on Selection Sunday at noon.",
+  "hook": ""
+ },
+ {
   "week": "Week of Nov. 29",
   "id": "76ers-vs-hawks-preview",
   "title": "NBA Cup Quarterfinal: 76ers vs. Hawks Preview (Dec. 4)",
@@ -1779,6 +1811,37 @@
   "next": "",
   "hook": "Celtics @ Pistons - can Tatum and the Celtics shoot their way to the semis, or will Detroit keep winning no matter who plays?",
   "pick": "Pistons"
+ },
+ {
+  "id": "celtics-vs-pistons-recap",
+  "title": "NBA Cup Quarterfinal: Celtics vs. Pistons Recap",
+  "name": "Celtics vs. Pistons Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Nov. 29",
+  "date": "2026-12-05",
+  "paras": [
+   "The Celtics are headed to the NBA Cup semis, beating a shorthanded Pistons team **117-103** in Detroit to move to **15-8** on the year. Detroit falls to 14-8 and played without Cade and Duren again, so the 1 seed in the East bracket is going home early.",
+   "This game did not start well for Boston, as Detroit led 59-51 at halftime and was up by as many as 10 in the first half. But the Celtics completely flipped it in the 3rd quarter, outscoring Detroit **38-23**, and Derrick White scored 12 in the quarter after not even taking a shot in the first half. Boston then opened the 4th on a 10-2 run and Detroit couldn't get anything going after that.",
+   "The Celtics shot **53.6 percent** from the field and had six guys in double figures, including all five starters. Pritchard was huge off the bench with **23 points** on 11 for 18, and Jordan Walsh added 17. Paul George had 16 points and 10 rebounds, and Boston cleaned up the glass all night, winning the rebounding battle **46-31**.",
+   "One thing that stood out for me was Tatum, who had **27 points**, 7 rebounds and 6 assists on 10 for 20 shooting and 4 for 6 from three. He also had 3 blocks, which got him to **400 career blocks**. For Detroit, Ausar Thompson had a triple-double with **18 points, 13 rebounds and 10 assists**, Jenkins had 22 and Isaiah Joe had 21. The Pistons only turned it over 9 times compared to 17 for Boston, so they did win the turnover battle, but it didn't matter because they got beat bad on the boards and their bench only scored 18. I picked Detroit in this one and I was wrong, as I thought that defense would be enough even without Cade.",
+   "Overall, this was a really good road win for a Celtics team that was losing 6 of 7 not that long ago. They do have to clean up the turnovers before Atlanta though, because 17 giveaways against a better team could send them home."
+  ],
+  "stats": [
+   "**Jayson Tatum 27 points** 7 rebounds 6 assists 3 blocks, 10/20 FG 4/6 3PT",
+   "**Payton Pritchard 23 points**, 11/18 FG",
+   "Jordan Walsh 17 points",
+   "Paul George 16 points 10 rebounds",
+   "**Ausar Thompson 18 points 13 rebounds 10 assists**",
+   "Daniss Jenkins 22 points",
+   "Isaiah Joe 21 points",
+   "Celtics 53.6 FG (45/84)",
+   "Turnovers Celtics 17, Pistons 9 | Rebounds Celtics 46, Pistons 31 | Bench points Celtics 35, Pistons 18",
+   "Score by quarter Celtics 25-26-38-28, Pistons 28-31-23-21"
+  ],
+  "final": "Final score Celtics 117 Pistons 103.",
+  "next": "The 15-8 Celtics will travel to Atlanta to play the Hawks Tuesday in the NBA Cup semifinals on Prime Video.",
+  "hook": ""
  },
  {
   "id": "grizzlies-vs-trail-blazers-preview",
