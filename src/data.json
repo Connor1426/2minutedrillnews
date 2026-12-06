@@ -2279,5 +2279,47 @@
   ],
   "next": "The 5-6-1 Commanders will host the Texans next Sunday.",
   "hook": ""
+ },
+ {
+  "id": "heat-vs-pacers-preview",
+  "title": "Heat vs. Pacers Preview",
+  "name": "Heat vs. Pacers Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-07",
+  "time": "7:00",
+  "tv": "Peacock",
+  "paras": [
+   "The Heat go to Indiana Monday at 7:00 on Peacock, and Miami is rolling at **14-7** and **2nd in the East** after starting the year 0-3. The Pacers are **8-14** but have won 2 straight, including coming back from 13 down to snap a 5 game losing streak.",
+   "This is another look at the Giannis experiment in Miami, and so far it's working. Giannis is pulling down almost **13 rebounds** a game, and Bam is coming off a monster night with **23 points, 13 rebounds and 9 assists**. Klay just passed Ray Allen for third all time in made threes too, so the Heat have a lot of ways to beat you.",
+   "The Pacers are really banged up. Haliburton just came back from a 16 game absence with his hamstring and he is questionable again, T.J. McConnell is a game time call, and Ben Sheppard and Quenton Jackson are out. Indiana went **4-12** without Hali, so if he can't go it's going to be on Siakam and Zubac to keep them in it.",
+   "The Heat beat Indiana **145-125** back in October, which was the most points Miami has ever scored against the Pacers. I expect the Heat to win this one pretty easily, and I don't know if Indiana has enough healthy guys to slow down Giannis and Bam inside."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Heat @ Pacers - can Giannis and Bam keep Miami near the top of the East, or will a healthy Haliburton spark a Pacers upset?"
+ },
+ {
+  "id": "warriors-vs-pelicans-preview",
+  "title": "Warriors vs. Pelicans Preview",
+  "name": "Warriors vs. Pelicans Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-07",
+  "time": "8:00",
+  "tv": "NBA League Pass",
+  "paras": [
+   "The Warriors go to New Orleans Monday at 8:00, and the big story is that Steph Curry is expected to come back after missing **9 games** with a torn oblique. Golden State is **11-10** and went **3-6** without him, and they are only **2-8** on the road. The Pelicans are **7-16** and Jalen Green could make his Pelicans debut.",
+   "Steph was playing great before he got hurt, averaging **27.8 points** a game on 50 percent shooting and over 45 percent from three. He will probably be on a minutes limit, but even 25 minutes of Curry changes everything for this team, because without him the offense has been leaning way too much on Podziemski and Yaxel Lendeborg.",
+   "The Warriors are still missing a lot with Jimmy Butler, Porzingis and Moses Moody all out, so they don't have much size. New Orleans has to take advantage of that and attack the paint, but Herb Jones and Mathurin are both game time calls, so the Pelicans could be short handed too.",
+   "The Warriors are favored and I think they win this one with Steph back. New Orleans has been bad at home at 4-9, and I expect Curry to hit a few threes early and get the Warriors road record going in the right direction."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Warriors @ Pelicans - can Steph come back from his oblique tear and fix the Warriors road struggles, or will Jalen Green steal the show in his Pelicans debut?"
  }
 ]
