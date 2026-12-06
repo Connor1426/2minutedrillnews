@@ -1813,6 +1813,34 @@
   "pick": "Pistons"
  },
  {
+  "id": "grizzlies-vs-trail-blazers-recap",
+  "title": "NBA Cup Quarterfinal: Grizzlies vs. Trail Blazers Recap",
+  "name": "Grizzlies vs. Trail Blazers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Nov. 29",
+  "date": "2026-12-05",
+  "paras": [
+   "The Grizzlies are going to the NBA Cup semis, as they went into Portland and handled the Blazers **102-88** to snap their 3 game losing streak. Memphis moves to **16-8** and is now **11-3** on the road, while Portland falls to 15-8 and their Cup run is over.",
+   "Portland actually led 23-19 after the 1st quarter, but then they couldn't buy a bucket. The Blazers scored just 19 in the 2nd and 18 in the 3rd, and Memphis took a 51-42 lead into the half and pushed it to 74-60 going into the 4th. The Blazers never really got close after that.",
+   "Portland shot just **34 for 94** from the field, which is 36 percent, and they went **15 for 47** from three. They also left a lot at the line, going 5 for 14. Memphis was way more efficient at 45 percent and made 11 threes, and they cleaned up the glass all night, winning the rebounding battle **59-44**.",
+   "One thing that stood out for me was Cam Spencer off the bench. He had **24 points** and 7 assists and went **5 for 8 from three**, and he was the best player on the floor. Isaiah Stewart gave them **13 points, 7 rebounds and 3 blocks** off the bench too, and the Memphis bench outscored Portland's **51-20**, which is the whole game right there. In my preview I said Memphis had to fix the turnovers after giving it away 25 times against Detroit, and they did, as they only had **9 turnovers** tonight. For Portland, Ja had a season high **26 points** and Avdija had **23 points, 9 rebounds and 5 assists**, but nobody else stepped up, and they really missed Lillard and Holiday. I picked the Blazers in this one and I was wrong, as I thought Avdija would carry them at home and Memphis would be sloppy again.",
+   "Overall, this was a big bounce back win for a Grizzlies team that looked lost a week ago. They get Wemby and the Spurs next though, so they have to be able to keep this ball security and get the same kind of effort from the bench."
+  ],
+  "stats": [
+   "**Cam Spencer 24 points** 5 rebounds 7 assists, 8/16 FG **5/8 3PT**",
+   "Isaiah Stewart 13 points 7 rebounds **3 blocks**",
+   "**Ja Morant 26 points** (season high), 10/21 FG 4/8 3PT",
+   "Deni Avdija 23 points 9 rebounds 5 assists, 9/20 FG 4/7 3PT",
+   "Grizzlies 45.3 FG (39/86), 11/30 3PT | Trail Blazers 36.2 FG (34/94), 15/47 3PT",
+   "Turnovers Grizzlies 9, Trail Blazers 9 | **Rebounds Grizzlies 59, Trail Blazers 44** | **Bench points Grizzlies 51, Trail Blazers 20**",
+   "Score by quarter Grizzlies 19-32-23-28, Trail Blazers 23-19-18-28"
+  ],
+  "final": "Final score Grizzlies 102 Trail Blazers 88.",
+  "next": "The 16-8 Grizzlies will host the Spurs Tuesday in the NBA Cup semifinals on Prime Video.",
+  "hook": ""
+ },
+ {
   "id": "celtics-vs-pistons-recap",
   "title": "NBA Cup Quarterfinal: Celtics vs. Pistons Recap",
   "name": "Celtics vs. Pistons Recap",
