@@ -2,8 +2,93 @@
  {
   "label": "Week of Nov. 29",
   "title": "Championship week",
-  "moments": [],
-  "potw": []
+  "moments": [
+   {
+    "sport": "nfl",
+    "id": "panthers-vs-vikings-recap",
+    "text": "Cousins hit Jefferson over the middle and he went 64 yards to the house, his first touchdown in five weeks, and he finished with 206 yards.",
+    "video": {
+     "url": "https://www.vikings.com/video/justin-jefferson-64-yard-touchdown-panthers-game-2026",
+     "source": "Vikings.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nfl",
+    "id": "eagles-vs-cardinals-recap",
+    "text": "Reggie Virgil took a short pass 91 yards for a touchdown and the Cardinals came all the way back from 15 down to beat the Birds 39-38."
+   },
+   {
+    "sport": "nfl",
+    "id": "bengals-vs-browns-recap",
+    "text": "Shedeur Sanders threw 2 touchdowns, led the game in rushing, and the Browns blew out the Bengals 27-10 in the rain."
+   },
+   {
+    "sport": "college",
+    "id": "wake-forest-vs-miami-recap",
+    "text": "Tied 31-31 with six minutes left in the ACC title game, Miami ran a fake field goal to the kicker and Wake blew it up."
+   },
+   {
+    "sport": "college",
+    "id": "texas-tech-vs-utah-recap",
+    "text": "Down 19 in the 4th, Dampier found Wayshawn Parker for the winning touchdown with 2 seconds left to keep Utah perfect."
+   },
+   {
+    "sport": "college",
+    "id": "texas-vs-georgia-recap",
+    "text": "Georgia scored 14 points in 46 seconds and held off Texas 34-17 for its third straight SEC title."
+   },
+   {
+    "sport": "nba",
+    "id": "spurs-vs-mavericks-recap",
+    "text": "After Dallas tied it at 108, Wemby hit the three that capped a 17-4 Spurs run and sent San Antonio to the NBA Cup semis."
+   },
+   {
+    "sport": "nba",
+    "id": "spurs-vs-mavericks-recap",
+    "text": "P.J. Washington buried a three to tie it 108-108 with 4:47 left after Dallas came back from 17 down."
+   },
+   {
+    "sport": "nba",
+    "id": "76ers-vs-hawks-recap",
+    "text": "The Hawks beat the 76ers 107-98 and handed Philly a rare loss."
+   }
+  ],
+  "potw": [
+   {
+    "sport": "nfl",
+    "name": "Justin Jefferson",
+    "team": "Vikings WR · vs. Panthers",
+    "line": "11 rec, 206 yds, 64-yd TD",
+    "link": "panthers-vs-vikings-recap",
+    "cta": "Read the Vikings recap",
+    "why": "Jefferson broke his own team record with 165 yards in the first half and ended his touchdown and 100 yard droughts in one game."
+   },
+   {
+    "sport": "college",
+    "name": "Devon Dampier",
+    "team": "Utah QB · vs. Texas Tech",
+    "line": "401 pass yds, 4 TD, 1 rush TD",
+    "link": "texas-tech-vs-utah-recap",
+    "cta": "Read the Utah recap",
+    "why": "Dampier got sacked 7 times and still brought Utah back from 19 down in the 4th, and his TD pass with 2 seconds left kept the perfect season alive."
+   },
+   {
+    "sport": "nba",
+    "name": "Victor Wembanyama",
+    "team": "Spurs C · vs. Mavericks",
+    "line": "40 pts, 13/21 FG, 6 reb, 2 blk",
+    "link": "spurs-vs-mavericks-recap",
+    "cta": "Read the Spurs recap",
+    "why": "Wemby went for 40 in Dallas to send the Spurs to the NBA Cup semis, and he hit the three that finally put the Mavs away."
+   }
+  ],
+  "gotw": {
+   "sport": "college",
+   "id": "wake-forest-vs-miami-recap",
+   "headline": "Wake Forest 34, Miami 31",
+   "why": "Tied 31-31 with six minutes left in the last ACC title game ever, Miami ran a fake field goal and Wake blew it up, then Calvert hit a 45 yarder and Wake got revenge for its only loss and locked up a playoff spot."
+  }
  },
  {
   "label": "Week of Nov. 23",
