@@ -2435,5 +2435,95 @@
   ],
   "next": "The 9-3 Vikings will travel to the Patriots Thursday, December 10 at 8:15 on Prime Video.",
   "hook": ""
+ },
+ {
+  "id": "texans-vs-steelers-recap",
+  "title": "Week 13: Texans vs. Steelers Recap",
+  "name": "Texans vs. Steelers Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 13",
+  "date": "2026-12-06",
+  "paras": [
+   "The Steelers find a way again, beating the Texans **13-10** on a Chris Boswell field goal with 3 seconds left to move to **8-4** and take back first place in the AFC North, while the Texans fall to 5-7 and see their 2 game win streak end.",
+   "This was an ugly one, as nobody scored in the 1st quarter and Pittsburgh went into the half up just 7-3 after Rudolph hit Pat Freiermuth for a 5 yard touchdown with 5 seconds left. Houston put together an 80 yard drive in the 3rd and Stroud found Marlin Klein for the touchdown to go up 10-7, but Boswell tied it late in the quarter. Then the Texans made way too many mistakes late, as Ka'imi Fairbairn missed a **56 yard field goal** and Max Hurleman returned a punt to the Pittsburgh 35 with about 3 minutes left to set up the game winner.",
+   "The Steelers moved the ball but couldn't finish drives, as they went just **1 for 5 in the red zone** and Rudolph threw a pick to Kamari Lassiter in the 4th. Houston's offense was worse though, as they only ran for **58 yards** and Stroud threw for 238 yards on 39 throws, with a tipped ball off Nico Collins getting picked by Jamel Dean.",
+   "One thing that stood out for me was Mason Rudolph, who went **20 for 29 for 286 yards** with a touchdown and wasn't sacked once. He only needed 15 throws against Denver, but this time he had to make plays and he did, with a 54 yard catch and run to Darnell Washington and two throws to Hurleman for 56 yards to set up the touchdown before the half. The biggest one was the 3rd and 7 to Michael Pittman with 1:52 left, which let Pittsburgh run the clock down for Boswell. T.J. Watt had a sack and 2 tackles for loss, and his sack led to the missed kick. I picked the Steelers and said Rudolph had to make some plays, and he did enough.",
+   "Overall, Pittsburgh is still perfect at home and back on top of the division, but they can't keep settling for field goals in the red zone. For Houston, Stroud never got going against that pass rush, and at 5-7 they need to win almost every game from here."
+  ],
+  "stats": [
+   "**Mason Rudolph 20/29 286 passing yards 1 passing TD** 1 interception",
+   "C.J. Stroud 25/39 238 passing yards 1 passing TD 1 interception",
+   "Jaylen Warren 18 carries 63 rushing yards",
+   "DK Metcalf 4 receptions 59 receiving yards",
+   "Max Hurleman 2 receptions 56 receiving yards",
+   "Pat Freiermuth 1 receiving TD, Marlin Klein 1 receiving TD",
+   "**Chris Boswell 2 field goals** (game winner from 32 yards)",
+   "T.J. Watt 1 sack 2 tackles for loss",
+   "Texans 58 rushing yards"
+  ],
+  "final": "Final score Steelers 13 Texans 10.",
+  "next": "The 8-4 Steelers will travel to the Jaguars Monday, December 14 at 8:15 on ESPN.",
+  "hook": ""
+ },
+ {
+  "id": "lakers-vs-thunder-recap",
+  "title": "Lakers vs. Thunder Recap",
+  "name": "Lakers vs. Thunder Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-06",
+  "paras": [
+   "The Lakers finally beat the Thunder, winning **117-113** in Oklahoma City to move to **18-5** and snap a **9 game losing streak** against OKC, while the Thunder drop to 11-12.",
+   "This one went back and forth all night with **24 lead changes** and 16 ties, and nobody led by double digits. OKC made 7 of its first 10 threes and led 38-34 after 1, then went up 86-84 going into the 4th and pushed it to 7. The Lakers answered with a 9-2 run, and the end got crazy as Shai tied it at 113 with about 40 seconds left before Reaves found Kessler for a layup. Then OKC turned it over twice and Grimes broke the press for a dunk to put it away.",
+   "The Lakers got hot from three and made **17 threes**, and the bench was a big reason they won with **44 points**. Grimes had 14 and LaRavia had 11, and the Lakers scored 19 points off 16 OKC turnovers, which was huge on the road.",
+   "One thing that stood out for me was Luka, who had **27 points, 10 rebounds and 8 assists** even after taking a knee to the calf in the first half. He didn't shoot great at 8 for 22, so I was wrong about him going for 40, but he hit a big step back three with 4:10 left and put back his own miss to go up 113-111 with under 2 minutes left, then drew a charge on Caruso. Reaves was just as big with **26 points** and 12 of them came in the 4th. Kessler only scored 6 but had 11 rebounds, 6 assists and the layup that won it. For OKC, Shai had **23 points and 13 assists** but he fouled out at the end, and McCain added 21. I picked the Lakers and I think this win matters a lot, because this team has beat them everywhere including the playoffs.",
+   "Overall, the Lakers finish the road trip 3-2 and are now 10-3 on the road, which is really good. They do have to stop letting teams get hot from three early, and OKC has to get healthy before this season gets away from them."
+  ],
+  "stats": [
+   "**Luka Doncic 27 points 10 rebounds 8 assists**, 8/22 FG, 8/10 FT",
+   "**Austin Reaves 26 points** (12 in the 4th)",
+   "Quentin Grimes 14 points, Jake LaRavia 11 points",
+   "Walker Kessler 6 points 11 rebounds 6 assists",
+   "**Shai Gilgeous-Alexander 23 points 13 assists** (fouled out)",
+   "Jared McCain 21 points",
+   "Lakers 17 threes, 44 bench points",
+   "Score by quarter Lakers 34-27-23-33, Thunder 38-20-28-27"
+  ],
+  "final": "Final score Lakers 117 Thunder 113.",
+  "next": "The 18-5 Lakers will host the Jazz Thursday at 10:00.",
+  "hook": ""
+ },
+ {
+  "id": "magic-vs-cavaliers-recap",
+  "title": "Magic vs. Cavaliers Recap",
+  "name": "Magic vs. Cavaliers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-06",
+  "paras": [
+   "Franz and the Magic keep rolling, beating the Cavs **118-105** in Cleveland for their **4th straight win** to move to **11-10**, while the Cavs fall to 10-13.",
+   "The Magic didn't start well, as Peyton Watson and Harden hit threes early and Cleveland led 21-18 after 1. Orlando took over in the 2nd with 29 points and led 47-43 at the half, then Tristan da Silva hit a couple threes in the 3rd to make it 78-72. In the 4th it was all Franz, as the Magic scored 40 in the quarter and led by as many as **20**, and the Cleveland fans were booing their own team.",
+   "The Magic shot **50 percent** and got to the line a lot, going **27 for 32** compared to just 13 for 18 for the Cavs. They also cleaned up the glass with **48 rebounds** to 32, and scored 22 points off 15 Cleveland turnovers. Cleveland actually made 5 more threes but it didn't matter.",
+   "One thing that stood out for me was Franz Wagner, who had **37 points** on 14 for 21 shooting with 7 rebounds and 7 assists, and **21** of them came in the 4th. Without Paolo he is carrying this team and I think he should be in the All Star talk. Bane added **20 points** with 3 threes, da Silva gave them 14 off the bench going 4 for 8 from three, and Goga Bitadze had 9 rebounds and 3 blocks. For Cleveland, Mitchell had **31 points** and 8 assists but Harden was really bad at 4 for 17. I picked the Cavs because I didn't think Orlando could score enough without Banchero, and I was wrong about that as they put up 118.",
+   "Overall, the Magic are now 10-4 on the road and back above .500, which is huge with Paolo still out. The Cavs are a mess without Mobley and they have to figure out the defense fast, because they are 3 games under .500 now."
+  ],
+  "stats": [
+   "**Franz Wagner 37 points** 7 rebounds 7 assists, 14/21 FG, 7/8 FT",
+   "Desmond Bane 20 points 3 rebounds 3 assists, 3 threes",
+   "Tristan da Silva 14 points, 4/8 3PT",
+   "Goga Bitadze 8 points 9 rebounds 3 blocks",
+   "**Donovan Mitchell 31 points** 8 assists, 10/20 FG",
+   "Peyton Watson 18 points 4 steals",
+   "Jarrett Allen 14 points 9 rebounds 3 blocks",
+   "James Harden 12 points 5 assists, 4/17 FG",
+   "Magic 50.0 FG, 27/32 FT | Cavaliers 43.7 FG, 13/18 FT",
+   "Turnovers Magic 12, Cavaliers 15 | Rebounds Magic 48, Cavaliers 32"
+  ],
+  "final": "Final score Magic 118 Cavaliers 105.",
+  "next": "The 11-10 Magic will host the Bulls Thursday at 7:00 on MagicTV.",
+  "hook": ""
  }
 ]
