@@ -2525,5 +2525,47 @@
   "final": "Final score Magic 118 Cavaliers 105.",
   "next": "The 11-10 Magic will host the Bulls Thursday at 7:00 on MagicTV.",
   "hook": ""
+ },
+ {
+  "id": "celtics-vs-hawks-preview",
+  "title": "NBA Cup Semifinal: Celtics vs. Hawks Preview",
+  "name": "Celtics vs. Hawks Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-08",
+  "time": "7:00",
+  "tv": "Prime Video",
+  "paras": [
+   "The Celtics go to Atlanta Tuesday at 7:00 on Prime Video with a trip to the NBA Cup final on the line. Boston has won **3 straight** after losing 6 of 7, and they got here by coming back to beat the Pistons **117-103**. The Hawks are **14-8** and got here with a crazy comeback against the 76ers, as Aaron Wiggins scored all **18** of his points in the 4th quarter.",
+   "For Boston it all runs through Tatum, who is averaging **26 points**, 7 rebounds and almost 7 assists a game. He had 27 in Detroit and Pritchard gave them 23 off the bench. The Celtics are fully healthy too with nobody on the injury report, so this is the best they have looked in a while.",
+   "The Hawks have Jalen Johnson, who is putting up **20.8 points, 9.4 rebounds and 6.5 assists** and has been even better lately at over 25 a game his last five. Atlanta is really good on the offensive glass, ranking second in the NBA, but they will be without CJ McCollum with a calf injury.",
+   "These two played back in November and the Hawks won **87-86** in Boston after coming back from 17 down, and the Celtics turned it over **26 times** in that game. I think Boston wins this one because they are healthy and Tatum is too good to have another game like that, but if the Celtics are sloppy with the ball again I don't know if they can win in Atlanta."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Celtics @ Hawks - can Tatum get Boston to its first NBA Cup final, or will Jalen Johnson and the Hawks beat them again?"
+ },
+ {
+  "id": "spurs-vs-grizzlies-preview",
+  "title": "NBA Cup Semifinal: Spurs vs. Grizzlies Preview",
+  "name": "Spurs vs. Grizzlies Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-08",
+  "time": "9:30",
+  "tv": "Prime Video",
+  "paras": [
+   "The Spurs go to Memphis Tuesday at 9:30 on Prime Video for the other NBA Cup semifinal, and San Antonio has the **best record in the NBA at 19-5**. They got here after Wemby dropped **40** on Dallas. The Grizzlies are **16-8** and beat Ja Morant and the Blazers **102-88** behind a big night from Cam Spencer off the bench.",
+   "Wemby has been unreal this year, averaging over **31 points and 12 rebounds** a game with almost 4 blocks. Dylan Harper just went for 31 against Dallas and Fox had a triple double, so the Spurs have a lot more than just Wemby now. San Antonio scores almost **118 points** a game, which is one of the best in the league.",
+   "Memphis doesn't have one big star, but they are deep and they play hard. Spencer had **24 points** with five threes last round, Ty Jerome is a good scorer, and Isaiah Stewart had 3 blocks. The Grizzlies outrebounded Portland by 15, so they have to do the same thing here and attack the rim when Wemby is on the bench.",
+   "I think the Spurs win this one and get back to the Cup final after losing it last year. Memphis is tough at home, but I don't know who on that team can slow down Wemby, and I expect him to go for 35 again."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Spurs @ Grizzlies - can Wemby carry the Spurs back to the Cup final, or will Memphis pull off the upset at home?"
  }
 ]
