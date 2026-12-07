@@ -16,42 +16,82 @@
    {
     "sport": "nfl",
     "id": "eagles-vs-cardinals-recap",
-    "text": "Reggie Virgil took a short pass 91 yards for a touchdown and the Cardinals came all the way back from 15 down to beat the Birds 39-38."
+    "text": "Reggie Virgil took a short pass 91 yards for a touchdown and the Cardinals came all the way back from 15 down to beat the Birds 39-38.",
+    "video": {
+     "url": "https://www.nfl.com/videos/can-t-miss-play-91-yard-td-reggie-virgil-s-sprint-to-glory-trims-eagles-lead-to-38-36",
+     "source": "NFL.com",
+     "kind": "play"
+    }
    },
    {
     "sport": "nfl",
     "id": "bengals-vs-browns-recap",
-    "text": "Shedeur Sanders threw 2 touchdowns, led the game in rushing, and the Browns blew out the Bengals 27-10 in the rain."
+    "text": "Shedeur Sanders threw 2 touchdowns, led the game in rushing, and the Browns blew out the Bengals 27-10 in the rain.",
+    "video": {
+     "url": "https://www.clevelandbrowns.com/video/bengals-vs-browns-highlights-week-13",
+     "source": "ClevelandBrowns.com",
+     "kind": "game"
+    }
    },
    {
     "sport": "college",
     "id": "wake-forest-vs-miami-recap",
-    "text": "Tied 31-31 with six minutes left in the ACC title game, Miami ran a fake field goal to the kicker and Wake blew it up."
+    "text": "Tied 31-31 with six minutes left in the ACC title game, Miami ran a fake field goal to the kicker and Wake blew it up.",
+    "video": {
+     "url": "https://www.espn.com/video/clip/_/id/50694332/miami-fake-field-goal-backfires-wake-forest-gets-huge-stop",
+     "source": "ESPN",
+     "kind": "play"
+    }
    },
    {
     "sport": "college",
     "id": "texas-tech-vs-utah-recap",
-    "text": "Down 19 in the 4th, Dampier found Wayshawn Parker for the winning touchdown with 2 seconds left to keep Utah perfect."
+    "text": "Down 19 in the 4th, Dampier found Wayshawn Parker for the winning touchdown with 3 seconds left to keep Utah perfect.",
+    "video": {
+     "url": "https://www.espn.com/video/clip/_/id/50690041/wild-big-12-championship-ending-texas-tech-vs-utah-final-moments-espn-college-football",
+     "source": "ESPN",
+     "kind": "play"
+    }
    },
    {
     "sport": "college",
     "id": "texas-vs-georgia-recap",
-    "text": "Georgia scored 14 points in 46 seconds and held off Texas 34-17 for its third straight SEC title."
-   },
-   {
-    "sport": "nba",
-    "id": "spurs-vs-mavericks-recap",
-    "text": "After Dallas tied it at 108, Wemby hit the three that capped a 17-4 Spurs run and sent San Antonio to the NBA Cup semis."
-   },
-   {
-    "sport": "nba",
-    "id": "spurs-vs-mavericks-recap",
-    "text": "P.J. Washington buried a three to tie it 108-108 with 4:47 left after Dallas came back from 17 down."
+    "text": "Georgia scored 14 points in 46 seconds and held off Texas 34-17 for its third straight SEC title.",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=MHunJFxESRk",
+     "source": "ESPN College Football (YouTube)",
+     "kind": "game"
+    }
    },
    {
     "sport": "nba",
     "id": "76ers-vs-hawks-recap",
-    "text": "The Hawks beat the 76ers 107-98 and handed Philly a rare loss."
+    "text": "Aaron Wiggins scored all 18 of his points in the 4th quarter and outscored the 76ers by himself to send the Hawks to the Cup semis.",
+    "video": {
+     "url": "https://www.nba.com/watch/video/aaron-wiggins-powers-hawks-comeback-with-18-4th-quarter-points",
+     "source": "NBA.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nba",
+    "id": "spurs-vs-mavericks-recap",
+    "text": "Wemby dropped 40 and Flagg answered with 38 in a crazy NBA Cup duel, and the Spurs closed it out with a 17-4 run.",
+    "video": {
+     "url": "https://www.nba.com/watch/video/wemby-flagg-trade-blows-in-west-quarterfinal-matchup",
+     "source": "NBA.com",
+     "kind": "game"
+    }
+   },
+   {
+    "sport": "nba",
+    "id": "76ers-vs-hawks-recap",
+    "text": "The Hawks went on a 30-8 run to come back from 13 down and knock the East leading 76ers out of the NBA Cup.",
+    "video": {
+     "url": "https://www.nba.com/watch/video/game-recap-hawks-107-76ers-98-dec-4",
+     "source": "NBA.com",
+     "kind": "game"
+    }
    }
   ],
   "potw": [
@@ -87,7 +127,11 @@
    "sport": "college",
    "id": "wake-forest-vs-miami-recap",
    "headline": "Wake Forest 34, Miami 31",
-   "why": "Tied 31-31 with six minutes left in the last ACC title game ever, Miami ran a fake field goal and Wake blew it up, then Calvert hit a 45 yarder and Wake got revenge for its only loss and locked up a playoff spot."
+   "why": "Tied 31-31 with six minutes left in the last ACC title game ever, Miami ran a fake field goal and Wake blew it up, then Calvert hit a 45 yarder and Wake got revenge for its only loss and locked up a playoff spot.",
+   "video": {
+    "url": "https://www.youtube.com/watch?v=wBdOeSQV9Mg",
+    "source": "ESPN College Football (YouTube)"
+   }
   }
  },
  {
