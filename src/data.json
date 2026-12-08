@@ -2567,5 +2567,96 @@
   "final": "",
   "next": "",
   "hook": "Spurs @ Grizzlies - can Wemby carry the Spurs back to the Cup final, or will Memphis pull off the upset at home?"
+ },
+ {
+  "id": "cowboys-vs-seahawks-recap",
+  "title": "Week 13: Cowboys vs. Seahawks Recap",
+  "name": "Cowboys vs. Seahawks Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 13",
+  "date": "2026-12-07",
+  "paras": [
+   "The Seahawks ran all over Dallas on Monday Night Football, winning **36-10** to move to **7-5**, while the Cowboys fall to **5-8** and their season is pretty much on life support.",
+   "This game actually started well for Dallas, as Dak hit CeeDee Lamb for a **67 yard touchdown** on the 3rd snap of the game and they led 10-7 after a field goal. Then it fell apart, as Rashid Shaheed had a 68 yard kick return to set up a Charbonnet touchdown and Seattle scored on its first 4 drives and went into the half up **30-10**. Dallas got called for offsides **7 times** in the first half, which ESPN said was the most by any team in a half this century, and that kept giving Seattle more chances.",
+   "The Cowboys offense couldn't get anything going after the opening drive, as they only ran for **76 yards** and Dak went 16 for 24 for 193 yards with **2 interceptions** and a lost fumble. Their best chance came in the 3rd quarter with a 19 play drive that took over 11 minutes, but Devon Witherspoon picked Dak at the goal line and that was the game. Dak got pulled after his second pick to Uchenna Nwosu and Sam Howell finished it.",
+   "One thing that stood out for me was the Seattle run game, as they put up **208 rushing yards** and Darnold only had to throw 14 times. Zach Charbonnet had **111 yards and 2 touchdowns** on 23 carries and broke a bunch of tackles, and Emanuel Wilson added 87 yards. AJ Barner even punched in 2 touchdowns on tush pushes. The defense was great too with **3 takeaways**, and Dante Fowler forced a fumble against his old team. I said I didn't trust that Dallas defense and I picked Seattle, and it was even worse than I thought, as Dallas has now given up 30 or more points in **4 straight games**.",
+   "Overall, Seattle got back on track and is right in the wild card race now, and they did it without needing much from the passing game. For Dallas, the defense is a disaster and with 4 games left I think this team is done, and I don't know how the coaching staff survives this."
+  ],
+  "stats": [
+   "Sam Darnold 10/14 137 passing yards",
+   "**Dak Prescott 16/24 193 passing yards 1 passing TD 2 interceptions** 1 fumble lost",
+   "**Zach Charbonnet 23 carries 111 rushing yards 2 rushing TDs**",
+   "Emanuel Wilson 14 carries 87 rushing yards",
+   "AJ Barner 2 rushing TDs, 34 yard catch",
+   "Jaxon Smith-Njigba 2 receptions 32 receiving yards",
+   "CeeDee Lamb 67 yard receiving TD",
+   "**Seahawks 208 rushing yards** | Cowboys 76 rushing yards",
+   "Devon Witherspoon 1 interception (49 yard return), Uchenna Nwosu 1 interception, Dante Fowler 1 forced fumble",
+   "**Cowboys 7 offsides penalties in the first half**"
+  ],
+  "final": "Final score Seahawks 36 Cowboys 10.",
+  "next": "The 7-5 Seahawks will host the Giants Sunday, December 13 at 4:25.",
+  "hook": ""
+ },
+ {
+  "id": "heat-vs-pacers-recap",
+  "title": "Heat vs. Pacers Recap",
+  "name": "Heat vs. Pacers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-07",
+  "paras": [
+   "The Pacers ran the Heat out of the gym, winning **138-110** for their **3rd straight win** to move to 9-14, while Miami's 4 game win streak ends and they fall to 14-8.",
+   "This one was close for a half, as the Heat led 26-19 early and there were 7 lead changes in the 2nd quarter before Indiana went into the half up 74-70. Then the Pacers took over in the 3rd, going on a **17-1 run** and outscoring Miami **39-24** in the quarter, and it was 113-94 going into the 4th. The Heat never got close again.",
+   "Indiana got hot from three and never cooled off, going **20 for 37** and shooting almost **59 percent** from the field. They had 32 assists, and McConnell and Nembhard each had 6. Miami was playing without Giannis, who sat with a sore toe, and Klay left after rolling his ankle with only 6 points, so the Heat didn't have much on the inside or the outside.",
+   "One thing that stood out for me was Haliburton, who I said was questionable, and he played and dropped a season high **33 points** in just **21 minutes** on 11 for 15 shooting with 6 threes. He hurt his right hand on the backboard in the 2nd quarter and came back to score 16 in the 3rd, including a four point play, and then sat the whole 4th. Siakam had **22**, Nesmith had 17 and Zubac was perfect at 5 for 5 with 16 points and 12 rebounds, and Oubre gave them 16 off the bench. For Miami, Bam had **20 points** and Pelle Larsson had 14, but nobody could guard anyone. I picked the Heat to win easily and I was way off, and I think I underestimated how much Giannis being out would hurt them.",
+   "Overall, the Pacers look like a totally different team with Hali back, and if his hand is ok they could climb back into the play in race. The Heat are still near the top of the East, but they need Giannis back fast and they have to defend the three way better than this."
+  ],
+  "stats": [
+   "**Tyrese Haliburton 33 points** 11/15 FG **6/8 3PT** 5/5 FT in 21 minutes",
+   "Pascal Siakam 22 points",
+   "Aaron Nesmith 17 points",
+   "Ivica Zubac 16 points 12 rebounds, 5/5 FG",
+   "Kelly Oubre Jr. 16 points off the bench",
+   "**Bam Adebayo 20 points**",
+   "Pelle Larsson 14 points",
+   "Klay Thompson 6 points (left with an ankle injury)",
+   "**Pacers 58.8 FG, 20/37 3PT** 32 assists",
+   "Pacers 39 Heat 24 in the 3rd quarter"
+  ],
+  "final": "Final score Pacers 138 Heat 110.",
+  "next": "The 14-8 Heat will host the Cavaliers Thursday.",
+  "hook": ""
+ },
+ {
+  "id": "warriors-vs-pelicans-recap",
+  "title": "Warriors vs. Pelicans Recap",
+  "name": "Warriors vs. Pelicans Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-07",
+  "paras": [
+   "Steph is back and he looked like he never left, scoring **47 points** in his return to lead the Warriors past the Pelicans **120-119** and get Golden State to **12-10**, while New Orleans falls to 7-17.",
+   "This game went back and forth the whole night, as the Warriors led 56-54 at the half and 91-87 after 3. The Pelicans went up 105-100 on a Zion three with under 7 minutes left and got up by 7 late, but Curry hit a 28 foot three to start the comeback. Zion gave New Orleans a 119-118 lead with an and one in the final minute, then Charles Bassey got the go ahead layup and Zion missed a three at the end.",
+   "The Warriors struggled shooting as a team for a lot of the game, so it was basically Steph or nothing. Golden State was still missing Butler, Porzingis and Moody, so Bassey, Gui Santos and Brandon Williams had to step up, and they did with 14, 13 and 13 points.",
+   "One thing that stood out for me was Curry, who went **14 for 21** from the field and **9 for 12 from three**, and he made his first **7 threes** in a row. He had 21 at the half and 37 after 3, and that was his season high after missing 9 games with the oblique. Bassey also had a double double with **14 points and 10 rebounds** off the bench and made the biggest bucket of the game. For New Orleans, Zion had **29 points and 9 rebounds**, and Jalen Green scored 19 off the bench in his first game for the Pelicans. I said I expected Steph to hit a few threes early and he did a lot more than that, as he scored the first 9 points of the game. I picked the Warriors and that came true, but it was way closer than I thought it would be.",
+   "Overall, this was the Warriors first road win in 40 days, which is huge for a team that was 2-8 on the road. They need to get some help for Steph though, because they can't expect 47 every night, and the Pelicans let another one slip away at home."
+  ],
+  "stats": [
+   "**Stephen Curry 47 points** 2 rebounds 3 assists, 14/21 FG **9/12 3PT**",
+   "**Charles Bassey 14 points 10 rebounds** (go ahead layup)",
+   "Gui Santos 13 points 8 rebounds",
+   "Brandon Williams 13 points",
+   "**Zion Williamson 29 points 9 rebounds** 3 assists",
+   "Jalen Green 19 points off the bench",
+   "Jeremiah Fears 14 points 4 rebounds 3 assists 3 blocks",
+   "Warriors 56 Pelicans 54 at the half"
+  ],
+  "final": "Final score Warriors 120 Pelicans 119.",
+  "next": "The 12-10 Warriors will host the Nuggets Thursday.",
+  "hook": ""
  }
 ]
