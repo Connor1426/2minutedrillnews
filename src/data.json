@@ -2527,6 +2527,37 @@
   "hook": ""
  },
  {
+  "id": "celtics-vs-hawks-recap",
+  "title": "NBA Cup Semifinal: Celtics vs. Hawks Recap",
+  "name": "Celtics vs. Hawks Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-08",
+  "paras": [
+   "The Celtics are going to their first ever NBA Cup final, as Tatum went off for **33 points** and Boston beat the Hawks **111-97** in Atlanta to get some revenge for that 87-86 loss in November. That makes it **4 straight wins** for the Celtics.",
+   "Boston was in control early and led 32-23 after 1 and 62-45 at the half after Tatum hit a three at the buzzer. The lead got all the way to **22** early in the 3rd, but Atlanta scored 38 in the quarter and cut it to 6 going into the 4th. Then Pritchard took over and the Hawks went cold, missing 12 of their first 13 shots in the 4th, and Boston won the quarter 22-14.",
+   "Atlanta just couldn't buy a bucket all night, as they shot **32 for 88** from the field which is **36%** and only 28% from three. Okongwu was the one guy who got going for them with **19 points, 14 rebounds and 8 assists**, and Alexander-Walker had 20, but Jalen Johnson only had 14 and never really got going.",
+   "One thing that stood out for me was Tatum, who went **10 for 17** from the field and **7 for 11 from three** with 10 rebounds, and he scored all 33 in the first three quarters. Mazzulla sat him for the 4th up 6, which I thought was risky, but the bench made him look smart. Pritchard scored **20** with 11 of them in the 4th, White added 16, and Hugo Gonzalez gave them 11 with a couple of threes. Mitchell Robinson cleaned up the glass and was a plus 26 in only 21 minutes. I said Boston would win because they were healthy and wouldn't be as sloppy as last time, and that came true, as they took much better care of the ball than the 26 turnovers in November.",
+   "Overall, this was a big win for a team that was losing 6 of 7 not that long ago, and now they get a shot at a trophy. They can't let a 22 point lead slip to 6 again in the final though, because whoever they get will make them pay for that."
+  ],
+  "stats": [
+   "**Jayson Tatum 33 points 10 rebounds** 3 assists 2 steals, 10/17 FG **7/11 3PT**",
+   "**Payton Pritchard 20 points** (11 in the 4th) 5 assists",
+   "Derrick White 16 points 5 assists",
+   "Hugo Gonzalez 11 points",
+   "**Onyeka Okongwu 19 points 14 rebounds 8 assists**",
+   "Nickeil Alexander-Walker 20 points 6 rebounds 4 assists",
+   "Aaron Wiggins 16 points",
+   "Jalen Johnson 14 points 7 rebounds 4 assists",
+   "Hawks **32/88 FG (36%)**, 28% 3PT",
+   "Celtics 62 Hawks 45 at the half, biggest lead 22"
+  ],
+  "final": "Final score Celtics 111 Hawks 97.",
+  "next": "The Celtics will play the Spurs-Grizzlies winner in the NBA Cup final Friday at 8:00 on Prime Video in Indianapolis.",
+  "hook": ""
+ },
+ {
   "id": "celtics-vs-hawks-preview",
   "title": "NBA Cup Semifinal: Celtics vs. Hawks Preview",
   "name": "Celtics vs. Hawks Preview",
