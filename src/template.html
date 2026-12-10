@@ -769,8 +769,13 @@ function section(sport) {
     <div id="list"></div>
   </div></section>`;
 }
+function wkKey(w) {
+  const m = /^Week of (\w+)\.? (\d+)/.exec(w);
+  if (m) { const mo = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].indexOf(m[1].slice(0, 3).toLowerCase()) + 1; return (mo < 7 ? mo + 12 : mo) * 100 + +m[2]; }
+  return parseInt(w.replace(/\D/g, '')) || 0;
+}
 function weeksFor(sport) {
-  return [...new Set(DATA.filter(p => p.sport === sport).map(p => p.week))].sort((a, b) => (parseInt(b.replace(/\D/g, '')) || 0) - (parseInt(a.replace(/\D/g, '')) || 0));
+  return [...new Set(DATA.filter(p => p.sport === sport).map(p => p.week))].sort((a, b) => wkKey(b) - wkKey(a));
 }
 
 function fillList(sport) {
@@ -843,7 +848,7 @@ function fillPlayers() {
   if (!state.player.trim()) { el.innerHTML = `<p class="empty">Pick a player above or type a name.</p>`; return; }
   let res = lookup(state.player);
   if (!res.length) { el.innerHTML = `<p class="empty">No stats or moments for ${esc(state.player)} yet. Try a last name or a nickname like Luka or Wemby.</p>`; return; }
-  const weeks = [...new Set(res.map(r => r.p.week))].sort((a, b) => (parseInt(b.replace(/\D/g, '')) || 0) - (parseInt(a.replace(/\D/g, '')) || 0));
+  const weeks = [...new Set(res.map(r => r.p.week))].sort((a, b) => wkKey(b) - wkKey(a));
   if (state.pweek !== 'all' && !weeks.includes(state.pweek)) state.pweek = 'all';
   const tabs = `<div class="weeks" role="group" aria-label="Filter by week">${['all', ...weeks].map(w => `<button type="button" data-pweek="${esc(w)}" aria-pressed="${state.pweek === w}">${w === 'all' ? 'All weeks' : esc(w)}</button>`).join('')}</div>`;
   res = res.filter(r => state.pweek === 'all' || r.p.week === state.pweek);
