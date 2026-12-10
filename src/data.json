@@ -2689,5 +2689,78 @@
   "final": "Final score Warriors 120 Pelicans 119.",
   "next": "The 12-10 Warriors will host the Nuggets Thursday.",
   "hook": ""
+ },
+ {
+  "id": "spurs-vs-grizzlies-recap",
+  "title": "NBA Cup Semifinal: Spurs vs. Grizzlies Recap",
+  "name": "Spurs vs. Grizzlies Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-08",
+  "paras": [
+   "The Spurs are going back to the NBA Cup final, as Wemby put up **35 points and 14 rebounds** and San Antonio beat the Grizzlies **109-91** in Memphis. The Spurs move to **20-5**, which is still the best record in the league, and the Grizzlies fall to 16-9.",
+   "This game was pretty much decided in the 1st quarter, as Wemby had **20 points in the 1st** which was more than Memphis had as a team, and the Spurs led 28-19. It was 62-49 at the half and the lead got up to **20**, and Memphis never led once the whole night.",
+   "Neither team shot it well, as the Spurs were only **34 for 87** and Memphis was 34 for 91, but the Grizzlies went **10 for 40 from three** and that killed them. San Antonio hit 15 threes and went **26 for 32 at the line** while Memphis only got there 17 times. The Grizzlies bench actually outscored the Spurs bench 42-20, but Jaylen Wells went 3 for 13 and their starters just couldn't buy a bucket.",
+   "One thing that stood out for me was Wemby, who went **11 for 24** with 4 threes, made 9 of 11 free throws and had **3 blocks**, and he had double figures before the game was even 3 minutes old. Castle added **20 points** and got to the line a ton going 10 for 11, Vassell had 16 with 3 steals and 3 blocks, and Fox ran the offense with 7 assists. For Memphis, Cedric Coward had 17 and 8 boards and Cam Spencer had 15 and 6 assists, but Edey only played 19 minutes and I don't know why they didn't use him more to bother Wemby. In my preview I said Wemby would go for 35 and that's exactly what he did, and I think he is the MVP right now.",
+   "Overall, the Spurs get the Celtics Friday in Indianapolis and a second straight shot at the Cup after losing to the Knicks last year. They can't shoot 39% again though, because Boston is going to make a lot more than 10 threes."
+  ],
+  "stats": [
+   "**Victor Wembanyama 35 points 14 rebounds** 3 blocks, 11/24 FG 4/9 3PT 9/11 FT",
+   "**Stephon Castle 20 points** 4 rebounds 4 assists, 4/12 FG 10/11 FT",
+   "Devin Vassell 16 points 5 assists 3 steals 3 blocks",
+   "De'Aaron Fox 13 points 7 assists",
+   "Cedric Coward 17 points 8 rebounds 4 assists, 7/17 FG",
+   "Cam Spencer 15 points 6 rebounds 6 assists",
+   "Zach Edey 5 points 11 rebounds",
+   "Spurs 39% FG, 15/43 3PT | **Grizzlies 37% FG, 10/40 3PT**",
+   "Free throws Spurs **26/32**, Grizzlies 13/17 | Turnovers Spurs 12, Grizzlies 15 | Bench points Spurs 20, Grizzlies 42"
+  ],
+  "final": "Final score Spurs 109 Grizzlies 91.",
+  "next": "The 20-5 Spurs will play the Celtics in the NBA Cup final Friday at 8:00 at Hinkle Fieldhouse in Indianapolis.",
+  "hook": ""
+ },
+ {
+  "id": "vikings-vs-patriots-preview",
+  "title": "Week 14: Vikings vs. Patriots Preview",
+  "name": "Vikings vs. Patriots Preview",
+  "sport": "nfl",
+  "kind": "preview",
+  "week": "Week 14",
+  "date": "2026-12-10",
+  "time": "8:15",
+  "tv": "Prime Video",
+  "pick": "Vikings",
+  "paras": [
+   "The Vikings head to Foxborough on a short week for Thursday Night Football at 8:15 on Prime Video, and they are **9-3** after beating the Panthers 30-17 on Sunday. The Patriots are **7-5** and coming off a big 26-24 win over the Bills with their backup quarterback, and the Vikings have never won at Gillette, going **0-3** there all time.",
+   "For the Vikings offense, Cousins and Jefferson have to keep it rolling after Jefferson went for **206 yards** last week, and Addison was a full participant at practice so he should be good to go. The run game has been better lately too, with 11 runs of 10 plus yards in the last two games, so Mason and Aaron Jones have to keep that going against a Pats secondary that has Carlton Davis and Marcus Jones both banged up.",
+   "Tommy DeVito is **2-0** as the starter since Drake Maye went down with a fibula injury, and he didn't turn it over once against Buffalo. Ball security is going to be huge here, because the Vikings have **21 takeaways** this year and the Patriots have **21 giveaways**. The bad news for Minnesota is Andrew Van Ginkel is out for the season with a shoulder injury, and he was their sack leader with **10**, plus Blake Cashman and Isaiah Rodgers might not play either, so DeVito could have more time than usual.",
+   "I expect the Vikings to win this one, but I think it's closer than the 5.5 points Vegas has them favored by. Vrabel keeps going for it on 4th down and it keeps working, and a short week on the road is never easy, but Minnesota just has more talent and I think Jefferson makes a couple of big plays late."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "TNF Vikings @ Patriots - can Minnesota finally win at Gillette, or will DeVito stay perfect as a starter?"
+ },
+ {
+  "id": "pistons-vs-76ers-preview",
+  "title": "Pistons vs. 76ers Preview",
+  "name": "Pistons vs. 76ers Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-10",
+  "time": "7:00",
+  "tv": "NBA League Pass",
+  "paras": [
+   "The best matchup on Thursday's slate is in Philly at 7, as the **14-8** Pistons visit the **18-6** 76ers, who are first in the East. Both teams are coming off losses in the NBA Cup quarterfinals, with the Sixers losing 107-98 in Atlanta and the Pistons losing 117-103 at home to Boston, so both teams have had almost a week off.",
+   "Maxey is averaging **24.7 points** a game and Embiid is putting up about 20 and **9 rebounds**, and LeBron is running a lot of the offense with almost 7 assists. Philly is **10-3 at home** this year, but Jaylen Brown is questionable with a hamstring, and they need him because their depth hasn't been great when guys sit.",
+   "The big question for Detroit is Cade, who is averaging **24.2 points and 8.3 assists** but is questionable with a knee injury, and Duren is questionable with his ankle too. Some reports have both of them out. If Cade can't go, Ausar Thompson has to make plays and the Pistons have to hit their threes, because their defense is good enough to keep them in it, only giving up **106 points** a game which is one of the best in the league. Detroit is 8-3 on the road so they aren't scared of playing away.",
+   "These two have split the season series 1-1. I think the Sixers win this one at home, especially if Cade sits, because I don't know who on Detroit is going to guard Maxey. If Cade plays though, I think it's a coin flip."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Pistons @ 76ers - can Detroit steal one in Philly, or will Maxey and Embiid take care of business at home?"
  }
 ]
