@@ -2869,5 +2869,35 @@
   "final": "Final score Pistons 110 76ers 93.",
   "next": "The 15-8 Pistons will travel to Indiana to play the Pacers Sunday.",
   "hook": ""
+ },
+ {
+  "id": "nuggets-vs-warriors-recap",
+  "title": "Nuggets vs. Warriors Recap",
+  "name": "Nuggets vs. Warriors Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-10",
+  "paras": [
+   "The Warriors got hot from three and ran the Nuggets right out of the building, as Golden State won **142-117** to move to **13-10** and **10-2 at home**, while Denver falls to **12-10** and has now lost 4 straight on the road.",
+   "This one was close for a while, as the Warriors led 35-26 after 1 but it was only **61-55** at the half. Denver was still hanging around early in the 4th and cut it to 101-95 with a 7-0 run, but then Brazile got tossed for his second flagrant and Steph hit a four point play and another three, and Golden State put up **43 points** in the 4th to blow it open.",
+   "The shooting was the difference, as the Warriors went **21 for 42** from three and shot **59 percent** from the field. Denver only made **12 of 38** from three, and Golden State had 40 assists and won the boards 46 to 28 so the Nuggets weren't getting many second chances either.",
+   "One thing that stood out for me was that it wasn't really Steph who carried this one, even though he had **23 points with 6 threes** and took over in the 4th. Lendeborg was the best player on the floor with **25 points, 9 rebounds and 8 assists** on 11 for 13 shooting, and Podziemski went a perfect **9 for 9** for **23 points** with 7 rebounds and 7 assists. In my preview I said I didn't know who was guarding Jokic with no Porzingis, but he never really took over and finished with **18 points and 7 assists**. I picked the Warriors to win at home because Denver's defense can't stop anybody and that is exactly what happened, as they gave up 142 which is the most Golden State has scored all year. I think Adelman has to change something on that end, because giving up 21 threes is way too many.",
+   "Overall, this is a nice win for Golden State and Steph looks like he is all the way back after missing 9 games. For Denver, the road defense has been really bad lately and they need to fix it fast before they slide out of the top 8."
+  ],
+  "stats": [
+   "**Yaxel Lendeborg 25 points 9 rebounds 8 assists**, 11/13 FG",
+   "**Brandin Podziemski 23 points 7 rebounds 7 assists, 9/9 FG** 3/3 3PT",
+   "**Stephen Curry 23 points 6 assists**, 7/15 FG **6/12 3PT**",
+   "Gui Santos 16 points, 4/6 3PT",
+   "Nikola Jokic 18 points 7 assists",
+   "Jamal Murray 17 points 7 assists",
+   "Julian Strawther 17 points",
+   "**Warriors 59% FG, 21/42 3PT** | Nuggets 49% FG, 12/38 3PT",
+   "Rebounds Warriors 46, Nuggets 28 | Assists Warriors 40, Nuggets 30"
+  ],
+  "final": "Final score Warriors 142 Nuggets 117.",
+  "next": "The 13-10 Warriors will travel to Cleveland to play the Cavaliers Saturday.",
+  "hook": ""
  }
 ]
