@@ -2805,5 +2805,69 @@
   "final": "",
   "next": "",
   "hook": "Army vs. Navy - can Gutierrez lead the Mids to a third straight win, or will Army's run game and defense take it back?"
+ },
+ {
+  "id": "vikings-vs-patriots-recap",
+  "title": "Week 14: Vikings vs. Patriots Recap",
+  "name": "Vikings vs. Patriots Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-10",
+  "paras": [
+   "The Vikings finally got a win at Gillette, beating the Patriots **10-9** on Thursday Night Football to move to **10-3** and win their 3rd straight, while the Patriots fall to **7-6**.",
+   "This was an ugly one, as Cousins threw 2 picks in the 2nd quarter and New England led 3-0 at the half. Jordan Mason finally punched in a **3 yard touchdown** in the 3rd and then the kickers took over, as Andy Borregales hit a **60 yarder** which is the longest field goal in Gillette history and Will Reichard answered with a **57 yarder**. Borregales made it 10-9 with a 29 yarder, but with a minute left DeVito's pass got tipped and rookie Jacob Thomas picked it off to end it.",
+   "The Vikings offense moved the ball but kept shooting itself in the foot, as Cousins went 24 for 38 for **266 yards** with no touchdowns, 2 interceptions and a lost fumble on a pitch to Aaron Jones. The Patriots were even worse though, as they only put up **193 yards** and DeVito went 16 for 33 for 163 yards with 2 picks.",
+   "One thing that stood out for me was the Vikings defense, which bailed out the offense all night even without Van Ginkel. They kept New England out of the end zone the whole game, sacked DeVito **3 times** and came up with **2 interceptions**, after DeVito didn't turn it over once against Buffalo. Jefferson had 7 catches for 83 yards on 14 targets but he didn't get the big late play I expected,. I picked the Vikings and said it would be closer than the 5.5 points Vegas had, and it was a lot closer, but I think Cousins has to clean up the turnovers because a better team makes him pay for that.",
+   "Overall, it wasn't pretty but the Vikings had never won at Gillette before tonight, so they will take it. They go to Detroit next and if Cousins gives it away 3 times again they are going to lose that one."
+  ],
+  "stats": [
+   "**Kirk Cousins 24/38 266 passing yards 2 interceptions** 1 fumble lost",
+   "Tommy DeVito 16/33 163 passing yards 2 interceptions",
+   "Jordan Mason 12 carries 38 rushing yards 1 rushing TD",
+   "Rhamondre Stevenson 13 carries 34 rushing yards",
+   "Justin Jefferson 7 receptions 83 receiving yards",
+   "Jordan Addison 4 receptions 60 receiving yards",
+   "Romeo Doubs 4 receptions 54 receiving yards",
+   "DeMario Douglas 3 receptions 51 receiving yards",
+   "**Patriots 193 total yards**, DeVito sacked 3 times",
+   "**Andy Borregales 60 yard field goal**, Will Reichard 57 yard field goal",
+   "Jacob Thomas game sealing interception"
+  ],
+  "final": "Final score Vikings 10 Patriots 9.",
+  "next": "The 10-3 Vikings will travel to Detroit to play the Lions Sunday, December 20.",
+  "hook": ""
+ },
+ {
+  "id": "pistons-vs-76ers-recap",
+  "title": "Pistons vs. 76ers Recap",
+  "name": "Pistons vs. 76ers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-10",
+  "paras": [
+   "The Pistons didn't need Cade, as Detroit went into Philly and blew out the first place 76ers **110-93** to move to **15-8**, while the Sixers fall to **18-7** and lose back to back games for the first time all year.",
+   "This one was pretty much over by halftime, as Detroit's first 8 points all came on the fast break and they led 31-24 after 1. A **15-2 run** in the 2nd quarter blew it open and the Pistons went into the half up **65-43**, and the lead got as big as 29 in the 3rd.",
+   "The Sixers just couldn't buy a bucket from three, as they went **3 for 20** which is the fewest threes any team has made in a game this season,. They also turned it over **17 times** and LeBron had 5 of those. Maxey led them with 19 and Embiid only had 14.",
+   "One thing that stood out for me was how many guys stepped up for Detroit with Cade and Duren both out. Daniss Jenkins got the start and had **20 points and 6 assists** with 4 threes, and John Collins added **18 points** with 4 threes and 3 steals. Ausar Thompson did a little bit of everything with **12 points, 11 rebounds and 7 assists**. Isaiah Joe came off the bench with 12 and 8 assists. In my preview I said I'd take the Sixers especially if Cade sat, and I was totally wrong, because the Pistons defense held Philly to 93 at home. I don't know what Nurse was doing either, because after almost a week off his team looked flat from the start.",
+   "Overall, this is a big win for Detroit and they are now **9-3 on the road** even without their best player. For Philly, they have to figure out the shooting fast because 3 for 20 isn't going to beat anybody, and Jaylen Brown can't get back soon enough."
+  ],
+  "stats": [
+   "**Daniss Jenkins 20 points 6 assists**, 4 threes",
+   "**John Collins 18 points** 4 rebounds 3 steals, 4 threes",
+   "Duncan Robinson 15 points",
+   "**Ausar Thompson 12 points 11 rebounds 7 assists**",
+   "Isaiah Joe 12 points 5 rebounds 8 assists",
+   "Tolu Smith 11 points 10 rebounds 2 blocks",
+   "Tyrese Maxey 19 points",
+   "Joel Embiid 14 points 8 rebounds",
+   "LeBron James 12 points 8 rebounds 5 turnovers",
+   "**76ers 3/20 3PT** | Points from three Pistons 42, 76ers 9",
+   "Turnovers 76ers 17 | Halftime Pistons 65, 76ers 43"
+  ],
+  "final": "Final score Pistons 110 76ers 93.",
+  "next": "The 15-8 Pistons will travel to Indiana to play the Pacers Sunday.",
+  "hook": ""
  }
 ]
