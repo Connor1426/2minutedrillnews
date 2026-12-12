@@ -2785,6 +2785,34 @@
   "hook": "Nuggets @ Warriors - can Steph keep it rolling after his 47 point return, or will Jokic take over against a short handed Golden State?"
  },
  {
+  "id": "army-vs-navy-recap",
+  "title": "Week 15: Army vs. Navy Recap",
+  "name": "Army vs. Navy Recap",
+  "sport": "college",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-12",
+  "paras": [
+   "Army wins America's Game, beating Navy **27-24** at MetLife in one of the best Army Navy games in years. The Black Knights move to **7-5** and head to the Military Bowl, while Navy's 3 game win streak ends and they finish **5-7** with no bowl.",
+   "This was not the usual low scoring Army Navy game, as the teams scored on the first seven drives and combined for five touchdowns. Bryson Luter went 57 yards for a touchdown on Army's first drive, and Nolan Bartley hit a **53 yard field goal** at the end of the half to tie it 17-17, which is the longest in Army Navy history. Navy went up 24-17 on a 66 yard touchdown from Gutierrez to Casey Smith, but Hellums found Noah Dolbin to tie it on the first play of the 4th.",
+   "Army ran for **285 yards** to Navy's 179 and that was the difference. Hellums only threw it 4 times but completed all of them with 2 touchdowns. Navy's ball security hurt them at the worst time, as Jack Bousum sacked Gutierrez, forced a fumble and fell on it himself, and Dawson Jones hit a 38 yard field goal with 7:26 left to make it 27-24.",
+   "One thing that stood out for me was Luter, the backup quarterback, running for **188 yards on 19 carries**, the most by an Army player against Navy in 30 years. The biggest play was with 4:26 left when Army went for it on 4th and 1 from their own 25 and Luter got the edge for 26 yards. I think that was a gutsy call by Monken but it worked, and Luter converted another 4th and 1 with 1:13 left so Army could run out the clock. Gutierrez was still really good with **173 passing yards and 3 touchdowns** plus **118 rushing yards**, but the fumble is what people will remember. I picked Navy 21-17, so I had the low scoring part wrong too.",
+   "Overall, Army goes into the bowl game feeling great about their run game. Navy had a great run to end the year but one turnover cost them the game and a bowl trip."
+  ],
+  "final": "Final score Army 27 Navy 24.",
+  "stats": [
+   "Cale Hellums **4/4 68 passing yards 2 passing TDs**",
+   "**Bryson Luter 19 carries 188 rushing yards 1 rushing TD**",
+   "Brady Anderson 1 reception 34 receiving yards 1 receiving TD",
+   "Jack Bousum 1 sack 1 forced fumble 1 fumble recovery",
+   "Jackson Gutierrez 173 passing yards **3 passing TDs**, **118 rushing yards**, 1 fumble lost",
+   "Casey Smith 84 receiving yards 1 receiving TD",
+   "Nolan Bartley **53 yard field goal** (longest in Army Navy history), Dawson Jones 2 field goals",
+   "Rushing yards Army 285, Navy 179 | Turnovers Navy 1, Army 0"
+  ],
+  "next": "The 7-5 Black Knights will play Virginia Tech in the Military Bowl in Annapolis Monday, Dec. 28 at 2:00 on ESPN, while Navy's season ends at 5-7."
+ },
+ {
   "id": "army-vs-navy-preview",
   "title": "Week 15: Army vs. Navy Preview",
   "name": "Army vs. Navy Preview",
