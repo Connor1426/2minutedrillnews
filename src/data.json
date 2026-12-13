@@ -3229,6 +3229,34 @@
   "hook": "Colts @ Eagles - can the Birds finally close out a game, or will Richardson and Taylor send Philly to 4-9?"
  },
  {
+  "id": "chiefs-vs-bengals-recap",
+  "title": "Week 14: Chiefs vs. Bengals Recap",
+  "name": "Chiefs vs. Bengals Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Bengals beat the Chiefs **30-20** in the pouring rain in a game that felt like a playoff game. Cincinnati moves to **9-4** and the Chiefs fall to **9-4**, and Burrow and the Bengals have now won **8 straight at home** against KC.",
+   "This one started as a kicking contest, as Evan McPherson hit from 56 yards and Justin Tucker answered from 41. Joe Burrow snuck it in from a yard out in the 2nd and the Bengals went into the half up 13-6. KC came out of the break and Mahomes hit Kelce for a 21 yard touchdown to tie it, but Jordan Battle picked off Mahomes and Chase Brown punched in a 1 yard touchdown. Mahomes answered with a touchdown to Cyrus Allen right before the end of the 3rd, so it was 20-20 going into the 4th.",
+   "The Bengals ran the ball more than usual and Chase Brown had **80 yards on 17 carries**, which helped them stay on the field in the rain. The Chiefs kept hurting themselves too, as they had **15 penalties**, and I think that is the biggest reason they lost this game.",
+   "One thing that stood out for me was Bryan Cook, who played four years in Kansas City before signing with Cincinnati. McPherson hit a 48 yarder to put the Bengals up 23-20, and then KC drove all the way to first and goal at the 2. Mahomes tried to hit Kelce and Cook jumped it in the end zone with 3:53 left, which was a perfect revenge game moment. Then with 2 seconds left Mahomes lost the ball in the end zone and Dexter Lawrence fell on it for a touchdown to make the final look worse than it was. Mahomes finished **19 for 34 for 243 yards with 2 touchdowns and 2 interceptions**, and he was under pressure all day. I picked the Chiefs here so this one hurts.",
+   "Overall, this is a huge win for Cincinnati in the AFC race. KC has to clean up the penalties and turnovers because they can't keep giving good teams extra chances."
+  ],
+  "final": "Final score Bengals 30 Chiefs 20.",
+  "stats": [
+   "Patrick Mahomes **19/34 243 passing yards 2 passing TDs 2 interceptions**, 1 lost fumble (returned for TD)",
+   "Joe Burrow 1 rushing TD",
+   "**Chase Brown 17 carries 80 rushing yards 1 rushing TD**",
+   "Travis Kelce 21 yard receiving TD",
+   "Cyrus Allen 1 receiving TD",
+   "Evan McPherson **3 field goals** (long 56)",
+   "**Bryan Cook 1 interception** (end zone) | Jordan Battle 1 interception | **Dexter Lawrence fumble recovery TD**",
+   "Chiefs **15 penalties**"
+  ],
+  "next": "The 9-4 Bengals will travel to the Panthers Sunday at 1:00, while the 9-4 Chiefs host the Patriots Monday at 8:15 on ESPN."
+ },
+ {
   "id": "chiefs-vs-bengals-preview",
   "title": "Week 14: Chiefs vs. Bengals Preview",
   "name": "Chiefs vs. Bengals Preview",
