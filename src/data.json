@@ -1,5 +1,131 @@
 [
  {
+  "id": "pelicans-vs-kings-preview",
+  "title": "Pelicans vs. Kings Preview",
+  "name": "Pelicans vs. Kings Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-13",
+  "time": "9:00",
+  "tv": "NBA League Pass",
+  "paras": [
+   "The last game Sunday is in Sacramento at 9, and these are two of the worst teams in the West, with the Pelicans at **7-18** and the Kings at **3-20**. New Orleans just lost 121-116 in Brooklyn on Thursday, but the Kings actually beat the Timberwolves 109-106 that same night for their 3rd win of the year.",
+   "Darius Acuff Jr. has been a bright spot for Sacramento as a rookie, averaging **25.1 points and 6.9 assists**, and Sabonis is still putting up **13.1 rebounds** a game. The Kings can't score much though, as they are 2nd worst in the league at 106.1 points a game.",
+   "For the Pelicans it's Zion, who is averaging **23.1 points** a game, plus Trey Murphy at 17.3 and Jeremiah Fears at 15.5. Their defense is the worst in the NBA at **120.8 points** allowed though, so the Kings should get some good looks.",
+   "New Orleans already beat the Kings 132-120 back in October, and I think Zion is the best player on the floor here. I expect the Pelicans to win, but the Kings just beat Minnesota so I don't know."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Pelicans @ Kings - can Acuff and the Kings win two straight, or will Zion take over?"
+ },
+ {
+  "id": "clippers-vs-spurs-preview",
+  "title": "Clippers vs. Spurs Preview",
+  "name": "Clippers vs. Spurs Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-13",
+  "time": "7:00",
+  "tv": "NBA League Pass",
+  "paras": [
+   "The Clippers visit San Antonio at 7, and it's the best team in the West against one of the worst, as the Spurs are **20-5** and the Clippers are **5-18**. San Antonio is well rested after beating Memphis 109-91 on Tuesday, and LA just lost to Houston 127-113 on Thursday.",
+   "Wemby has been unreal, averaging **31.6 points, 12.3 rebounds and 3.7 blocks** a game, and I think he is the MVP right now. Stephon Castle adds 17.6 points and 6.4 assists, but Dylan Harper is listed out with hip soreness and he has been their second leading scorer at 18.9.",
+   "For the Clippers Darius Garland leads at **19.8 points and 6.7 assists**, and Brook Lopez has to deal with Wemby inside. LA is one of the worst offenses in the NBA at 109.5 a game and the worst rebounding team at 40.6, while the Spurs lead the league with **47.1 rebounds** a game.",
+   "The Spurs already beat the Clippers 124-112 in November and I don't see much changing. I expect Wemby to dominate and San Antonio to win big."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Clippers @ Spurs - can anybody on LA slow down Wemby, or will the Spurs get to 21 wins?"
+ },
+ {
+  "id": "rockets-vs-bulls-preview",
+  "title": "Rockets vs. Bulls Preview",
+  "name": "Rockets vs. Bulls Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-13",
+  "time": "6:00",
+  "tv": "NBA League Pass",
+  "paras": [
+   "The Rockets visit Chicago at 6, and Houston is **19-5** and 2nd in the West while the Bulls are **9-14**. Houston just beat the Clippers 127-113 on Thursday, and the Bulls won 106-101 in Orlando the same night.",
+   "Houston can score with anybody, as they put up **118.8 points** a game which is 2nd in the league. Sengun is the guy running it all at **22.6 points, 9.1 rebounds and 7.4 assists**, KD adds 21.3, and Amen Thompson is at 16.5. They also have nobody on the injury report which is huge.",
+   "The Bulls have scored fine, but they give up **120.2 points** a game which is 2nd worst in the NBA. Norman Powell leads them at 20.4 a game and Matas Buzelis adds 15.8, but Caleb Wilson is out with a hand injury and he was their second best scorer.",
+   "I think this is a bad matchup for Chicago, as Houston's size and Sengun's passing should be way too much for their defense. I expect the Rockets to win easily."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Rockets @ Bulls - can Chicago slow down Sengun and KD, or will Houston keep rolling?"
+ },
+ {
+  "id": "pistons-vs-pacers-preview",
+  "title": "Pistons vs. Pacers Preview",
+  "name": "Pistons vs. Pacers Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-13",
+  "time": "5:00",
+  "tv": "NBA League Pass",
+  "paras": [
+   "The Pistons go to Indiana at 5, and Detroit is **15-8** and 4th in the East while the Pacers are **9-15**. Detroit just beat the Sixers 110-93 in Philly on Thursday, and Indiana lost a heartbreaker 106-105 in Washington the same night.",
+   "The big question is Cade, who is averaging **24.2 points and 8.3 assists** but has only played 15 games and is listed with knee soreness. Even without him the Pistons have been fine because of their defense, which only gives up **105.5 points** a game and is 2nd in the NBA, and Daniss Jenkins has stepped up with 14.4 a game.",
+   "For Indiana it's all Pascal Siakam, who is at **22.6 points** a game. Haliburton is out with a hamstring strain and has only played 7 games this year, so the Pacers really need Oubre and Nesmith to make shots.",
+   "I don't know how much Cade plays here, but even if he sits I think Detroit's defense is too much for a Pacers team without Haliburton. I expect the Pistons to win this one."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Pistons @ Pacers - will Cade play, and can Siakam steal one for Indiana if he doesn't?"
+ },
+ {
+  "id": "raptors-vs-thunder-preview",
+  "title": "Raptors vs. Thunder Preview",
+  "name": "Raptors vs. Thunder Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-13",
+  "time": "3:30",
+  "tv": "NBA League Pass",
+  "paras": [
+   "The Raptors visit OKC at 3:30, and it's a weird spot for the Thunder who are only **12-12** and 10th in the West after winning it all two years ago. Toronto is **10-13** but they just beat the Bucks 130-119 on Thursday, and OKC is coming off a 123-104 win in Phoenix.",
+   "Shai is still Shai, averaging **31.3 points** a game, and Ajay Mitchell has stepped up with 17.6 a game. The problem is Jalen Williams, who has only played 3 games and is out with a leg fracture, so Shai has had to carry way too much of the load.",
+   "Toronto has been really good when Scottie Barnes plays, as he's averaging **29 points, 6.6 rebounds and 5.6 assists**, and RJ Barrett adds 20.6. The Raptors are one of the worst rebounding teams in the league at 40.7 a game though, and OKC grabs 45.6 so the Thunder have to win the glass.",
+   "I think the Thunder are better than their record and they are good at home, so I expect Shai to have a big game and OKC to get back over .500."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Raptors @ Thunder - can Scottie Barnes outplay Shai, or will OKC finally get back above .500?"
+ },
+ {
+  "id": "celtics-vs-nets-preview",
+  "title": "Celtics vs. Nets Preview",
+  "name": "Celtics vs. Nets Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-13",
+  "time": "3:00",
+  "tv": "NBA League Pass",
+  "paras": [
+   "The Celtics start Sunday off at 3 in Brooklyn, and Boston is **16-8** and 2nd in the East while the Nets are **8-15**. Boston hasn't played since beating the Hawks 111-97 on Tuesday, so they should be really rested, and Brooklyn is coming off a 121-116 win over the Pelicans on Thursday.",
+   "Tatum has been great for Boston, averaging **26.3 points, 7.2 rebounds and 6.7 assists**, and Paul George adds 18.6. But the reason the Celtics are this good is the defense, as they only give up **102.7 points** a game which is the best in the NBA.",
+   "For Brooklyn it's Julius Randle at **22.4 points** a game and Michael Porter Jr. at 20.3, and they need both of them to get hot from three. The Nets give up almost 117 a game though, and Nolan Traore is out for a while with a hamstring strain.",
+   "I think this one is pretty simple, as Boston's defense should shut down a Nets team that doesn't have a lot of scoring outside of Randle and MPJ. I expect the Celtics to win by double digits."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Celtics @ Nets - can Brooklyn get two straight at home, or will the best defense in the league take over?"
+ },
+ {
   "week": "Week 13",
   "id": "auburn-vs-alabama-recap",
   "title": "Week 13: Auburn vs. No. 6 Alabama Recap",
