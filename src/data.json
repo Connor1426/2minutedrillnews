@@ -3180,6 +3180,33 @@
   "hook": ""
  },
  {
+  "id": "colts-vs-eagles-recap",
+  "title": "Week 14: Colts vs. Eagles Recap",
+  "name": "Colts vs. Eagles Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "After this one I don't even know what to say, as the Birds got shut out **27-0** at home by a Colts team that came in with 3 wins. The Eagles fall to **4-9** with their second straight loss, and that clinches the first losing season of the Sirianni era, while the Colts move to 4-9 too.",
+   "This game was over by halftime, as the Colts led 17-0 and the Eagles only had **2 first downs in the first half**. Spencer Shrader hit a 36 yard field goal to start the scoring and then Bryce Boettcher forced a fumble that Sauce Gardner recovered at midfield, and three plays later Anthony Richardson hit Quez Watkins for a 41 yard touchdown. Indy just kept running the ball and the clock, as they had the ball for **40:47** compared to 19:13 for Philly.",
+   "The Eagles offense could not get anything going at all, with **168 total yards** to the Colts 387. Joe Milton was **10 for 18 for 69 yards** with an interception before he got benched for Tanner McKee, and he was 4 for 11 for 38 yards in the first half. Philly also went **0 for 3 on 4th down**, and Saquon was held under 45 all purpose yards.",
+   "One thing that stood out for me was Anthony Richardson, who went **19 for 31 for 210 yards and 3 touchdowns** with no picks, which is the first 3 touchdown game of his career. Jonathan Taylor only averaged 3.5 a carry but he carried it **31 times for 107 yards** and wore the defense down, and Laquon Treadwell led them with 5 catches for 56 yards. The Colts had their first shutout since 2021, and I think that says everything about where this Eagles offense is right now. I picked the Birds to win this and I was very wrong.",
+   "Overall, this was the worst game of the year and I think the Eagles have to figure out who their quarterback is going forward, because Milton is not it right now. With 4 games left the Birds are just playing for pride and the draft."
+  ],
+  "final": "Final score Colts 27 Eagles 0.",
+  "stats": [
+   "Anthony Richardson **19/31 210 passing yards 3 passing TDs**",
+   "Joe Milton **10/18 69 passing yards 1 interception**",
+   "**Jonathan Taylor 31 carries 107 rushing yards**",
+   "Laquon Treadwell 5 receptions 56 receiving yards",
+   "Quez Watkins 41 yard receiving TD",
+   "Zach Ertz 5 receptions 30 receiving yards",
+   "Total yards Colts **387**, Eagles **168** | Time of possession Colts 40:47, Eagles 19:13"
+  ],
+  "next": "The 4-9 Eagles will host the Seahawks Saturday at 5:00."
+ },
+ {
   "id": "colts-vs-eagles-preview",
   "title": "Week 14: Colts vs. Eagles Preview",
   "name": "Colts vs. Eagles Preview",
@@ -3202,6 +3229,34 @@
   "hook": "Colts @ Eagles - can the Birds finally close out a game, or will Richardson and Taylor send Philly to 4-9?"
  },
  {
+  "id": "chiefs-vs-bengals-recap",
+  "title": "Week 14: Chiefs vs. Bengals Recap",
+  "name": "Chiefs vs. Bengals Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Bengals win a big one at home, beating the Chiefs **23-20** in a game that went back and forth all day. Cincinnati moves to **9-4** and the Chiefs fall to **9-4**, and it ended on a Mahomes interception in the end zone by his old teammate.",
+   "This game started as a kicking contest, as Evan McPherson hit from **57 yards** and Justin Tucker answered from 41. Joe Burrow snuck it in from a yard out in the 2nd and McPherson added another field goal, so the Bengals went into the half up 13-6. KC came out of the break and Mahomes hit Kelce for a 21 yard touchdown to tie it, but Jordan Battle picked off Mahomes and Chase Brown punched in a 1 yard touchdown to cap a 13 play drive that took more than 8 minutes. Mahomes answered with a touchdown to Cyrus Allen with 14 seconds left in the 3rd, and it was 20-20 going into the 4th.",
+   "The Bengals ran the ball more than usual with **110 rushing yards** compared to KC's 72, and that helped them stay on the field. The Chiefs also kept hurting themselves with penalties all day and I think that was a big reason this game got away from them.",
+   "One thing that stood out for me was Bryan Cook, who played for the Chiefs for four years and signed with Cincinnati this offseason. McPherson hit a **48 yarder** to put the Bengals up 23-20 with 10:43 left, and then KC drove all the way to first and goal at the 2. Mahomes tried to hit Kelce and Cook jumped it in the end zone with 3:53 left, which was his revenge game moment. Mahomes finished **19 for 34 for 243 yards with 2 touchdowns and 2 interceptions**, and those picks were the difference. McPherson was great with **3 field goals** including the 57 yarder. I picked the Chiefs in this one so that one hurts.",
+   "Overall, this is a huge win for Cincinnati in the AFC playoff race. KC has to clean up the penalties and turnovers because they can't keep giving teams extra chances like this."
+  ],
+  "final": "Final score Bengals 23 Chiefs 20.",
+  "stats": [
+   "Patrick Mahomes **19/34 243 passing yards 2 passing TDs 2 interceptions**",
+   "Joe Burrow 1 rushing TD",
+   "Chase Brown 1 rushing TD",
+   "Travis Kelce 21 yard receiving TD",
+   "Cyrus Allen 1 receiving TD",
+   "Evan McPherson **3 field goals** (long 57)",
+   "**Bryan Cook 1 interception** (end zone, 3:53 left) | Jordan Battle 1 interception",
+   "Rushing yards Bengals 110, Chiefs 72"
+  ],
+  "next": "The 9-4 Bengals will travel to the Panthers Sunday at 1:00, while the 9-4 Chiefs host the Patriots Monday at 8:15 on ESPN."
+ },
+ {
   "id": "chiefs-vs-bengals-preview",
   "title": "Week 14: Chiefs vs. Bengals Preview",
   "name": "Chiefs vs. Bengals Preview",
@@ -3222,6 +3277,32 @@
   "final": "",
   "next": "",
   "hook": "Chiefs @ Bengals - can KC finally win in Cincinnati, or will Burrow and Chase bounce back at home?"
+ },
+ {
+  "id": "buccaneers-vs-ravens-recap",
+  "title": "Week 14: Buccaneers vs. Ravens Recap",
+  "name": "Buccaneers vs. Ravens Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Ravens finally win a game, beating the Bucs **32-27** to snap a **7 game losing streak**. Baltimore moves to **5-8** and gets its first win since October 11, while Tampa Bay falls to **4-9** and takes a hit in the NFC South race.",
+   "This game was a lot closer than it should have been for the Ravens in the first half, as they kept leaving points out there. Jacoby Brissett found rookie tight end Josh Cuevas for a 4 yard touchdown after a 39 yard catch by Matthew Hibner, but Riley Patterson missed the extra point, and Zay Flowers had costly fumbles. Derrick Henry scored a touchdown too, and Baltimore only led 16-14 at the half after Baker Mayfield threw 2 touchdowns.",
+   "Brissett was really efficient, going **9 for 13 for 138 yards and a touchdown** in the first half alone, and Cuevas caught 2 touchdowns on the day. The Ravens offense finally looked like it could move the ball without Lamar, and they needed every point because Tampa kept coming back.",
+   "One thing that stood out for me was the play that basically decided the game in the 4th quarter. The Bucs scored a touchdown late in the 4th, but their extra point got blocked and rookie Ethan Burke recovered it and took it back for **2 points** the other way, which made it 32-27 with 4:31 left. Burke has been a nice story for this team as an undrafted rookie, and then the defense held on to finish it. I picked the Ravens in this one and I'm glad they finally got one for Henry, who said a couple weeks ago he was all out of answers.",
+   "Overall, it's too late for Baltimore to save the season but this was a win they needed. The Bucs have to win the division now because they can't afford many more losses like this."
+  ],
+  "final": "Final score Ravens 32 Buccaneers 27.",
+  "stats": [
+   "Jacoby Brissett 1st half **9/13 138 passing yards 1 passing TD**",
+   "Derrick Henry 1 rushing TD",
+   "Josh Cuevas **2 receiving TDs**",
+   "Matthew Hibner 39 yard reception",
+   "Baker Mayfield 1st half 15/20 146 passing yards **2 passing TDs**",
+   "**Ethan Burke blocked extra point return for 2 points**"
+  ],
+  "next": "The 5-8 Ravens will travel to the Steelers Sunday at 1:00."
  },
  {
   "id": "buccaneers-vs-ravens-preview",
@@ -3268,6 +3349,30 @@
   "hook": "Bears @ Dolphins - can Chicago make it 8 straight, or does Miami pull off the upset of the year?"
  },
  {
+  "id": "falcons-vs-browns-recap",
+  "title": "Week 14: Falcons vs. Browns Recap",
+  "name": "Falcons vs. Browns Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "Shedeur keeps it rolling, as the Browns beat the Falcons **27-13** for their second straight win. Cleveland moves to **8-5** while Atlanta falls to **3-10**, and Kevin Stefanski lost in his return to Cleveland.",
+   "This game was over early, as the Browns scored on their first three drives with two touchdowns and a field goal to go up 17-6 at the half. Atlanta only scored before the break by going tempo on their last drive, and Cleveland had **255 yards** to the Falcons 96 in the first half. Harold Fannin caught a 4 yard touchdown early in the 3rd to make it an 18 point game.",
+   "The Browns offense was great all day, finishing with **401 total yards**, which is only the second time all year they went over 400. Raheim Sanders filled in for the injured Quinshon Judkins and carried it **24 times for 107 yards and 2 touchdowns**, so they had balance and controlled the clock.",
+   "One thing that stood out for me was Shedeur Sanders, who went **30 for 33 for 235 yards** with a touchdown and no turnovers. He completed his first **16 passes** which is the best start to a game in Browns history, and he was 21 for 23 at the half. He also wasn't sacked once and ran 4 times for 23 yards. I think he is playing with a ton of confidence right now and it's tough to argue he shouldn't be the starter going forward. The defense also held Andy Dalton and the Falcons to almost nothing until garbage time. I picked the Browns here and they made it easy.",
+   "Overall, Cleveland is right in the playoff mix now and Shedeur is the reason. Atlanta has lost a bunch in a row and they need to figure out the quarterback spot this offseason."
+  ],
+  "final": "Final score Browns 27 Falcons 13.",
+  "stats": [
+   "**Shedeur Sanders 30/33 235 passing yards 1 passing TD**, 4 carries 23 rushing yards",
+   "**Raheim Sanders 24 carries 107 rushing yards 2 rushing TDs**",
+   "Harold Fannin 1 receiving TD",
+   "Total yards Browns **401**"
+  ],
+  "next": "The 8-5 Browns will travel to the Giants Sunday at 1:00."
+ },
+ {
   "id": "falcons-vs-browns-preview",
   "title": "Week 14: Falcons vs. Browns Preview",
   "name": "Falcons vs. Browns Preview",
@@ -3288,6 +3393,33 @@
   "final": "",
   "next": "",
   "hook": "Falcons @ Browns - can Shedeur keep the Browns rolling, or will Dalton get his first win in two years?"
+ },
+ {
+  "id": "titans-vs-lions-recap",
+  "title": "Week 14: Titans vs. Lions Recap",
+  "name": "Titans vs. Lions Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Lions take care of business, beating the Titans **31-24** to get to **10-3**, even without Jahmyr Gibbs. Tennessee falls to **2-11**, and it ended up closer than it should have been.",
+   "Detroit took control early, as Goff snuck in a 1 yard touchdown and then hit Amon-Ra for a 3 yard score in the 2nd. Cam Ward found C. Tate for a 3 yard touchdown, and Jake Bates hit a **58 yard field goal** before the half to make it 17-10. Jameson Williams then took over the 3rd quarter with 2 touchdowns, and it was 31-10. The Titans scored twice in the 4th, but Isaac TeSlaa recovered the onside kick and a Goff sneak sealed it.",
+   "The Lions offense put up **388 total yards and 26 first downs**, and they leaned more on the pass with Gibbs out with a sore ankle. Goff went **24 for 33 for 286 yards and 2 touchdowns**, and Isiah Pacheco had 57 yards on 15 carries.",
+   "One thing that stood out for me was Jameson Williams, who dropped a sure touchdown on a perfect deep ball on the first play of a drive, and then came right back with a 50 yard catch on the same drive to set up the first score. He finished with **6 catches for 132 yards**, plus an 8 yard touchdown catch and a 3 yard touchdown run in the 3rd. I think that shows he has a short memory and that is what you want from your deep threat. On the bad side, Chuck Clark got ejected for throwing punches at JC Latham and the Lions lost another offensive lineman to injury. Brian Branch had 9 tackles. I picked Detroit here and they got it done.",
+   "Overall, the Lions can't let teams like the Titans back into games in the 4th. Getting Gibbs back would help a lot with the division on the line."
+  ],
+  "final": "Final score Lions 31 Titans 24.",
+  "stats": [
+   "**Jared Goff 24/33 286 passing yards 2 passing TDs**, 1 rushing TD",
+   "Isiah Pacheco 15 carries 57 rushing yards",
+   "**Jameson Williams 6 receptions 132 receiving yards 1 receiving TD**, 1 rushing TD",
+   "Amon-Ra St. Brown 1 receiving TD",
+   "Jake Bates **58 yard field goal**",
+   "Brian Branch 9 tackles",
+   "Total yards Lions 388, first downs 26"
+  ],
+  "next": "The 10-3 Lions will travel to the Vikings Sunday at 8:20 on NBC."
  },
  {
   "id": "titans-vs-lions-preview",
@@ -3334,6 +3466,34 @@
   "hook": "Broncos @ Jets - can Bo Nix keep Denver on top of the AFC West, or will the Jets pull off the upset off the bye?"
  },
  {
+  "id": "texans-vs-commanders-recap",
+  "title": "Week 14: Texans vs. Commanders Recap",
+  "name": "Texans vs. Commanders Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Commanders win it in overtime, beating the Texans **22-19** on a Drew Stevens field goal. Washington moves to **6-6-1** and stays alive, while Houston falls to **5-8** and is running out of time.",
+   "Houston came out hot, as Stroud went 5 for 5 on the first drive and hit Xavier Hutchinson for a 6 yard touchdown. The Texans held the ball forever and led 13-6 at the half, but Washington only had field goals from Stevens to show for long drives. Austin Ekeler ran in his first touchdown of the season to tie it in the 3rd, and Ka'imi Fairbairn hit 2 field goals to put Houston up 19-13 with 9:38 left.",
+   "The Texans dominated time of possession but kept settling for field goals, and Stroud threw it **50 times for 254 yards** with a touchdown and a pick. Nico Collins had 6 catches for 82 yards in the first half. Washington got a big 56 yard run from Jacory Croskey-Merritt to set up a score.",
+   "One thing that stood out for me was Sonny Styles, who picked off Stroud and took it back to the Houston 10 with 4:15 left. Jayden Daniels hit John Bates for a 5 yard touchdown a few plays later, but the extra point got blocked so it was tied at 19. The Texans couldn't do anything with 20 seconds left, Houston punted in overtime, and Daniels drove them **69 yards in 9 plays** for Stevens to kick the 35 yard winner. I think Houston has to be mad they only scored 1 touchdown with all that time of possession. I picked the Texans so I missed this one.",
+   "Overall, Washington is hanging around in the playoff race. Houston has to finish drives because field goals are not going to win close games."
+  ],
+  "final": "Final score Commanders 22 Texans 19 (OT).",
+  "stats": [
+   "**C.J. Stroud 32/50 254 passing yards 1 passing TD 1 interception**",
+   "Xavier Hutchinson 1 receiving TD",
+   "Nico Collins 1st half 6 receptions 82 receiving yards",
+   "Austin Ekeler 1 rushing TD",
+   "Jacory Croskey-Merritt 56 yard run",
+   "Jayden Daniels 1 passing TD to John Bates",
+   "**Sonny Styles 1 interception**",
+   "**Drew Stevens 3 field goals** including the 35 yard OT winner, Ka'imi Fairbairn 4 field goals"
+  ],
+  "next": "The 6-6-1 Commanders will host the Falcons Sunday at 1:00."
+ },
+ {
   "id": "texans-vs-commanders-preview",
   "title": "Week 14: Texans vs. Commanders Preview",
   "name": "Texans vs. Commanders Preview",
@@ -3354,6 +3514,31 @@
   "final": "",
   "next": "",
   "hook": "Texans @ Commanders - can Houston finally win a close game, or will a hobbled Daniels keep Washington's season alive?"
+ },
+ {
+  "id": "saints-vs-panthers-recap",
+  "title": "Week 14: Saints vs. Panthers Recap",
+  "name": "Saints vs. Panthers Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Panthers put up **52 points** on the Saints in a 52-35 shootout to get to **7-6** and stay on top of the NFC South. New Orleans falls to **3-10** and has now lost 5 straight.",
+   "Carolina jumped out to a 14-0 lead only 7 minutes in, as Bryce Young hit Tommy Tremble for a 16 yard touchdown and then Chau Smith-Waide picked off Spencer Rattler to set up a Chuba Hubbard 1 yard score. Rattler answered with a 5 yard touchdown run, and the two teams just traded scores the rest of the way. The Panthers were up 28-21 at the half and scored 14 more in the 3rd to pull away.",
+   "The Panthers offense could not be stopped, as they scored 14 points in each of the first three quarters. Bryce Young threw for **over 300 yards**, and he was **11 for 15 for 177 yards and 2 touchdowns** in the first half alone. Hubbard scored twice in the first half and kept pounding it all game.",
+   "One thing that stood out for me was Tommy Tremble, who had 2 touchdowns in the first half including a **58 yard catch and run** on 3rd and 8, which is the longest catch of his career. He already had a career high **83 receiving yards** at the half. I think Young looks really comfortable right now and having Hubbard and Tremble making plays makes this offense really tough to stop. The defense gave up 35 though, and that is a lot even against a Saints team that has been bad. I picked Carolina here and it was never really close in the 2nd half.",
+   "Overall, Carolina is in control of the division but they have to tighten up the defense before the Bengals come to town. The Saints are just playing out the year."
+  ],
+  "final": "Final score Panthers 52 Saints 35.",
+  "stats": [
+   "Bryce Young **300+ passing yards**, 1st half **11/15 177 passing yards 2 passing TDs**",
+   "**Chuba Hubbard 2 rushing TDs** in the 1st half",
+   "**Tommy Tremble 2 receiving TDs**, career long 58 yard TD",
+   "Spencer Rattler 1 rushing TD",
+   "Chau Smith-Waide 1 interception"
+  ],
+  "next": "The 7-6 Panthers will host the Bengals Sunday at 1:00."
  },
  {
   "id": "saints-vs-panthers-preview",
