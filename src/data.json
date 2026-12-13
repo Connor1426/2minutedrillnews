@@ -3472,6 +3472,32 @@
   "hook": "Titans @ Lions - can Detroit keep rolling without Sewell, or will Ward and Tate keep the Titans hot?"
  },
  {
+  "id": "broncos-vs-jets-recap",
+  "title": "Week 14: Broncos vs. Jets Recap",
+  "name": "Broncos vs. Jets Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Broncos escape MetLife with a **24-22** win on a game winning field goal from Wil Lutz. Denver moves to **10-3** and stays in the race for the top seed in the AFC, while the Jets fall to **4-9** after a really good fight.",
+   "This was a field goal battle for most of the day. Bo Nix hit Pat Bryant for a **20 yard touchdown** in the 1st, but the Jets kept answering with Jason Sanders field goals, and Denver only led 10-9 at the half. Early in the 3rd Nix threw a pick to Azareye'h Thomas at the Denver 24, which set up another Sanders kick, and the Jets went up 15-10. Then the 4th quarter went crazy, as Denver scored a touchdown and Nix hit Courtland Sutton for the **2 point conversion** to go up 21-15 with under 2 minutes left, but the Jets came right back and scored a touchdown to take a 22-21 lead.",
+   "The Broncos offense struggled to finish drives, and Nix was **10 for 15 for 121 yards** and a touchdown in the first half but the passing game went quiet for a long stretch after the pick. Lutz ended up being the difference, with the last kick being the biggest one of the day.",
+   "One thing that stood out for me was how Denver answered after giving up the lead. Nix had almost no time left and got them into range, and Lutz drilled the winner. I think that drive says a lot about Nix, because he had a bad turnover and a lot of bad possessions but he still came through at the end. The defense was up and down, but Pat Surtain made a great play in the end zone to break up a Geno Smith pass in the 2nd and force a field goal, and those 4 points saved at the time ended up mattering. I picked the Broncos and they got it done, but it was a lot closer than it should have been against a 4 win team.",
+   "Overall, a win is a win but Denver can't keep settling for field goals in the red zone. The Jets showed they are a tough out and should feel good about how they played."
+  ],
+  "final": "Final score Broncos 24 Jets 22.",
+  "stats": [
+   "Bo Nix 1st half **10/15 121 passing yards 1 passing TD**, 1 interception, **2 point conversion to Courtland Sutton**",
+   "Pat Bryant **20 yard receiving TD**",
+   "Geno Smith 1st half 11/20 118 passing yards",
+   "Azareye'h Thomas 1 interception",
+   "**Wil Lutz game winning field goal**",
+   "Jason Sanders multiple field goals (46, 36)"
+  ],
+  "next": "The 10-3 Broncos will travel to the Raiders Sunday at 4:25."
+ },
+ {
   "id": "broncos-vs-jets-preview",
   "title": "Week 14: Broncos vs. Jets Preview",
   "name": "Broncos vs. Jets Preview",
