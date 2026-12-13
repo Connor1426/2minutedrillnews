@@ -1,5 +1,214 @@
 [
  {
+  "id": "hornets-vs-wizards-recap",
+  "title": "Hornets vs. Wizards Recap",
+  "name": "Hornets vs. Wizards Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-12",
+  "paras": [
+   "What a collapse by the Wizards, as the Hornets came back from **23 points** down to win 96-90 in Washington. Charlotte moves to **6-17** and snaps a 3 game losing streak, while the Wizards fall to **9-16** and their 2 game win streak is over.",
+   "Washington looked like they were going to run away with this one, as they scored **33 points** in the 1st quarter and were up 23 early. Charlotte cut it to 15 by halftime and went on a **29-6 run** to take the lead in the 3rd. The Wizards got back up by 11 late, but they only scored **3 points** in the last 7 minutes and the Hornets closed on a **20-3 run**. Trae Young dribbled the ball off his foot with under 30 seconds left and Coby White went down and hit the go-ahead layup.",
+   "Charlotte went just **34 for 89** from the field. The Hornets did make **14 threes** to 10 for Washington and they won the glass **52-43**. The Wizards blocked **11 shots** but they turned it over 6 times in the 4th quarter alone and that's what lost them the game.",
+   "One thing that stood out for me was Brandon Miller, who had **25 points and 9 rebounds** with 4 threes. He dropped 39 on this same team in October, and when Kyshawn George hit a three to make it 90-87 Miller answered right back with one of his own. White had **16 points and 8 assists** even though he was 6 for 20, and Moussa Diabate had **11 points and 10 rebounds** plus the dunk that tied it at 87. For Washington, Anthony Davis had **12 points, 11 rebounds and 3 blocks** and AJ Dybantsa added 12 and 10, but Trae was 6 for 16. I don't know how you score 32 points in the second half at home, I think they got way too comfortable with a big lead.",
+   "Overall, I had the Wizards making it 3 straight so I missed on this one. Charlotte has now beat Washington 3 out of 4 times this year, and the Wizards are 2-3 under interim coach Adam Caporn so they have to learn how to close."
+  ],
+  "stats": [
+   "Brandon Miller **25 points** 9 rebounds, 9/17 FG 4/10 3PT",
+   "Coby White 16 points **8 assists**, 6/20 FG (go-ahead layup with 24 seconds left)",
+   "Moussa Diabate 11 points **10 rebounds** | Naz Reid 8 points **14 rebounds**",
+   "Trae Young 16 points 4 assists, 6/16 FG",
+   "Anthony Davis 12 points 11 rebounds **3 blocks** | AJ Dybantsa 12 points 10 rebounds",
+   "Hornets 38% FG, 14/42 3PT | Wizards 41% FG, 10/28 3PT",
+   "Turnovers Hornets 18, Wizards 16 | Rebounds Hornets **52**, Wizards 43 | Bench points Hornets 26, Wizards 25",
+   "Hornets **20-3 run** to close the game | Wizards biggest lead **23**"
+  ],
+  "final": "Final score Hornets 96 Wizards 90.",
+  "next": "The 6-17 Hornets will host the Raptors Monday at 7 on NBA League Pass.",
+  "hook": ""
+ },
+ {
+  "id": "magic-vs-76ers-recap",
+  "title": "Magic vs. 76ers Recap",
+  "name": "Magic vs. 76ers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-12",
+  "paras": [
+   "The Sixers are in a real funk right now, as the Magic came into Philly and won 118-100 without ever trailing. Philadelphia falls to **18-8** and has lost **3 straight**, while Orlando moves to **12-11** and is back over .500.",
+   "Orlando jumped on them early with **37 points** in the 1st quarter and was up by as many as **20** in the first half. The Sixers got it close a few times in the 2nd half, but every time they made a run the Magic hit another three, and the crowd was booing by the end. Philly never had the lead once.",
+   "The Magic shot **48%** from the field and made **16 threes** at 41%, while the Sixers went just **9 for 29** from deep. Orlando also won the glass **49-38** and their bench outscored Philly's **46-26**, which was a big difference with the starters they were missing.",
+   "One thing that stood out for me was Jalen Suggs, who had **22 points** with **5 threes** and was a game high **+20**. Desmond Bane added **20 points** going 4 for 6 from three, and Tristan da Silva came off the bench and hit 5 threes for 15. Franz Wagner had **18 points in 18 minutes** before he sprained his left ankle on a drive in the 3rd quarter, and that is a big worry for Orlando since he leads them in scoring. For Philly, Maxey had **29 points** but he was **0 for 5** from three and got most of it at the line going 15 for 18. LeBron had 16 and Embiid had **14 and 11** but shot 4 for 13. I said Wagner could steal this one if Maxey had another off night, and that's pretty much what happened even though Wagner left early. I think the coaches have to find something for Maxey because he hasn't been right since Jaylen Brown went down, and now Dominick Barlow hurt his knee too.",
+   "Overall, I had the Sixers bouncing back at home and they didn't even come close. They get the Magic again Monday so they need this one bad."
+  ],
+  "stats": [
+   "Jalen Suggs **22 points** 5 rebounds 4 assists, 8/19 FG **5/12 3PT**",
+   "Desmond Bane **20 points** 4 assists, 5/9 FG 4/6 3PT",
+   "Franz Wagner 18 points 6 assists, 7/11 FG (left with a sprained left ankle)",
+   "Tristan da Silva 15 points, **5/10 3PT** off the bench",
+   "Tyrese Maxey **29 points**, 7/15 FG **0/5 3PT**, 15/18 FT",
+   "LeBron James 16 points 5 assists | Joel Embiid 14 points 11 rebounds, 4/13 FG",
+   "Magic 48% FG, **16/39 3PT** | 76ers 41% FG, 9/29 3PT",
+   "Turnovers Magic 18, 76ers 14 | Rebounds Magic **49**, 76ers 38 | Bench points Magic **46**, 76ers 26",
+   "Magic biggest lead **20** | 76ers never led"
+  ],
+  "final": "Final score Magic 118 76ers 100.",
+  "next": "The 12-11 Magic will host the 76ers Monday at 7 on NBCSN.",
+  "hook": ""
+ },
+ {
+  "id": "warriors-vs-cavaliers-recap",
+  "title": "Warriors vs. Cavaliers Recap",
+  "name": "Warriors vs. Cavaliers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-12",
+  "paras": [
+   "Steph is back and so are the Warriors, as they beat the Cavs 116-106 in Cleveland to win **3 straight**. Golden State moves to **14-10** and is now **10-3** when Curry plays, while Cleveland falls to **10-15** and has lost **7 of 8**.",
+   "This one was close for 3 quarters and the Cavs actually led most of the night, but Golden State was up 83-81 going into the 4th. That's when Steph took over and scored the first **6 points** of the quarter, and later the Warriors went on a **10-0 run** that he capped with a three with 3:45 left to go up 17. The Cleveland fans were booing in the final minute.",
+   "The Warriors shot **54%** from the field and **15 for 36** from three. Cleveland scored **60 points in the paint** but they couldn't buy a bucket from deep going **10 for 41**. Golden State turned it over **22 times** which should have hurt them more than it did.",
+   "One thing that stood out for me was the rookie Yaxel Lendeborg, who had **27 points, 7 rebounds and 9 assists** on 12 for 20 shooting and finished it with a big dunk in the last minute. Curry had **24 points** on 9 for 16, and Brandin Podziemski also had **24** and missed just 2 shots all night. Donovan Mitchell did everything he could for Cleveland with **38 points** and 6 threes, and Evan Mobley added **25 and 10**, but James Harden was 4 for 10 and nobody else stepped up. I think Kenny Atkinson is running out of answers, because after losing by 50 in Miami they played harder but still fell apart in the 4th. Golden State did all this without Draymond, Butler, Moody and Porzingis too.",
+   "Overall, I said Steph would stay hot and the Warriors would win on the road and that's what happened. This is a great start to a 5 game road trip, and Cleveland has to figure something out fast because they are 5 games under .500."
+  ],
+  "stats": [
+   "Yaxel Lendeborg **27 points** 7 rebounds **9 assists**, 12/20 FG 3/7 3PT",
+   "Stephen Curry **24 points** 4 rebounds, 9/16 FG 3/9 3PT (first 6 points of the 4th)",
+   "Brandin Podziemski **24 points** 6 rebounds 6 assists, **8/10 FG** 4/5 3PT",
+   "Donovan Mitchell **38 points** 4 assists, 15/25 FG **6/10 3PT**",
+   "Evan Mobley 25 points **10 rebounds**, 11/16 FG | James Harden 16 points 9 assists",
+   "Warriors **54% FG**, 15/36 3PT | Cavaliers 48% FG, **10/41 3PT**",
+   "Turnovers Warriors 22, Cavaliers 15 | Rebounds Warriors 38, Cavaliers 36 | Bench points Warriors 23, Cavaliers 17",
+   "Warriors **10-0 run** in the 4th | Biggest lead Warriors 17, Cavaliers 13"
+  ],
+  "final": "Final score Warriors 116 Cavaliers 106.",
+  "next": "The 14-10 Warriors will travel to Memphis to play the Grizzlies Monday at 8 on NBA League Pass.",
+  "hook": ""
+ },
+ {
+  "id": "knicks-vs-heat-recap",
+  "title": "Knicks vs. Heat Recap",
+  "name": "Knicks vs. Heat Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-12",
+  "paras": [
+   "The Heat keep rolling, as they held off the Knicks 104-98 in Miami to move to **16-8**. The Knicks fall to **13-12** and have now lost **6 of their last 7**, which is really bad for the defending champs.",
+   "Miami took control in the 1st quarter after Towns picked up 2 fouls in 24 seconds, and the Heat went on a **14-0 run** to go up 26-12. The Knicks got within 4 in the 3rd, but Miami answered with an **18-5 run** to go up 17. New York kept fighting and got it to **95-93** on a Tyler Kolek three with 2:26 left, but Giannis hit a three on the next trip down and that was pretty much it.",
+   "Both teams made **16 threes**, but the Knicks needed 48 tries and shot just **36%** from the field. The Heat bench was the difference, as they outscored the Knicks bench **40-20**.",
+   "One thing that stood out for me was Giannis, who had **23 points, 16 rebounds and 7 assists** and hit the biggest shot of the game. He also set up Bobby Portis for **3 straight threes** in just over a minute during that 3rd quarter run. He did have **6 turnovers** and went 2 for 7 at the line though. Ryan Conwell came off the bench for **17 points**, and Klay and Davion Mitchell each had 15. For New York, Brunson had **24 points** but needed 26 shots, and OG Anunoby played through the hamstring and hit **7 threes** for 21. KAT had a **15 and 15** double double, but the foul trouble early hurt them a lot. I think Mike Brown has to figure out his rotation because the bench gave them almost nothing besides Kolek.",
+   "Overall, I picked the Heat's offense to be too much at home and it was, even though they only scored 104. Miami is now **3-1** against New York this year, and the Knicks have to get healthy and start winning again before this season gets away from them."
+  ],
+  "stats": [
+   "Giannis Antetokounmpo **23 points 16 rebounds 7 assists**, 10/18 FG, 6 turnovers",
+   "Ryan Conwell **17 points** off the bench, 4/8 3PT",
+   "Klay Thompson 15 points | Davion Mitchell 15 points 7 assists | Bam Adebayo 11 points **14 rebounds**",
+   "Bobby Portis 12 points, 4/6 3PT (3 straight in the 3rd)",
+   "Jalen Brunson **24 points** 6 assists, 9/26 FG",
+   "OG Anunoby 21 points 8 rebounds, **7/13 3PT** | Karl-Anthony Towns **15 points 15 rebounds**",
+   "Heat 43% FG, 16/47 3PT | Knicks 36% FG, 16/48 3PT",
+   "Turnovers Heat 17, Knicks 12 | Rebounds Heat **55**, Knicks 49 | Bench points Heat **40**, Knicks 20",
+   "Heat **14-0 run** in the 1st and **18-5 run** in the 3rd | Heat biggest lead **17**"
+  ],
+  "final": "Final score Heat 104 Knicks 98.",
+  "next": "The 16-8 Heat will travel to Chicago to play the Bulls Monday at 8 on NBA League Pass.",
+  "hook": ""
+ },
+ {
+  "id": "timberwolves-vs-suns-recap",
+  "title": "Timberwolves vs. Suns Recap",
+  "name": "Timberwolves vs. Suns Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-12",
+  "paras": [
+   "The Wolves came out on fire in Phoenix and never trailed, beating the Suns 131-119 to move to **19-7**. Minnesota has now won **5 of its last 6**, while the Suns fall to **10-14** and have lost **7 of 8**.",
+   "This game was basically over after one quarter. Minnesota hit 4 threes in the first 2 minutes and finished the quarter up **43-20**, and then Ayo Dosunmu hit a **78 foot** shot at the halftime buzzer to make it 71-48. The Suns opened the 3rd on a 9-0 run, but they could never get it under 9 and the Wolves started the 4th on a 7-0 run to put it away.",
+   "Minnesota shot **56%** from the field and went **18 for 34** from three, which is just crazy. Phoenix actually shot 53% and had **54 points in the paint**, but you can't keep up when the other team is making over half its threes.",
+   "One thing that stood out for me was Bones Hyland, who had **28 points** with **7 threes** and 6 assists. Zyon Pullin came off the bench and scored a career high **25 points** on 8 for 9 shooting, and Jonathan Kuminga added 25 with 5 threes. Dosunmu had **23 points and 8 assists** to go with that buzzer beater. This team is still missing Ant, LaMelo and DiVincenzo and they keep finding new guys to step up. For Phoenix, Dillon Brooks had **28** and Miles Bridges had **26** on 10 for 11, but Booker went 7 for 17 and had 4 turnovers. I don't know what the Suns are doing on defense, and I think the Dejounte Murray trade isn't working so far since they are 0-2 with him and he went 2 for 8.",
+   "Overall, I picked Minnesota to win a close one and it wasn't close at all. The Wolves are now **9-3 on the road**, and Phoenix has to fix its defense fast before this season is over by Christmas."
+  ],
+  "stats": [
+   "Bones Hyland **28 points** 5 rebounds 6 assists, 10/18 FG **7/14 3PT**",
+   "Zyon Pullin **25 points** (career high) off the bench, **8/9 FG**",
+   "Jonathan Kuminga 25 points 6 rebounds, 9/14 FG 5/7 3PT",
+   "Ayo Dosunmu 23 points **8 assists**, 4/5 3PT (78 foot buzzer beater at halftime)",
+   "Dillon Brooks **28 points**, 11/19 FG | Miles Bridges 26 points, **10/11 FG**",
+   "Devin Booker 22 points, 7/17 FG, 4 turnovers",
+   "Timberwolves **56% FG, 18/34 3PT** | Suns 53% FG, 10/24 3PT",
+   "Turnovers Timberwolves 13, Suns 12 | Rebounds Timberwolves 36, Suns 32 | Bench points Timberwolves 32, Suns 37",
+   "Timberwolves **43-20 first quarter** | Biggest lead **25** | Never trailed"
+  ],
+  "final": "Final score Timberwolves 131 Suns 119.",
+  "next": "The 19-7 Timberwolves will travel to Utah to play the Jazz Monday at 9 on NBA League Pass.",
+  "hook": ""
+ },
+ {
+  "id": "nuggets-vs-jazz-recap",
+  "title": "Nuggets vs. Jazz Recap",
+  "name": "Nuggets vs. Jazz Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-12",
+  "paras": [
+   "Denver needed this one bad and they got it, beating the Jazz 137-123 in Utah to move to **13-10**. The Nuggets had lost 4 of their last 5, and the Jazz fall to **7-19** with their 2 game win streak snapped.",
+   "The Nuggets led basically the whole way, as they were up 38-33 after one and pulled away in the 3rd quarter with **36 points** to lead 106-91. They got up by as many as **26**, and Utah never had the lead once.",
+   "Denver shot **55%** from the field and made **16 threes**, and they had **37 assists** on 49 baskets so the ball was really moving. The Jazz turned it over **20 times** and Denver scored **29 points** off of those, with **28 fast break points** on the night.",
+   "One thing that stood out for me was Jamal Murray, who had **31 points** on 11 for 18 shooting with 5 threes and no turnovers. Jokic didn't need to take over like I thought, but he still had **19 points and 10 assists** with 3 steals and he was **+34**, which tells you how good Denver is when he is on the floor. Christian Braun added 19 and Julian Strawther gave them **17 off the bench**. The defense still gave up 123 though, and Brice Sensabaugh came off the bench and torched them for **35 points** on 12 for 17 with 6 threes. The good news is they held Utah's young guys in check, as Markkanen was 0 for 6 from three and Darryn Peterson was 4 for 14. I think the coaches have to be happy with the 14 steals, but he can't keep letting a bench guy drop 35.",
+   "Overall, I said the Nuggets would get back on track and they did, and they are now **2-0** against Utah this year. Denver still has to clean up the defense, but a road win like this should help after getting blown out by the Warriors."
+  ],
+  "stats": [
+   "Jamal Murray **31 points** 5 rebounds 4 assists, 11/18 FG 5/8 3PT",
+   "Nikola Jokic 19 points 5 rebounds **10 assists** 3 steals, 9/14 FG, **+34**",
+   "Christian Braun 19 points, 6/10 FG | Julian Strawther 17 points off the bench",
+   "Brice Sensabaugh **35 points** 9 rebounds off the bench, 12/17 FG **6/10 3PT**",
+   "Jusuf Nurkic 15 points 11 rebounds, **6/6 FG** | Keyonte George 12 points 8 assists",
+   "Lauri Markkanen 9 points, 3/11 FG 0/6 3PT | Darryn Peterson 11 points, 4/14 FG",
+   "Nuggets **55% FG**, 16/37 3PT, **37 assists** | Jazz 48% FG, 14/42 3PT",
+   "Turnovers Nuggets 10, Jazz **20** | Rebounds Nuggets 34, Jazz 45 | Bench points Nuggets 50, Jazz 68",
+   "Nuggets **14 steals**, 28 fast break points | Biggest lead **26** | Jazz never led"
+  ],
+  "final": "Final score Nuggets 137 Jazz 123.",
+  "next": "The 13-10 Nuggets will travel to Portland to play the Trail Blazers Tuesday at 11 on NBC.",
+  "hook": ""
+ },
+ {
+  "id": "hawks-vs-trail-blazers-recap",
+  "title": "Hawks vs. Trail Blazers Recap",
+  "name": "Hawks vs. Trail Blazers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 6",
+  "date": "2026-12-12",
+  "paras": [
+   "The Hawks went into Portland and got a big road win 121-114, moving to **15-9** and **9-4** on the road. Portland falls to **15-10** and has now lost **3 straight**.",
+   "This one didn't start great for Atlanta, as Portland scored **39 points** in the 1st quarter and led by 15 after one. The Hawks also lost Jalen Johnson to an ankle injury in the 1st and he only played 9 minutes. Atlanta came right back with **38 points** in the 2nd to lead 62-61 at the half and then put up 38 more in the 3rd to go up 16. Portland made a late push and Jayson Kent hit a three to make it **117-112** with 25 seconds left, but Kingston Flemings and Nickeil Alexander-Walker closed it out at the line.",
+   "Portland actually made **19 threes** to Atlanta's 16, but the Hawks got to the line way more and went **21 for 26** while the Blazers only shot 13 free throws. Atlanta also won the turnover battle with **11 steals**.",
+   "One thing that stood out for me was Flemings, who had **16 points and 17 assists** and ran the whole offense with Johnson out. NAW led them with **24 points** and Onyeka Okongwu added 22 on 8 for 13 shooting. The bench was huge too, as Jock Landale went **5 for 5** from three for 19 points and Zuby Ejiofor had 13 off the bench, so Atlanta's bench outscored Portland's **54-25**. Dyson Daniels only scored 2 but he had **5 steals**. For Portland, Deni Avdija had a great game with **25 points, 8 rebounds and 11 assists**, and Ja Morant scored 20 but had **6 turnovers**. Scoot Henderson hit 5 threes for 19. I think Portland really misses Lillard and Jrue, because when the Hawks went on their run in the 3rd nobody could stop the bleeding.",
+   "Overall, I said the rested Hawks would have the edge and they did, even without their best scorer for most of the night. Atlanta has to hope Johnson's ankle isn't serious, and Portland needs to get healthy fast."
+  ],
+  "stats": [
+   "Kingston Flemings 16 points **17 assists**, 5/11 FG 6/6 FT",
+   "Nickeil Alexander-Walker **24 points**, 7/17 FG 7/7 FT",
+   "Onyeka Okongwu 22 points 5 rebounds, 8/13 FG",
+   "Jock Landale 19 points 8 rebounds, **5/5 3PT** off the bench",
+   "Dyson Daniels 2 points **5 steals** | Jalen Johnson 3 points in 9 minutes (ankle)",
+   "Deni Avdija **25 points 8 rebounds 11 assists** 4 steals",
+   "Ja Morant 20 points 7 assists, 6 turnovers | Toumani Camara 20 points | Scoot Henderson 19 points, 5/9 3PT",
+   "Hawks 46% FG, 16/40 3PT, **21/26 FT** | Trail Blazers 48% FG, **19/46 3PT**, 9/13 FT",
+   "Turnovers Hawks 13, Trail Blazers 18 | Rebounds Hawks 47, Trail Blazers 42 | Bench points Hawks **54**, Trail Blazers 25",
+   "Trail Blazers **39-24 first quarter** | Hawks biggest lead 17"
+  ],
+  "final": "Final score Hawks 121 Trail Blazers 114.",
+  "next": "The 15-9 Hawks will travel to Phoenix to play the Suns Monday at 9 on NBA League Pass.",
+  "hook": ""
+ },
+ {
   "id": "clippers-vs-spurs-preview",
   "title": "Clippers vs. Spurs Preview",
   "name": "Clippers vs. Spurs Preview",
