@@ -3301,6 +3301,32 @@
   "hook": "Buccaneers @ Ravens - can Baltimore finally snap its 7 game losing streak, or will the Bucs take it away?"
  },
  {
+  "id": "bears-vs-dolphins-recap",
+  "title": "Week 14: Bears vs. Dolphins Recap",
+  "name": "Bears vs. Dolphins Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Bears survive in Miami, beating the Dolphins **29-23** for their **8th straight win**, which is their first 8 game winning streak since 2005. Chicago moves to **11-2** and stays on top of the NFC North, while the Dolphins fall to **1-12**.",
+   "This game was supposed to be a blowout but the Dolphins hung around the whole day. Kyle Monangai muscled in a 2 yard touchdown and Caleb Williams hit Kalif Raymond for a 30 yard score, and the Bears led 19-13 at the half. Early in the 3rd Williams made one of the craziest plays of the year to go up 26-13, but Miami answered with a touchdown of their own and made it a one score game.",
+   "The Bears offense was up and down, as Williams went **13 for 25 for 222 yards** with 2 touchdowns and threw a pick to Jacob Rodriguez. Monangai carried it **21 times for 82 yards** and a touchdown, and Cairo Santos hit a 40 yard field goal with 4:05 left to make it 29-20. Miami kicked a field goal late, but Luther Burden recovered the onside kick to end it.",
+   "One thing that stood out for me was that Burden touchdown. Williams was about to get sacked by Michael Taaffe on 3rd and 11, threw the ball up while he was being dragged down, and it bounced off a bunch of Dolphins before Jaylin Simpson had it for a second and Burden ripped it away and went **58 yards** for the touchdown. I don't think I've ever seen anything like it. The defense was not great though, as Kyle McCord had the best game of his career with **315 passing yards** and no picks, but they made stops when they needed to, like the 4th and 2 stop and Dillon Thieneman forcing a bad throw on a blitz late. I picked the Bears and they got it done, but barely.",
+   "Overall, a win is a win and 8 in a row is huge, but Chicago can't play like this against the Bills next week. The defense has to tighten up against the pass."
+  ],
+  "final": "Final score Bears 29 Dolphins 23.",
+  "stats": [
+   "Caleb Williams **13/25 222 passing yards 2 passing TDs 1 interception**",
+   "**Kyle Monangai 21 carries 82 rushing yards 1 rushing TD**",
+   "**Luther Burden III 58 yard receiving TD**, onside kick recovery",
+   "Kalif Raymond 30 yard receiving TD",
+   "Kyle McCord **315 passing yards 1 passing TD**",
+   "Cairo Santos 40 yard field goal (4:05 left)"
+  ],
+  "next": "The 11-2 Bears will travel to the Bills Saturday at 8:20."
+ },
+ {
   "id": "bears-vs-dolphins-preview",
   "title": "Week 14: Bears vs. Dolphins Preview",
   "name": "Bears vs. Dolphins Preview",
