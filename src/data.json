@@ -3279,6 +3279,34 @@
   "hook": "Chiefs @ Bengals - can KC finally win in Cincinnati, or will Burrow and Chase bounce back at home?"
  },
  {
+  "id": "buccaneers-vs-ravens-recap",
+  "title": "Week 14: Buccaneers vs. Ravens Recap",
+  "name": "Buccaneers vs. Ravens Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Ravens finally win a game, beating the Bucs **32-27** to snap a **7 game losing streak**. Baltimore moves to **5-8** and gets its first win since October 11, while Tampa Bay falls to **4-9** and takes a big hit in the NFC South race.",
+   "This game was closer than it should have been, as the Ravens kept leaving points out there early. Jacoby Brissett found rookie tight end Josh Cuevas for a 4 yard touchdown after a 39 yard catch by Matthew Hibner, but Riley Patterson missed the extra point. Derrick Henry punched in a 4 yard touchdown, but Baker Mayfield threw 2 touchdowns in the first half and Baltimore only led 16-14 at the break. T.J. Tampa Jr. also recovered a muffed punt to give the Ravens a short field.",
+   "Brissett was great all day, throwing for **303 yards and 3 touchdowns**, and the Ravens offense finally looked like it could move the ball without Lamar. Justice Hill ripped off a **59 yard run** and finished with 84 rushing yards, and Zay Flowers bounced back from some costly fumbles to go over **100 receiving yards** with a touchdown.",
+   "One thing that stood out for me was the play that basically decided the game. Mayfield hit Ted Hurst III for a 5 yard touchdown with 4:31 left to pull the Bucs close, but the extra point got blocked and rookie Ethan Burke scooped it and took it back for **2 points** the other way, which made it 32-27 instead of a one point game. Burke has been a nice story as an undrafted rookie, and then the Ravens got the ball back and closed it out. I picked the Ravens here and I'm glad Henry finally got one after saying a few weeks ago he was all out of answers.",
+   "Overall, it is probably too late for Baltimore but this was a win they needed. The Bucs have to fix the defense fast because they can't afford many more losses."
+  ],
+  "final": "Final score Ravens 32 Buccaneers 27.",
+  "stats": [
+   "**Jacoby Brissett 303 passing yards 3 passing TDs**",
+   "Derrick Henry 1 rushing TD",
+   "**Justice Hill 84 rushing yards** (59 yard run)",
+   "**Zay Flowers 104 receiving yards 1 receiving TD**",
+   "Josh Cuevas 4 yard receiving TD",
+   "Baker Mayfield 1st half **15/20 146 passing yards 2 passing TDs**",
+   "Ted Hurst III 5 yard receiving TD",
+   "**Ethan Burke blocked extra point return for 2 points** | T.J. Tampa Jr. fumble recovery"
+  ],
+  "next": "The 5-8 Ravens will travel to the Steelers Sunday at 1:00."
+ },
+ {
   "id": "buccaneers-vs-ravens-preview",
   "title": "Week 14: Buccaneers vs. Ravens Preview",
   "name": "Buccaneers vs. Ravens Preview",
