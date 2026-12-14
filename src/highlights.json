@@ -6,37 +6,72 @@
    {
     "sport": "nfl",
     "id": "bears-vs-dolphins-recap",
-    "text": "Caleb was getting dragged down on 3rd and 11 and threw it up anyway, it bounced off a bunch of Dolphins, and Luther Burden ripped it away and took it 58 yards for the touchdown."
+    "text": "Caleb was getting dragged down on 3rd and 11 and threw it up anyway, it bounced off a bunch of Dolphins, and Luther Burden ripped it away and took it 58 yards for the touchdown.",
+    "video": {
+     "url": "https://www.chicagobears.com/video/can-t-miss-highlight-what-just-happened-caleb-williams-heave-while-avoiding-sack-leads-to-luther-burden-iii-58-yard-td",
+     "source": "ChicagoBears.com",
+     "kind": "play"
+    }
    },
    {
     "sport": "nfl",
     "id": "giants-vs-seahawks-recap",
-    "text": "Right after a pick, Sam Darnold hit JSN for an 89 yard touchdown, his third of the day and the longest of his career, in a 5 touchdown game for Darnold."
+    "text": "Right after a pick, Sam Darnold hit JSN for an 89 yard touchdown, his third of the day and the longest of his career, in a 5 touchdown game for Darnold.",
+    "video": {
+     "url": "https://www.seahawks.com/video/2026-week-14-highlight-can-t-miss-play-89-yard-td-jsn-burns-pass-defense-on-sam-darnold-s-fifth-td-of-the-day",
+     "source": "Seahawks.com",
+     "kind": "play"
+    }
    },
    {
     "sport": "nfl",
     "id": "colts-vs-eagles-recap",
-    "text": "The 3 win Colts went into the Linc and shut out the Birds 27-0, and Philly had just 2 first downs in the whole first half."
+    "text": "The 3 win Colts went into the Linc and shut out the Birds 27-0, and Philly had just 2 first downs in the whole first half.",
+    "video": {
+     "url": "https://www.colts.com/video/indianapolis-colts-at-philadelphia-eagles-highlights-week-14",
+     "source": "Colts.com",
+     "kind": "game"
+    }
    },
    {
     "sport": "college",
     "id": "army-vs-navy-recap",
-    "text": "Backup QB Bryson Luter ran for 188 yards and picked up two 4th and 1s at the end as Army beat Navy 27-24 in the best Army Navy game in years."
+    "text": "Backup QB Bryson Luter ran for 188 yards and picked up two 4th and 1s at the end as Army beat Navy 27-24 in the best Army Navy game in years.",
+    "video": {
+     "url": "https://www.cbssports.com/watch/general/video/cfb-highlights-navy-at-army-1212",
+     "source": "CBS Sports",
+     "kind": "game"
+    }
    },
    {
     "sport": "nba",
     "id": "timberwolves-vs-suns-recap",
-    "text": "Ayo Dosunmu hit a 78 foot shot at the halftime buzzer in Phoenix to put the Wolves up 71-48."
+    "text": "Ayo Dosunmu hit a 78 foot shot at the halftime buzzer in Phoenix to put the Wolves up 71-48.",
+    "video": {
+     "url": "https://www.nba.com/timberwolves/videos/buzzer-beater-ayo-dosunmu",
+     "source": "NBA.com",
+     "kind": "play"
+    }
    },
    {
     "sport": "nba",
     "id": "warriors-vs-pelicans-recap",
-    "text": "In Steph's first game back he drew the whole defense and dumped it to Charles Bassey for the go ahead layup with 30 seconds left, and the Warriors won 120-119."
+    "text": "In Steph's first game back he drew the whole defense and dumped it to Charles Bassey for the go ahead layup with 30 seconds left, and the Warriors won 120-119.",
+    "video": {
+     "url": "https://www.nba.com/watch/video/full-game-highlights-golden-state-warriors-new-orleans-pelicans-7",
+     "source": "NBA.com",
+     "kind": "game"
+    }
    },
    {
     "sport": "nba",
     "id": "pistons-vs-76ers-recap",
-    "text": "No Cade, no Duren, no problem, as the Pistons went into Philly and blew out the first place Sixers 110-93."
+    "text": "No Cade, no Duren, no problem, as the Pistons went into Philly and blew out the first place Sixers 110-93.",
+    "video": {
+     "url": "https://www.nba.com/watch/video/game-recap-pistons-110-76ers-93-dec-10",
+     "source": "NBA.com",
+     "kind": "game"
+    }
    }
   ],
   "potw": [
@@ -72,7 +107,11 @@
    "sport": "nfl",
    "id": "buccaneers-vs-ravens-recap",
    "headline": "Buccaneers 33, Ravens 32",
-   "why": "28 points in the 4th quarter, a blocked extra point returned for 2 the other way, and then Baker Mayfield found the end zone on 4th and goal with 7 seconds left to win it in Baltimore."
+   "why": "28 points in the 4th quarter, a blocked extra point returned for 2 the other way, and then Baker Mayfield found the end zone on 4th and goal with 7 seconds left to win it in Baltimore.",
+   "video": {
+    "url": "https://www.buccaneers.com/video/full-game-highlights-bucs-ravens-win-score-33-32-week-14",
+    "source": "Buccaneers.com"
+   }
   }
  },
  {
