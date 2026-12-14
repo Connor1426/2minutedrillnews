@@ -209,6 +209,35 @@
   "hook": ""
  },
  {
+  "id": "clippers-vs-spurs-recap",
+  "title": "Clippers vs. Spurs Recap",
+  "name": "Clippers vs. Spurs Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-13",
+  "paras": [
+   "Wemby saved the Spurs from a really bad loss, as San Antonio came back from 24 down to beat the Clippers **111-106** in overtime and move to **21-5**, while LA falls to **5-19** and has now lost 4 straight.",
+   "This one started terrible for the Spurs, as LA led 36-15 after 1 and got the lead to 24 late in the 2nd, but San Antonio won the 3rd 26-15 to get within 77-70. Wemby's layup with 1:25 left gave San Antonio its first lead of the night at 96-95, and then Ingram hit a jumper with 3.5 seconds left to tie it at 97. In overtime Wemby drew a double team and found Carter Bryant in the corner for a three that made it 111-106 with 45 seconds left.",
+   "The Clippers really beat themselves after that 1st quarter. They turned it over **19 times**, and Garland had 8 of those by himself, and they were just 12 for 20 from the line including **1 for 7 in overtime**. The Spurs had **16 steals** and won the boards 46 to 43.",
+   "One thing that stood out for me was how Wemby just took this game over without Fox, Harper or Keldon Johnson. He finished with **46 points, 15 rebounds and 8 assists** on 18 for 35, and he added 3 steals and 3 blocks. Ja'Kobi Gillespie stepped up big off the bench with a career high **17 points, all in the 2nd half**, going 5 for 7 from three with **5 steals**. For LA, Garland had 28 and 7 assists and Ingram had 22, but Brook Lopez scored 0 and couldn't do anything with Wemby. In my preview I said Wemby would dominate and the Spurs would win big, so I got the Wemby part right but this was not close to a blowout. I think the Clippers stopped running offense once they got up 24 and just held the ball, and that's on the coaching.",
+   "Overall, the Spurs are for real even with half their rotation hurt. The Clippers have to figure out how to finish games, because blowing a 24 point lead is brutal."
+  ],
+  "stats": [
+   "**Victor Wembanyama 46 points 15 rebounds 8 assists**, 18/35 FG 2/6 3PT, 3 steals 3 blocks",
+   "**Ja'Kobi Gillespie 17 points**, 6/8 FG **5/7 3PT**, 5 steals",
+   "Stephon Castle 17 points 6 rebounds 6 assists, 6/15 FG 1/6 3PT",
+   "**Darius Garland 28 points 7 assists**, 12/21 FG 1/5 3PT, 8 turnovers",
+   "Brandon Ingram 22 points 6 rebounds 6 assists, 8/19 FG 1/5 3PT",
+   "Derrick Jones Jr. 16 points, 6/8 FG 4/5 3PT",
+   "Spurs 46% FG, 12/35 3PT | Clippers 48% FG, 12/36 3PT",
+   "Turnovers **Clippers 19**, Spurs 15 | Rebounds Spurs 46, Clippers 43 | Steals **Spurs 16**, Clippers 10"
+  ],
+  "final": "Final score Spurs 111 Clippers 106 (OT).",
+  "next": "The 21-5 Spurs will travel to the Cavaliers Tuesday.",
+  "hook": ""
+ },
+ {
   "id": "clippers-vs-spurs-preview",
   "title": "Clippers vs. Spurs Preview",
   "name": "Clippers vs. Spurs Preview",
@@ -3762,6 +3791,35 @@
   "final": "",
   "next": "",
   "hook": "Rams @ 49ers - can the Rams get back in the playoff picture, or will the 49ers make it 6 straight?"
+ },
+ {
+  "id": "bills-vs-packers-recap",
+  "title": "Week 14: Bills vs. Packers Recap",
+  "name": "Bills vs. Packers Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "Josh Allen put the Bills on his back in Lambeau, as Buffalo came back from 17 down to beat the Packers **40-37** and move to **11-2** to hold the 1 seed in the AFC, while Green Bay falls to **7-6** and drops out of a wild card spot.",
+   "This game did not start well for Buffalo, as DJ Moore fumbled on the very first play and the Packers led 30-13 early in the 3rd, but the Bills scored on their last 5 possessions. Green Bay went back up 37-27 on a Matthew Golden TD with about 10 minutes left, and then Allen hit Tyrell Shavers to make it 37-34. On the last drive Buffalo went 69 yards and Allen ran it in from the 1 with **21 seconds left**, and Love's last few throws didn't get Green Bay close enough.",
+   "Both offenses moved the ball all night, as the Packers had 420 yards and the Bills had 395. Buffalo was **5 for 5 in the red zone** and James Cook ran for **96 yards** with a 34 yard TD. Green Bay ran better than usual with Josh Jacobs getting 76 yards, and Love threw for **282 yards and 3 TDs** with no picks.",
+   "One thing that stood out for me was Allen accounting for **5 touchdowns**. He went **28 for 34 for 256 yards and 4 TDs** and ran for 49 yards and the game winner, and his TD to Khalil Shakir before the half was his 238th, passing Jim Kelly for the most in Bills history. He still threw a pick though, as Xavier McKinney got him in the 2nd quarter for his 8th of the season, so that's 7 straight games with an interception. Neither team had a sack, so Parsons was pretty quiet. I picked the Bills 28-24 and said Allen had to protect the ball, so I got the winner right but this was way more of a shootout than I expected. I think LaFleur trying a 59 yard field goal up 30-20 was a bad call, and it missed.",
+   "Overall, the Bills can win anywhere even after a slow start, but Allen has to stop throwing these picks before January. For Green Bay, losing a 17 point lead at home could cost them a playoff spot."
+  ],
+  "stats": [
+   "**Josh Allen 28/34 256 passing yards 4 passing TDs** 1 interception, 10 carries 49 rushing yards 1 rushing TD",
+   "Jordan Love 25/35 **282 passing yards 3 passing TDs**, 1 rushing TD",
+   "**James Cook 14 carries 96 rushing yards 1 rushing TD**, 3 receptions 21 receiving yards 1 receiving TD",
+   "Josh Jacobs 19 carries 76 rushing yards 1 rushing TD",
+   "DJ Moore 7 receptions 98 receiving yards 1 receiving TD",
+   "**Matthew Golden 4 receptions 94 receiving yards 2 receiving TDs**",
+   "Xavier McKinney 1 interception (8th of the season)",
+   "Total yards Packers 420, Bills 395 | Red zone **Bills 5/5**, Packers 3/4"
+  ],
+  "final": "Final score Bills 40 Packers 37.",
+  "next": "The 11-2 Bills will host the Bears Saturday at 8:20.",
+  "hook": ""
  },
  {
   "id": "bills-vs-packers-preview",
