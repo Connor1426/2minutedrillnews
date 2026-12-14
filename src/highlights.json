@@ -2,8 +2,78 @@
  {
   "label": "Week of Dec. 6",
   "title": "Week 14",
-  "moments": [],
-  "potw": []
+  "moments": [
+   {
+    "sport": "nfl",
+    "id": "bears-vs-dolphins-recap",
+    "text": "Caleb was getting dragged down on 3rd and 11 and threw it up anyway, it bounced off a bunch of Dolphins, and Luther Burden ripped it away and took it 58 yards for the touchdown."
+   },
+   {
+    "sport": "nfl",
+    "id": "giants-vs-seahawks-recap",
+    "text": "Right after a pick, Sam Darnold hit JSN for an 89 yard touchdown, his third of the day and the longest of his career, in a 5 touchdown game for Darnold."
+   },
+   {
+    "sport": "nfl",
+    "id": "colts-vs-eagles-recap",
+    "text": "The 3 win Colts went into the Linc and shut out the Birds 27-0, and Philly had just 2 first downs in the whole first half."
+   },
+   {
+    "sport": "college",
+    "id": "army-vs-navy-recap",
+    "text": "Backup QB Bryson Luter ran for 188 yards and picked up two 4th and 1s at the end as Army beat Navy 27-24 in the best Army Navy game in years."
+   },
+   {
+    "sport": "nba",
+    "id": "timberwolves-vs-suns-recap",
+    "text": "Ayo Dosunmu hit a 78 foot shot at the halftime buzzer in Phoenix to put the Wolves up 71-48."
+   },
+   {
+    "sport": "nba",
+    "id": "warriors-vs-pelicans-recap",
+    "text": "In Steph's first game back he drew the whole defense and dumped it to Charles Bassey for the go ahead layup with 30 seconds left, and the Warriors won 120-119."
+   },
+   {
+    "sport": "nba",
+    "id": "pistons-vs-76ers-recap",
+    "text": "No Cade, no Duren, no problem, as the Pistons went into Philly and blew out the first place Sixers 110-93."
+   }
+  ],
+  "potw": [
+   {
+    "sport": "nfl",
+    "name": "Sam Darnold",
+    "team": "Seahawks QB · vs. Giants",
+    "line": "14/18, 234 yds, 5 TD, 0 INT",
+    "why": "Darnold threw a career high 5 touchdowns on just 18 passes, with 3 of them going to JSN, and Seattle ran away from the Giants 38-10.",
+    "link": "giants-vs-seahawks-recap",
+    "cta": "Read the Seahawks recap"
+   },
+   {
+    "sport": "college",
+    "name": "Bryson Luter",
+    "team": "Army QB · vs. Navy",
+    "line": "19 car, 188 rush yds, 1 TD",
+    "why": "The backup QB ran for the most yards by an Army player against Navy in 30 years and converted the two 4th and 1s that ran out the clock.",
+    "link": "army-vs-navy-recap",
+    "cta": "Read the Army Navy recap"
+   },
+   {
+    "sport": "nba",
+    "name": "Stephen Curry",
+    "team": "Warriors G · vs. Pelicans",
+    "line": "47 pts, 14/21 FG, 9/12 3PT",
+    "why": "In his first game back from the oblique Steph made his first 7 threes and dropped a season high 47, then set up the game winner.",
+    "link": "warriors-vs-pelicans-recap",
+    "cta": "Read the Warriors recap"
+   }
+  ],
+  "gotw": {
+   "sport": "nfl",
+   "id": "buccaneers-vs-ravens-recap",
+   "headline": "Buccaneers 33, Ravens 32",
+   "why": "28 points in the 4th quarter, a blocked extra point returned for 2 the other way, and then Baker Mayfield found the end zone on 4th and goal with 7 seconds left to win it in Baltimore."
+  }
  },
  {
   "label": "Week of Nov. 29",

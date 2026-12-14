@@ -3617,6 +3617,33 @@
   "hook": "Saints @ Panthers - can Carolina hold on to first in the NFC South, or will the Saints run all over them?"
  },
  {
+  "id": "chargers-vs-raiders-recap",
+  "title": "Week 14: Chargers vs. Raiders Recap",
+  "name": "Chargers vs. Raiders Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The 2 win Chargers went into Vegas and blew out the Raiders **41-18**, which nobody saw coming. Los Angeles moves to **2-11** while the Raiders fall to **5-8** and lose a lot of the momentum they had going into the bye.",
+   "This one got away from Vegas early, as Justin Herbert hit Ladd McConkey for a 19 yard touchdown and then Quentin Johnston for a **70 yard touchdown** in the 1st. Herbert ran one in from a yard out in the 2nd and the Chargers led 21-6 at the half. The Raiders kept settling for field goals, as Matt Gay hit **4 of them** including a 54 yarder, and they got within 21-12 in the 3rd but never got closer.",
+   "The Raiders offense just couldn't get anything going in the red zone, and Fernando Mendoza went **17 for 33 for 211 yards** without a touchdown and got sacked **5 times**. That is his second game in four starts without a touchdown pass, and Aidan O'Connell came in late and hit Tre Tucker for their only touchdown.",
+   "One thing that stood out for me was Herbert finally looking like himself again, as he accounted for **4 touchdowns** with 3 through the air and 1 on the ground. Oronde Gadsden caught a 17 yard touchdown on the first play of the 4th and Omarion Hampton added a 4 yard score. Then right after the Raiders scored their touchdown, Troy Dye returned the onside kick **38 yards for a touchdown** to put the cherry on top. I think the Raiders have to be really embarrassed losing like this at home to a team with 1 win. I picked the Raiders here so I got this one wrong.",
+   "Overall, it's too late for the Chargers but this was fun to see from Herbert. The Raiders can't keep kicking field goals because that is not going to cut it in a playoff race."
+  ],
+  "final": "Final score Chargers 41 Raiders 18.",
+  "stats": [
+   "Justin Herbert **3 passing TDs 1 rushing TD**",
+   "Ladd McConkey 6 receptions 60 receiving yards 1 receiving TD",
+   "**Quentin Johnston 70 yard receiving TD**",
+   "Oronde Gadsden 17 yard receiving TD | Omarion Hampton 4 yard rushing TD",
+   "**Troy Dye 38 yard onside kick return TD**",
+   "Fernando Mendoza **17/33 211 passing yards**, sacked 5 times",
+   "Matt Gay **4 field goals** (long 54) | Aidan O'Connell 34 yard TD pass to Tre Tucker"
+  ],
+  "next": "The 2-11 Chargers will host the 49ers Thursday at 8:15 on Prime Video, while the 5-8 Raiders host the Broncos Sunday at 4:25."
+ },
+ {
   "id": "chargers-vs-raiders-preview",
   "title": "Week 14: Chargers vs. Raiders Preview",
   "name": "Chargers vs. Raiders Preview",
@@ -3639,6 +3666,32 @@
   "hook": "Chargers @ Raiders - can Mendoza take care of business at home, or will a new play caller spark Herbert?"
  },
  {
+  "id": "giants-vs-seahawks-recap",
+  "title": "Week 14: Giants vs. Seahawks Recap",
+  "name": "Giants vs. Seahawks Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The Seahawks rolled the Giants **38-10** in the rain at Lumen Field, as Sam Darnold threw a career high **5 touchdowns**. Seattle moves to **8-5** and is right in the NFC playoff race, while the Giants fall to **7-5-1**.",
+   "This game was actually tied 7-7 after the 1st quarter, as Darnold shoveled one to Zach Charbonnet for a touchdown and J.J. McCarthy answered with a 19 yard touchdown to Isaiah Likely. Then Cooper Kupp caught a deflected pass in the end zone that held up on replay, and Seattle led 17-10 at the half. After that it was all Seahawks, as they outscored the Giants **31-3** the rest of the way.",
+   "The Giants offense could not handle the pressure, as Seattle sacked McCarthy **6 times** with Byron Murphy II getting his 7th of the year and Kayvon Thibodeaux getting his first. Rylie Mills had a strip sack, Rodney Thomas picked off McCarthy on 4th and 2, and Irv Charles blocked a punt, so the Giants kept giving Seattle short fields.",
+   "One thing that stood out for me was Jaxon Smith-Njigba, who had a **hat trick with 3 touchdowns**. The last one was a career long **89 yard touchdown** right after the Thomas interception, and that put the game away. Darnold was **14 for 18 for 234 yards and 5 touchdowns** with no turnovers, and I think that is one of the best games of his career. Rashid Shaheed also had a big kick return and a 39 yard punt return. I picked the Giants in this one and that was a big miss.",
+   "Overall, Seattle looks like a real contender again and that's scary for the Birds this week. The Giants need to protect McCarthy better or this is going to keep happening."
+  ],
+  "final": "Final score Seahawks 38 Giants 10.",
+  "stats": [
+   "**Sam Darnold 14/18 234 passing yards 5 passing TDs**",
+   "**Jaxon Smith-Njigba 3 receiving TDs** (long 89)",
+   "Zach Charbonnet 1 receiving TD | Cooper Kupp 1 receiving TD",
+   "Emanuel Wilson 47 yard run",
+   "J.J. McCarthy 19 yard TD pass to Isaiah Likely, 1 interception",
+   "Seahawks **6 sacks**, Rodney Thomas 1 interception, Irv Charles blocked punt"
+  ],
+  "next": "The 8-5 Seahawks will travel to the Eagles Saturday at 5:00, while the 7-5-1 Giants host the Browns Sunday at 1:00."
+ },
+ {
   "id": "giants-vs-seahawks-preview",
   "title": "Week 14: Giants vs. Seahawks Preview",
   "name": "Giants vs. Seahawks Preview",
@@ -3659,6 +3712,34 @@
   "final": "",
   "next": "",
   "hook": "Giants @ Seahawks - can McCarthy and the Giants steal one in Seattle, or will Charbonnet run all over them again?"
+ },
+ {
+  "id": "rams-vs-49ers-recap",
+  "title": "Week 14: Rams vs. 49ers Recap",
+  "name": "Rams vs. 49ers Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-13",
+  "paras": [
+   "The 49ers beat the Rams **27-12** and clinch the **NFC West** at **12-1**. The Rams fall to **7-6** and didn't score a single touchdown all day.",
+   "The Rams actually started well, as Blake Corum broke off a **47 yard run** to set up a Brandon McManus field goal. But Brock Purdy hit George Kittle for a 13 yard touchdown and then Kyle Juszczyk for a 5 yard score in the 2nd, and Eddie Piñeiro hit a 51 yarder before the half to make it 17-6. Kaelon Black ran in a 24 yard touchdown on the first drive of the 3rd, and it was 24-6.",
+   "The Rams moved the ball fine with **323 total yards** but they kept stalling out, as McManus kicked **4 field goals** and they went just **1 for 8 on 3rd down**. They even had a Tutu Atwell touchdown wiped out by offensive pass interference on Tyler Higbee, and Upton Stout picked off Stafford in the 4th.",
+   "One thing that stood out for me was the 49ers defense, which held the Rams to zero touchdowns with **4 sacks** and **2 takeaways**. San Francisco won the turnover battle 2-0, and Deebo Samuel had a 52 yard catch to get the offense going. Purdy didn't need to do much with 2 touchdown passes because the run game with Black was working and the defense was dominant. I picked the 49ers and they made it look easy.",
+   "Overall, San Francisco has the division locked up and now it's about the 1 seed. The Rams have to figure out the red zone because field goals won't win in December."
+  ],
+  "final": "Final score 49ers 27 Rams 12.",
+  "stats": [
+   "Brock Purdy **2 passing TDs**",
+   "**Kaelon Black 24 yard rushing TD**",
+   "George Kittle 13 yard receiving TD | Kyle Juszczyk 5 yard receiving TD",
+   "Deebo Samuel 52 yard reception",
+   "Blake Corum 47 yard run",
+   "Brandon McManus **4 field goals** | Eddie Piñeiro 2 field goals (long 51)",
+   "**Upton Stout 1 interception** | 49ers **4 sacks**, turnovers 49ers 0, Rams 2",
+   "Total yards 49ers 362, Rams 323"
+  ],
+  "next": "The 12-1 49ers will travel to the Chargers Thursday at 8:15 on Prime Video."
  },
  {
   "id": "rams-vs-49ers-preview",
