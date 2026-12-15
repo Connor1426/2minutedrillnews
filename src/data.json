@@ -4135,5 +4135,35 @@
   "final": "Final score Bulls 115 Rockets 107.",
   "next": "The 10-14 Bulls will host the Heat Monday on the second night of a back-to-back.",
   "hook": ""
+ },
+ {
+  "id": "steelers-vs-jaguars-recap",
+  "title": "Week 14: Steelers vs. Jaguars Recap",
+  "name": "Steelers vs. Jaguars Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 14",
+  "date": "2026-12-14",
+  "paras": [
+   "The Jaguars bounced back in the rain on Monday night, beating the Steelers **27-9** to move to **9-4** and stay on top of the AFC South, while Pittsburgh falls to **8-5** and is now tied with Cleveland behind Cincinnati in the AFC North.",
+   "This game did not start well for Jacksonville, as Trevor Lawrence fumbled in the 1st quarter and the Steelers turned it into a Chris Boswell field goal and led 6-3 early in the 2nd. J.K. Dobbins, who they signed on Monday, ran in an 8 yard TD in his Jaguars debut, and Bhayshul Tuten added a 5 yard TD with about a minute left in the half to make it 17-6. Boswell added a 54 yarder in the 3rd, and Lawrence found Jakobi Meyers for a 5 yard TD in the 4th to put it away.",
+   "Jacksonville got the run game going, as they ran for **128 yards** and Tuten and Dobbins combined for 126 of them, and they had 20 first downs to Pittsburgh's 9. Lawrence only threw for 175 yards, but he didn't have to do much, and the streak of 34 plus points at home ends at 8 games.",
+   "One thing that stood out for me was the Jaguars defense, as they held the Steelers to **0 touchdowns** and 270 total yards and stopped them on **all 3 fourth downs**. Travon Walker had **2 sacks** and Josh Hines-Allen had another, and Travis Hunter picked off Mason Rudolph and returned it 28 yards. Pittsburgh went 0 for 2 in the red zone, the same problem I talked about in the preview. I picked the Jaguars 24-17 and said field goals weren't going to be enough for the Steelers, so I got the winner right and three Boswell field goals is all they had. I think Rudolph being 1-11 in road starts says a lot.",
+   "Overall, the Jaguars line held up better than I expected and the defense looks like a playoff defense, so I expect them to clinch the division in Houston. For Pittsburgh, they have to find a way to finish drives in the red zone or they could be on the outside looking in."
+  ],
+  "stats": [
+   "**Trevor Lawrence 17/28 175 passing yards 1 passing TD** 1 interception, 1 fumble lost",
+   "Mason Rudolph 19/30 231 passing yards 1 interception",
+   "**Bhayshul Tuten 20 carries 79 rushing yards 1 rushing TD**",
+   "J.K. Dobbins 9 carries 47 rushing yards 1 rushing TD",
+   "Jaylen Warren 13 carries 42 rushing yards",
+   "Jakobi Meyers 9 receptions 88 receiving yards 1 receiving TD",
+   "DK Metcalf 3 receptions 91 receiving yards",
+   "**Travon Walker 2 sacks**, Josh Hines-Allen 1 sack, Travis Hunter 1 interception",
+   "Red zone **Jaguars 3/5**, Steelers 0/2 | Fourth down Steelers 0/3"
+  ],
+  "final": "Final score Jaguars 27 Steelers 9.",
+  "next": "The 9-4 Jaguars will travel to the Texans Sunday at 1:00 with a chance to clinch the AFC South.",
+  "hook": ""
  }
 ]
