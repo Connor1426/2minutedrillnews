@@ -1,5 +1,47 @@
 [
  {
+  "id": "heat-vs-grizzlies-preview",
+  "title": "Heat vs. Grizzlies Preview",
+  "name": "Heat vs. Grizzlies Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-16",
+  "time": "8:00",
+  "tv": "NBA League Pass",
+  "paras": [
+   "The Heat head to Memphis Wednesday at 8, as the **17-8** Heat take on the **18-9** Grizzlies, and both teams come in hot. Miami has won **3 straight** and sits 2nd in the East, while Memphis has won 2 in a row and is 5th in the West.",
+   "Giannis has been everything Miami hoped for, as he had a **28 point, 13 rebound, 10 assist** triple double in the 125-120 win in Chicago on Monday. He is averaging **27.9 points and 12.6 rebounds** a game, and Davion Mitchell is running the offense with **8.6 assists** a game. The Heat lead the NBA in scoring at **119.0 points** a game, but they also give up 116.5, so they let teams hang around way too much and they almost blew a 24 point lead against the Bulls.",
+   "For Memphis it was Cedric Coward's night on Monday, as he scored a career high **44 points** to beat the Warriors 135-129, and their bench put up 59. The Grizzlies are missing a lot though, with Ty Jerome out with a hamstring injury and Cameron Boozer out with an ankle, so Cam Spencer has to keep stepping up and he is shooting **49.6%** from three. Memphis is weird because they are **11-3 on the road** but only **7-6 at home**, and they have to keep Zach Edey on the glass against Bam.",
+   "Miami swept Memphis 2-0 last season, and with the Grizzlies this banged up I think the Heat win a high scoring one and get to 18 wins."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Heat @ Grizzlies - can Coward stay hot without Jerome and Boozer, or will Giannis and the Heat make it 4 straight?"
+ },
+ {
+  "id": "lakers-vs-timberwolves-preview",
+  "title": "Lakers vs. Timberwolves Preview",
+  "name": "Lakers vs. Timberwolves Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-16",
+  "time": "9:30",
+  "tv": "ESPN",
+  "paras": [
+   "The late game Wednesday is a big one in the West, as the **19-6** Lakers visit the **20-7** Timberwolves at 9:30 on ESPN. LA is 2nd in the West and Minnesota is right behind them in 3rd, and this is the first of two straight games these teams play in Minneapolis with the second one on Friday.",
+   "The whole game depends on Luka, who is **questionable** with a right calf contusion after missing the last 2 games. He leads the NBA at **35.9 points** a game and is 1st in threes made with **4.6** a game, so it's a totally different Lakers team if he plays. They have been fine without him though, as they are 3-1 when he sits and Austin Reaves had **31 points and 10 assists** in the 111-103 win over the Pelicans on Monday. Walker Kessler also had **6 blocks** in that game and the Lakers lead the league in steals with **10.7** a game.",
+   "Minnesota is still without Anthony Edwards, who has only played 4 games after his knee surgery, and Donte DiVincenzo is out too. They have been winning anyway, going **8-2** in their last 10, and LaMelo Ball just came back from his ankle sprain and dropped **29 points with 7 threes** in the win at Utah. Jaden McDaniels had 21 points and 14 rebounds in that game, and the Wolves shoot **38.9%** from three which is the best in the NBA.",
+   "The Lakers swept the Wolves 3-0 last regular season, but Minnesota is way deeper now. If Luka plays I think the Lakers win a close one, but I don't think he is going to rush back for the first game of a road trip so I expect the Wolves to win at home and get to 21 wins."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Lakers @ Timberwolves - can Reaves and the Lakers keep winning without Luka, or will LaMelo and the Wolves take over 2nd in the West?"
+ },
+ {
   "id": "nuggets-vs-trail-blazers-preview",
   "title": "Nuggets vs. Trail Blazers Preview",
   "name": "Nuggets vs. Trail Blazers Preview",
