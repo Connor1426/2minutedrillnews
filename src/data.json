@@ -4236,5 +4236,89 @@
   "final": "Final score Spurs 117 Cavaliers 113.",
   "next": "The 22-5 Spurs will travel to the Raptors Wednesday on the second night of a back-to-back.",
   "hook": ""
+ },
+ {
+  "id": "nuggets-vs-trail-blazers-recap",
+  "title": "Nuggets vs. Trail Blazers Recap",
+  "name": "Nuggets vs. Trail Blazers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-15",
+  "paras": [
+   "Denver got the job done in Portland, as the Nuggets beat the Blazers **120-111** to move to **14-10**, but this one is going to be remembered for Jokic and Ja Morant getting tossed with 2:45 left. Portland has now lost **4 straight** and falls to 15-11.",
+   "Portland jumped out 22-13 early, but Denver won the 2nd quarter 32-19 to go up 56-45 at the half. The Nuggets kept pushing in the 3rd and led by as many as 24, so even when the Blazers won the 4th 38-30 it was way too late. Portland cut it to 103-90 but the comeback stalled when Donovan Clingan fouled out, and then with Denver up 112-99 Jokic and Morant got tangled up and both got technicals and were ejected.",
+   "Denver shot **51 percent** from the field and lived at the free throw line, going **35 for 42**. Portland couldn't buy a bucket from deep, as they went just **13 for 41** from three and shot 42.2 percent overall. Scoot Henderson was a big part of that, going 3 for 11 and 2 for 7 from three.",
+   "One thing that stood out for me was the Denver bench. DeRozan had **17 points** off the bench and Bagley added 10, and the Nuggets bench outscored Portland's **44-29** and was up 31-7 at halftime. Jokic still did his thing with **30 points, 5 rebounds and 6 assists** on 9 for 20 before he got tossed, and Murray added 20. For Portland, Avdija played through the foot and scored **25 points** on just 5 for 11, and Morant ended up playing too and had **21 points, 7 rebounds and 2 steals**. In my preview I had Morant out, so I was wrong about that, but I said Denver would win and get to 14 wins and that's exactly what happened. I think the ejections were a little much, and I don't know if the league is done with this one yet.",
+   "Overall, this is a good road win for a Denver team that needed it, and they have now won 3 of their last 4. Portland has to figure it out fast because 4 straight losses and 13 for 41 from three is not going to cut it."
+  ],
+  "stats": [
+   "**Nikola Jokic 30 points 5 rebounds 6 assists**, 9/20 FG",
+   "Jamal Murray 20 points",
+   "**DeMar DeRozan 17 points** off the bench",
+   "**Deni Avdija 25 points**, 5/11 FG",
+   "Ja Morant 21 points 7 rebounds 4 assists 2 steals",
+   "Scoot Henderson 11 points, 3/11 FG, 2/7 3PT",
+   "Nuggets 51% FG, **35/42 FT** | Trail Blazers 42.2% FG, 13/41 3PT, 28/34 FT",
+   "Bench points **Nuggets 44**, Trail Blazers 29"
+  ],
+  "final": "Final score Nuggets 120 Trail Blazers 111.",
+  "next": "The 14-10 Nuggets will host the Hawks Thursday.",
+  "hook": ""
+ },
+ {
+  "id": "heat-vs-grizzlies-recap",
+  "title": "Heat vs. Grizzlies Recap",
+  "name": "Heat vs. Grizzlies Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-16",
+  "paras": [
+   "Memphis snapped Miami's win streak, as the Grizzlies beat the Heat **113-106** at FedExForum to move to **19-9**. The Heat had won **3 straight** and 7 of their last 8, and now fall to 17-9.",
+   "Miami came out hot and led 36-29 after the 1st and 59-57 at the half, but Memphis won the 3rd 23-16 to take an 80-75 lead into the 4th. Spoelstra went to a zone for most of the second half and Coward just kept attacking the middle of it. Rookie Ryan Conwell tied it at 100 with a three with 3:52 left, but Coward answered with a three of his own 9 seconds later and Memphis led the rest of the way.",
+   "Miami only scored **16 points** in the 3rd and that's where this game got away from them. Bam carried the offense with **30 points** and went 52 percent from the field and perfect from the line, but nobody else really got going. Andrew Wiggins scored just **3 points**, and Davion Mitchell and Conwell had 14 each.",
+   "One thing that stood out for me was Cedric Coward, who followed up his 44 point night with **27 points and 11 rebounds**, and **17** of those came in the 4th. Cam Spencer ran the show with **18 points and 11 assists**, and Memphis had 4 more guys score 11 in Wells, Small, Stewart and Grant, so they got it from everywhere with Jerome and Boozer still out. Giannis had a really rough night, as he had **20 rebounds** and 2 blocks but only **12 points** on 11 shots and he missed all 4 of his free throws. That ended his streak of **20 straight** games with 20 or more points. I picked the Heat to win a high scoring one and get to 18 wins, and I was wrong on both, as this was a grind and Memphis made the plays late. I think going to the zone gave Coward way too much room in the middle, and Spoelstra has to adjust faster than that.",
+   "Overall, this is a big win for Memphis, who have now won **4 of their last 5**. For Miami, they can't keep leaving it all on Bam, and Giannis has to be better than 12 points in a game this close."
+  ],
+  "stats": [
+   "**Cedric Coward 27 points 11 rebounds**, 17 in the 4th",
+   "**Cam Spencer 18 points 11 assists**",
+   "Jaylen Wells, Javon Small, Isaiah Stewart and Jerami Grant 11 points each",
+   "**Bam Adebayo 30 points 5 rebounds**",
+   "Giannis Antetokounmpo 12 points **20 rebounds** 3 assists 2 blocks, 0/4 FT",
+   "Davion Mitchell 14 points, Ryan Conwell 14 points",
+   "Quarters Heat 36-23-16-31 | Grizzlies 29-28-23-33"
+  ],
+  "final": "Final score Grizzlies 113 Heat 106.",
+  "next": "The 17-9 Heat will host the Clippers Friday.",
+  "hook": ""
+ },
+ {
+  "id": "lakers-vs-timberwolves-recap",
+  "title": "Lakers vs. Timberwolves Recap",
+  "name": "Lakers vs. Timberwolves Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-16",
+  "paras": [
+   "Luka is back, as he returned from his calf injury and dropped **42 points** to lead the Lakers past the Wolves **121-118** in Minneapolis. LA moves to **20-6** and Minnesota falls to 20-8.",
+   "The Lakers put up **49 points** in the 1st quarter and led 49-30, and that ended up being the difference. Minnesota chipped away from there, winning the 2nd 27-18 and the 3rd 36-28, so it was 95-93 going into the 4th. The Wolves even grabbed a small lead in the second half, but the Lakers kept making their free throws and held on.",
+   "The free throw line was really the story. The Lakers went **24 for 26** and Minnesota only went **11 for 18**, and in a 3 point game those 7 misses hurt a lot. LA also got hot from three going **17 for 40**, while the Wolves actually shot better from the field at 49 percent but only made 15 threes. The Lakers turned it over 16 times to Minnesota's 13, so they didn't win the turnover battle but it didn't matter.",
+   "One thing that stood out for me was Luka, who didn't look like a guy who missed the last 2 games. He had **42 points** on 13 for 28 with **8 threes** and went 8 for 10 from the line, and the only bad part was 5 turnovers. Walker Kessler cleaned up the glass with **12 rebounds**, and 6 of them were offensive. For Minnesota, Ayo Dosunmu was great with **28 points and 10 rebounds** on 12 for 19, and LaMelo had **17 assists** which is crazy. The Wolves were still without Edwards and DiVincenzo, and I think if they make their free throws they win this game. In my preview I said if Luka plays the Lakers win a close one, but I didn't think he would play so I picked the Wolves. He played and the Lakers won a close one, so I'll take half credit on that.",
+   "Overall, this is a huge road win for the Lakers, who are now **11-3** on the road and get to see this team again Friday. Minnesota has to make their free throws and can't dig a 19 point hole in the 1st quarter again."
+  ],
+  "stats": [
+   "**Luka Doncic 42 points 4 assists**, 13/28 FG, **8 threes**, 8/10 FT",
+   "Walker Kessler **12 rebounds** (6 offensive)",
+   "**Ayo Dosunmu 28 points 10 rebounds**, 12/19 FG",
+   "**LaMelo Ball 17 assists**",
+   "Lakers 46% FG, **17/40 3PT**, **24/26 FT** | Timberwolves 49% FG, 15/39 3PT, 11/18 FT",
+   "Turnovers Timberwolves 13, Lakers 16 | Rebounds Lakers 43, Timberwolves 42 | Largest lead Lakers 20"
+  ],
+  "final": "Final score Lakers 121 Timberwolves 118.",
+  "next": "The 20-6 Lakers will travel to the Timberwolves again Friday at 8:00.",
+  "hook": ""
  }
 ]
