@@ -772,10 +772,12 @@ function section(sport) {
 function wkKey(w) {
   const m = /^Week of (\w+)\.? (\d+)/.exec(w);
   if (m) { const mo = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].indexOf(m[1].slice(0, 3).toLowerCase()) + 1; return (mo < 7 ? mo + 12 : mo) * 100 + +m[2]; }
+  if (/^(CFB|CFP)/i.test(w)) return 100000;
   return parseInt(w.replace(/\D/g, '')) || 0;
 }
+const OPEN_WEEKS = {college: ['CFB']};
 function weeksFor(sport) {
-  return [...new Set(DATA.filter(p => p.sport === sport).map(p => p.week))].sort((a, b) => wkKey(b) - wkKey(a));
+  return [...new Set([...(OPEN_WEEKS[sport] || []), ...DATA.filter(p => p.sport === sport).map(p => p.week)])].sort((a, b) => wkKey(b) - wkKey(a));
 }
 
 function fillList(sport) {
