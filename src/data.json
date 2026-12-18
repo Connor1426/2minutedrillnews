@@ -4450,5 +4450,55 @@
   "final": "",
   "next": "",
   "kind": "preview"
+ },
+ {
+  "id": "49ers-vs-chargers-preview",
+  "title": "Week 15: 49ers vs. Chargers Preview",
+  "name": "49ers vs. Chargers Preview",
+  "sport": "nfl",
+  "kind": "preview",
+  "week": "Week 15",
+  "date": "2026-12-17",
+  "time": "8:15",
+  "tv": "Prime Video",
+  "pick": "49ers",
+  "stats": [],
+  "final": "",
+  "next": "",
+  "paras": [
+   "Week 15 starts Thursday night at 8:15 on Prime Video, as the **12-1** 49ers go down to SoFi Stadium to play the **2-11** Chargers. San Francisco just clinched the NFC West by beating the Rams **27-12** for its 6th straight win, and now they are chasing the 1 seed in the NFC. The Chargers finally showed some life last week by blowing out the Raiders **41-18**, but they are **0-6** at home this year.",
+   "The 49ers offense has been rolling all year, averaging over **30 points** a game. Brock Purdy is the MVP favorite with **29 touchdown passes**, and he hasn't thrown an interception since Nov. 8. They have also scored on every single red zone trip this season, which is crazy, and with McCaffrey, Kittle, Deebo and Mike Evans there is just way too much for a defense to cover.",
+   "The Chargers have to win the turnover battle to have any chance, but that has been their problem all year, as they have **25 giveaways** in 13 games. Justin Herbert is going to be under a lot of pressure from Nick Bosa, who has a sack in 3 straight games, so the Chargers need Omarion Hampton to get the run game going and keep the 49ers offense on the sideline.",
+   "The Chargers playing well last week makes me a little nervous, and short weeks can be weird, but this is the best team in the NFL against one of the worst. I expect the 49ers to get up early and win something like 31-17, and get to 13-1."
+  ],
+  "hook": "49ers @ Chargers - can the Chargers stay hot after the Raiders blowout, or will Purdy and the 49ers make it 7 straight?"
+ },
+ {
+  "id": "49ers-vs-chargers-recap",
+  "title": "Week 15: 49ers vs. Chargers Recap",
+  "name": "49ers vs. Chargers Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-17",
+  "paras": [
+   "The 49ers took over SoFi Stadium and beat the Chargers **31-21** to move to **13-1**, their 7th straight win, while the Chargers fall to **2-12** and are officially eliminated from the playoffs.",
+   "This game was over early, as the 49ers scored touchdowns on their first three drives. On the Chargers' first drive Nate Hobbs forced a fumble from Omarion Hampton that Nick Bosa recovered, which set up Purdy hitting McCaffrey for a **50 yard TD**. Kaelon Black and Kittle added touchdowns to make it 21-7 at half. The final score makes it look closer than it was, as the Chargers scored 14 points in the last few minutes, including a blocked field goal that Donte Jackson took **54 yards** for a touchdown.",
+   "The offense was great again, but not perfect. Purdy threw for **327 yards and 3 touchdowns**, but he also threw a pick and lost a fumble on a strip sack, which ended his streak without an interception, and the 49ers' streak of scoring on every red zone trip ended too. Juszczyk caught a 6 yard TD in the 3rd to make it 28-7.",
+   "One thing that stood out for me was McCaffrey, who had **7 catches for 113 yards** plus 39 more on the ground for **152 total yards**. Purdy is up to **32 touchdown passes**, which is a career high and only 4 away from Steve Young's franchise record, so I think he is the MVP right now. The defense sacked Herbert **4 times** and held the Chargers to only **58 rushing yards**. The bad news is Mike Evans, who had **5 catches for 106 yards** before he tore his Achilles in the 3rd quarter, and Deebo hurt his shoulder again.",
+   "Overall, this was a game the 49ers had to win and they never let it get close. They get 9 days off before a huge game at Kansas City, but they have to clean up the turnovers and figure out the receivers without Evans."
+  ],
+  "final": "Final score 49ers 31 Chargers 21.",
+  "stats": [
+   "**Brock Purdy 24/33 327 passing yards 3 passing TDs** 1 interception, 1 fumble lost",
+   "Justin Herbert 29/45 291 passing yards 2 passing TDs",
+   "Christian McCaffrey 15 carries 39 rushing yards | **7 receptions 113 receiving yards 1 receiving TD**",
+   "Kaelon Black 8 yard rushing TD | Omarion Hampton 44 rushing yards",
+   "**Mike Evans 5 receptions 106 receiving yards** | George Kittle 6 yard receiving TD | Kyle Juszczyk 6 yard receiving TD",
+   "Osa Odighizuwa **1.5 sacks** | DeForest Buckner **1.5 sacks** | 49ers **4 sacks**",
+   "Donte Jackson **54 yard blocked field goal return TD**",
+   "Turnovers 49ers 2, Chargers 2 | Chargers rushing yards 58"
+  ],
+  "next": "The 13-1 49ers will travel to the Chiefs Sunday, Dec. 27 at 4:25 on CBS, while the 2-12 Chargers travel to Miami."
  }
 ]
