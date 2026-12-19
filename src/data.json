@@ -4939,5 +4939,33 @@
   "final": "Final score Rockets 131 Grizzlies 104.",
   "next": "The 21-7 Rockets will travel to the Raptors Sunday at 3:30.",
   "hook": ""
+ },
+ {
+  "id": "cfp-first-round-iowa-vs-tennessee-recap",
+  "title": "CFP First Round: #11 Iowa vs. #6 Tennessee Recap",
+  "name": "CFP First Round Iowa vs. Tennessee Recap",
+  "sport": "college",
+  "kind": "recap",
+  "week": "CFB",
+  "date": "2026-12-19",
+  "paras": [
+   "What a game in Knoxville. No. 11 Iowa beat No. 6 Tennessee **25-24** for its first ever playoff win, and the **11-2** Hawkeyes now get No. 3 Notre Dame in the Cotton Bowl, while the Vols are done at **10-3**.",
+   "Tennessee killed itself on special teams early, with a blocked field goal and a muffed punt that set Iowa up at the 15, and Iowa led **16-7** at halftime. The worst moment came right before the half, when Tennessee made a field goal but took the points off the board for a penalty, and on the very next play George MacIntyre threw a pick. In the second half Tennessee scored 17 straight points, as Javin Gordon ran in a **14 yard touchdown** after an L.J. Phillips fumble to give the Vols their first lead.",
+   "The second half had **4 lead changes**. Iowa kicked a field goal to go up 19-17, and MacIntyre hit Staley for a **22 yard touchdown** to make it 24-19 with 7:34 left. Then Iowa answered with an 11 play, 62 yard drive.",
+   "One thing that stood out for me was that last drive, and Hank Brown's touchdown was one of the craziest plays of the year. On 3rd and 7 from the 17 he took off up the middle, got the ball punched out by Tevis Metcalf at the goal line, and then fell on it in the end zone for the **17 yard touchdown** with **2:35** left. Brown only went **12 for 24**, but he made the play when it mattered. L.J. Phillips Jr. was great too with **109 rushing yards** and a score, and the Iowa defense got one more stop to end it. MacIntyre threw for **245 yards and 2 touchdowns** and Gordon had **114 rushing yards**, but I think Tennessee just made too many mistakes, and there were **5 turnovers** in this game.",
+   "Overall, I picked Tennessee 17-10 and I got this one wrong, as the Vols lost the special teams battle and it cost them their season. Iowa is a tough out and I think they can give Notre Dame a real game."
+  ],
+  "final": "Final score Iowa 25 Tennessee 24.",
+  "stats": [
+   "**Hank Brown 12/24 177 passing yards 1 passing TD** 1 interception, **17 yard rushing TD**",
+   "**L.J. Phillips Jr. 22 carries 109 rushing yards 1 rushing TD**",
+   "T. Diaz 32 yard receiving TD",
+   "George MacIntyre 27/46 **245 passing yards 2 passing TDs** 1 interception",
+   "**Javin Gordon 23 carries 114 rushing yards 1 rushing TD**",
+   "Staley 22 yard receiving TD | TK Keys 18 yard receiving TD",
+   "Anthony Hawkins blocked field goal | Dejuan Lane interception",
+   "Turnovers Iowa 2, Tennessee 3"
+  ],
+  "next": "The No. 11 Hawkeyes will play No. 3 Notre Dame in the Cotton Bowl in Arlington Friday, Jan. 1 at 12:00 on TNT/truTV."
  }
 ]
