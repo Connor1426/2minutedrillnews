@@ -369,6 +369,13 @@ footer .cspn{margin-inline-end:6px}
 #supop button[type=submit]{font-size:19px;font-weight:800;padding:13px;border-radius:10px;border:0;background:var(--pylon,#e3a72f);color:#1a1200;cursor:pointer}
 #supop .x{position:absolute;right:8px;top:6px;width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;color:#5b665e;cursor:pointer}
 #supop .later{display:block;margin:10px auto 0;border:0;background:none;color:#5b665e;font-size:15px;text-decoration:underline;cursor:pointer;min-height:40px}
+/* winter edition */
+header::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;pointer-events:none;background:radial-gradient(circle at 14px 0,#fff 11px,transparent 12px) 0 0/28px 12px repeat-x,radial-gradient(circle at 0 0,#fff 7px,transparent 8px) 0 0/28px 9px repeat-x;filter:drop-shadow(0 2px 1px rgba(60,90,120,.18))}
+@media (prefers-color-scheme:dark){header::after{background:radial-gradient(circle at 14px 0,#dde6ee 11px,transparent 12px) 0 0/28px 12px repeat-x,radial-gradient(circle at 0 0,#dde6ee 7px,transparent 8px) 0 0/28px 9px repeat-x}}
+.bnet .wint{margin-left:6px;padding:1px 7px;border-radius:999px;background:#dcecf7;color:#14331f;font-size:12px;letter-spacing:.5px}
+.snowbtn{order:2;border:1px solid rgba(245,239,226,.35);background:transparent;color:var(--chalk);border-radius:999px;min-height:40px;min-width:44px;padding:4px 10px;font:700 15px "Barlow Condensed",sans-serif;cursor:pointer}
+.snowbtn[aria-pressed=false]{opacity:.55}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
 </style>
 </head>
 <body>
@@ -376,9 +383,10 @@ footer .cspn{margin-inline-end:6px}
   <div class="bar">
     <a class="brand" href="#home" aria-label="2 Minute Drill home">
       <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="10" y="1" width="6" height="3" rx="1" fill="#ffb000"/><circle cx="13" cy="15" r="10" fill="none" stroke="#ffb000" stroke-width="2.6"/><path d="M13 15 L13 8.5" stroke="#ff3b30" stroke-width="2.6" stroke-linecap="round"/><path d="M13 15 L18 15" stroke="#ffb000" stroke-width="2.2" stroke-linecap="round"/></svg>
-      <span class="bname">2 Minute Drill<span class="bnet">a <span class="cspn" aria-label="CSPN">CSPN</span> show</span></span>
+      <span class="bname">2 Minute Drill<span class="bnet">a <span class="cspn" aria-label="CSPN">CSPN</span> show<span class="wint">❄ Winter Edition</span></span></span>
     </a>
     <button class="mailbtn" id="mailbtn" type="button" aria-expanded="false" aria-controls="mailpanel">📬 <span class="mlong">Get the emails</span><span class="mshort">Sign up</span></button>
+    <button class="snowbtn" id="snowbtn" type="button" aria-pressed="true" aria-label="Snow on or off" title="Snow on or off">❄️</button>
     <div class="mailpanel" id="mailpanel" hidden>
       <p>Saturday 8 AM when the previews drop, Monday 8 AM when the recaps and crazy moments are up. Just your email.</p>
       <form id="hdrform" action="https://buttondown.com/api/emails/embed-subscribe/2minutedrill" method="post" target="_blank">
@@ -1200,6 +1208,27 @@ app.addEventListener('input', e => {
 window.addEventListener('hashchange', route);
 route();
 }
+</script>
+<canvas id="snow" aria-hidden="true"></canvas>
+<script>
+(function(){
+  const cv=document.getElementById('snow'),btn=document.getElementById('snowbtn'),cx=cv.getContext('2d');
+  let on=!matchMedia('(prefers-reduced-motion: reduce)').matches,fl=[],raf=0,W=0,H=0,dpr=1;
+  try{const v=localStorage.getItem('2md-snow');if(v!==null)on=v==='1'}catch(e){}
+  function size(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.round(Math.min(110,Math.max(40,W*H/16000)));fl=Array.from({length:n},()=>mk(Math.random()*H))}
+  function mk(y){const r=1+Math.random()*2.6;return{x:Math.random()*W,y,r,v:.35+r*.3,s:Math.random()*6.28,w:.4+Math.random()*.8}}
+  function tick(){cx.clearRect(0,0,W,H);const dark=matchMedia('(prefers-color-scheme: dark)').matches;
+    for(const f of fl){f.y+=f.v;f.s+=.012;f.x+=Math.sin(f.s)*f.w*.5;if(f.y>H+5){Object.assign(f,mk(-5))}if(f.x>W+5)f.x=-5;if(f.x<-5)f.x=W+5;
+      cx.beginPath();cx.arc(f.x,f.y,f.r+.8,0,6.283);cx.fillStyle=dark?'rgba(255,255,255,.08)':'rgba(110,150,190,.35)';cx.fill();
+      cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fillStyle='rgba(255,255,255,.92)';cx.fill()}
+    raf=requestAnimationFrame(tick)}
+  function set(v){on=v;btn.setAttribute('aria-pressed',v);try{localStorage.setItem('2md-snow',v?'1':'0')}catch(e){}
+    cancelAnimationFrame(raf);cx.clearRect(0,0,W,H);cv.style.display=v?'':'none';if(v)tick()}
+  btn.addEventListener('click',()=>set(!on));
+  addEventListener('resize',size);document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(!document.hidden&&on)tick()});
+  size();set(on);
+})();
 </script>
 </body>
 </html>
