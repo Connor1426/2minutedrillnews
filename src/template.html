@@ -375,6 +375,13 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12
 .bnet .wint{margin-left:6px;padding:1px 7px;border-radius:999px;background:#dcecf7;color:#14331f;font-size:12px;letter-spacing:.5px}
 .snowbtn{order:2;border:1px solid rgba(245,239,226,.35);background:transparent;color:var(--chalk);border-radius:999px;min-height:40px;min-width:44px;padding:4px 10px;font:700 15px "Barlow Condensed",sans-serif;cursor:pointer}
 .snowbtn[aria-pressed=false]{opacity:.55}
+.xb{animation:twinkle 1.6s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
+.xstrand{position:relative;height:0;z-index:3;pointer-events:none}
+.xstrand::before{content:"";position:absolute;left:0;right:0;top:-1px;height:8px;background:radial-gradient(ellipse 18px 7px at 17px 0,transparent 5.5px,#1d2b22 6px,#1d2b22 7.5px,transparent 8px) 0 0/34px 8px repeat-x}
+.xstrand i{position:absolute;top:4px;width:9px;height:13px;margin-left:-4.5px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 8px 2px var(--c),inset -2px -2px 0 rgba(0,0,0,.18);animation:twinkle 1.6s ease-in-out infinite}
+.xstrand i::before{content:"";position:absolute;left:2px;top:-4px;width:5px;height:5px;border-radius:1px;background:#3b4a40}
+@media (prefers-reduced-motion:reduce){.xb,.xstrand i{animation:none}}
 #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
 </style>
 </head>
@@ -408,6 +415,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12
   </div>
 </header>
 <div class="ticker" id="ticker" aria-label="This week's final scores"></div>
+<div class="xstrand" id="xstrand" aria-hidden="true"></div>
 <main id="app"></main>
 <footer class="band"><span class="cspn" aria-label="CSPN">CSPN</span> 2 Minute Drill is a CSPN show · Recaps and previews by Connor Stern · Updated weekly</footer>
 
@@ -505,6 +513,7 @@ const field = `<div class="field" role="img" aria-label="A stadium scoreboard sh
   ${[0,1,2].map(k => `<rect x="${106+k*24}" y="168" width="16" height="6" rx="2" fill="#ffb000" opacity="${k<1?'.2':'.95'}"/><rect x="${466+k*24}" y="168" width="16" height="6" rx="2" fill="#ffb000" opacity=".95"/>`).join('')}
   <polygon points="74,136 86,128 86,144" fill="#ffb000"/>
   <text x="320" y="310" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="18" fill="#ff3b30" letter-spacing="4">TWO MINUTE WARNING</text>
+  <g class="xl" aria-hidden="true">${(() => { const pts = []; const X0=58,Y0=52,X1=582,Y1=322,st=30; for (let x=X0+12; x<=X1-12; x+=st) pts.push([x,Y0]); for (let y=Y0+st; y<=Y1-st; y+=st) pts.push([X1,y]); for (let x=X1-12; x>=X0+12; x-=st) pts.push([x,Y1]); for (let y=Y1-st; y>=Y0+st; y-=st) pts.push([X0,y]); const C=['#ff3b30','#2ecc71','#ffc93c','#3ea6ff']; let w=`<rect x="${X0}" y="${Y0}" width="${X1-X0}" height="${Y1-Y0}" rx="14" fill="none" stroke="#1d2b22" stroke-width="2.5"/>`; pts.forEach(([x,y],i) => { const c=C[i%4]; w += `<g class="xb" style="animation-delay:${(i%7)*-0.37}s"><circle cx="${x}" cy="${y}" r="10" fill="${c}" opacity=".35" filter="url(#glw)"/><ellipse cx="${x}" cy="${y}" rx="4.6" ry="6" fill="${c}"/><circle cx="${x-1.4}" cy="${y-2}" r="1.4" fill="#fff" opacity=".7"/></g>`; }); return w; })()}</g>
 </svg></div>`;
 
 function momentsSection(H, isNow, picker) {
@@ -1213,20 +1222,27 @@ route();
 <script>
 (function(){
   const cv=document.getElementById('snow'),btn=document.getElementById('snowbtn'),cx=cv.getContext('2d');
-  let on=!matchMedia('(prefers-reduced-motion: reduce)').matches,fl=[],raf=0,W=0,H=0,dpr=1;
-  try{const v=localStorage.getItem('2md-snow');if(v!==null)on=v==='1'}catch(e){}
+  const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let on=true,fl=[],raf=0,W=0,H=0,dpr=1;
+  try{const v=localStorage.getItem('2md-snow2');if(v!==null)on=v==='1'}catch(e){}
+  const home=()=>(location.hash.slice(1)||'home')==='home';
   function size(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
-    const n=Math.round(Math.min(110,Math.max(40,W*H/16000)));fl=Array.from({length:n},()=>mk(Math.random()*H))}
-  function mk(y){const r=1+Math.random()*2.6;return{x:Math.random()*W,y,r,v:.35+r*.3,s:Math.random()*6.28,w:.4+Math.random()*.8}}
+    const n=Math.round(Math.min(150,Math.max(55,W*H/9000)));fl=Array.from({length:n},()=>mk(Math.random()*H))}
+  function mk(y){const r=1.8+Math.random()*3.4;return{x:Math.random()*W,y,r,v:(calm?.25:.5)+r*(calm?.12:.32),s:Math.random()*6.28,w:.5+Math.random()}}
   function tick(){cx.clearRect(0,0,W,H);const dark=matchMedia('(prefers-color-scheme: dark)').matches;
-    for(const f of fl){f.y+=f.v;f.s+=.012;f.x+=Math.sin(f.s)*f.w*.5;if(f.y>H+5){Object.assign(f,mk(-5))}if(f.x>W+5)f.x=-5;if(f.x<-5)f.x=W+5;
-      cx.beginPath();cx.arc(f.x,f.y,f.r+.8,0,6.283);cx.fillStyle=dark?'rgba(255,255,255,.08)':'rgba(110,150,190,.35)';cx.fill();
-      cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fillStyle='rgba(255,255,255,.92)';cx.fill()}
+    for(const f of fl){f.y+=f.v;f.s+=.012;f.x+=Math.sin(f.s)*f.w*.6;if(f.y>H+8){Object.assign(f,mk(-8))}if(f.x>W+8)f.x=-8;if(f.x<-8)f.x=W+8;
+      cx.beginPath();cx.arc(f.x,f.y,f.r*1.9,0,6.283);cx.fillStyle=dark?'rgba(255,255,255,.10)':'rgba(120,160,200,.22)';cx.fill();
+      cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fillStyle='#fff';cx.fill();
+      cx.lineWidth=.8;cx.strokeStyle=dark?'rgba(255,255,255,.3)':'rgba(90,130,175,.55)';cx.stroke()}
     raf=requestAnimationFrame(tick)}
-  function set(v){on=v;btn.setAttribute('aria-pressed',v);try{localStorage.setItem('2md-snow',v?'1':'0')}catch(e){}
-    cancelAnimationFrame(raf);cx.clearRect(0,0,W,H);cv.style.display=v?'':'none';if(v)tick()}
+  function apply(){cancelAnimationFrame(raf);cx.clearRect(0,0,W,H);const show=on&&home();cv.style.display=show?'':'none';if(show&&!document.hidden)tick()}
+  function set(v){on=v;btn.setAttribute('aria-pressed',v);try{localStorage.setItem('2md-snow2',v?'1':'0')}catch(e){}apply()}
   btn.addEventListener('click',()=>set(!on));
-  addEventListener('resize',size);document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(!document.hidden&&on)tick()});
+  addEventListener('resize',size);addEventListener('hashchange',apply);document.addEventListener('visibilitychange',apply);
+  // lights under the finals ticker
+  const st=document.getElementById('xstrand'),C=['#ff3b30','#2ecc71','#ffc93c','#3ea6ff'];
+  function strand(){const n=Math.ceil(innerWidth/34)+1;st.innerHTML=Array.from({length:n},(_,i)=>`<i style="left:${17+i*34}px;--c:${C[i%4]};transform:rotate(${i%2?8:-8}deg);animation-delay:${(i%7)*-0.37}s"></i>`).join('')}
+  addEventListener('resize',strand);strand();
   size();set(on);
 })();
 </script>
