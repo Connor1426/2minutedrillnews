@@ -370,16 +370,14 @@ footer .cspn{margin-inline-end:6px}
 #supop .x{position:absolute;right:8px;top:6px;width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;color:#5b665e;cursor:pointer}
 #supop .later{display:block;margin:10px auto 0;border:0;background:none;color:#5b665e;font-size:15px;text-decoration:underline;cursor:pointer;min-height:40px}
 /* winter edition */
-header::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;pointer-events:none;background:radial-gradient(circle at 14px 0,#fff 11px,transparent 12px) 0 0/28px 12px repeat-x,radial-gradient(circle at 0 0,#fff 7px,transparent 8px) 0 0/28px 9px repeat-x;filter:drop-shadow(0 2px 1px rgba(60,90,120,.18))}
-@media (prefers-color-scheme:dark){header::after{background:radial-gradient(circle at 14px 0,#dde6ee 11px,transparent 12px) 0 0/28px 12px repeat-x,radial-gradient(circle at 0 0,#dde6ee 7px,transparent 8px) 0 0/28px 9px repeat-x}}
 .bnet .wint{margin-left:6px;padding:1px 7px;border-radius:999px;background:#dcecf7;color:#14331f;font-size:12px;letter-spacing:.5px}
 .snowbtn{order:2;border:1px solid rgba(245,239,226,.35);background:transparent;color:var(--chalk);border-radius:999px;min-height:40px;min-width:44px;padding:4px 10px;font:700 15px "Barlow Condensed",sans-serif;cursor:pointer}
 .snowbtn[aria-pressed=false]{opacity:.55}
 .xb{animation:twinkle 1.6s ease-in-out infinite}
 @keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
-.xstrand{position:relative;height:0;z-index:3;pointer-events:none}
-.xstrand::before{content:"";position:absolute;left:0;right:0;top:-1px;height:8px;background:radial-gradient(ellipse 18px 7px at 17px 0,transparent 5.5px,#1d2b22 6px,#1d2b22 7.5px,transparent 8px) 0 0/34px 8px repeat-x}
-.xstrand i{position:absolute;top:4px;width:9px;height:13px;margin-left:-4.5px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 8px 2px var(--c),inset -2px -2px 0 rgba(0,0,0,.18);animation:twinkle 1.6s ease-in-out infinite}
+.xstrand{position:relative;height:22px;background:var(--turf2);overflow:hidden;pointer-events:none}
+.xstrand::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:radial-gradient(ellipse 18px 7px at 17px 0,transparent 5.5px,#1d2b22 6px,#1d2b22 7.5px,transparent 8px) 0 0/34px 8px repeat-x}
+.xstrand i{position:absolute;top:6px;width:9px;height:13px;margin-left:-4.5px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 8px 2px var(--c),inset -2px -2px 0 rgba(0,0,0,.18);animation:twinkle 1.6s ease-in-out infinite}
 .xstrand i::before{content:"";position:absolute;left:2px;top:-4px;width:5px;height:5px;border-radius:1px;background:#3b4a40}
 @media (prefers-reduced-motion:reduce){.xb,.xstrand i{animation:none}}
 #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
@@ -414,8 +412,8 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12
     </nav>
   </div>
 </header>
-<div class="ticker" id="ticker" aria-label="This week's final scores"></div>
 <div class="xstrand" id="xstrand" aria-hidden="true"></div>
+<div class="ticker" id="ticker" aria-label="This week's final scores"></div>
 <main id="app"></main>
 <footer class="band"><span class="cspn" aria-label="CSPN">CSPN</span> 2 Minute Drill is a CSPN show · Recaps and previews by Connor Stern · Updated weekly</footer>
 
@@ -1226,15 +1224,19 @@ route();
   let on=true,fl=[],raf=0,W=0,H=0,dpr=1;
   try{const v=localStorage.getItem('2md-snow2');if(v!==null)on=v==='1'}catch(e){}
   const home=()=>(location.hash.slice(1)||'home')==='home';
+  function sprite(edge){const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d'),r=g.createRadialGradient(32,32,0,32,32,32);
+    r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.35,'rgba(255,255,255,.95)');r.addColorStop(.7,edge?'rgba(200,215,232,.55)':'rgba(255,255,255,.35)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,64,64);return c}
+  const SP={light:sprite(true),dark:sprite(false)};let t=0;
   function size(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
-    const n=Math.round(Math.min(150,Math.max(55,W*H/9000)));fl=Array.from({length:n},()=>mk(Math.random()*H))}
-  function mk(y){const r=1.8+Math.random()*3.4;return{x:Math.random()*W,y,r,v:(calm?.25:.5)+r*(calm?.12:.32),s:Math.random()*6.28,w:.5+Math.random()}}
-  function tick(){cx.clearRect(0,0,W,H);const dark=matchMedia('(prefers-color-scheme: dark)').matches;
-    for(const f of fl){f.y+=f.v;f.s+=.012;f.x+=Math.sin(f.s)*f.w*.6;if(f.y>H+8){Object.assign(f,mk(-8))}if(f.x>W+8)f.x=-8;if(f.x<-8)f.x=W+8;
-      cx.beginPath();cx.arc(f.x,f.y,f.r*1.9,0,6.283);cx.fillStyle=dark?'rgba(255,255,255,.10)':'rgba(120,160,200,.22)';cx.fill();
-      cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fillStyle='#fff';cx.fill();
-      cx.lineWidth=.8;cx.strokeStyle=dark?'rgba(255,255,255,.3)':'rgba(90,130,175,.55)';cx.stroke()}
-    raf=requestAnimationFrame(tick)}
+    const n=Math.round(Math.min(220,Math.max(80,W*H/6000)));fl=Array.from({length:n},()=>mk(Math.random()*H))}
+  // z = depth: far flakes are small, slow and faint; near flakes are big, fast and soft
+  function mk(y){const z=Math.pow(Math.random(),1.8);return{x:Math.random()*W,y,z,r:1.2+z*5.5,v:(.35+z*1.5)*(calm?.45:1),a:.35+z*.6,s:Math.random()*6.28,sw:.4+Math.random()*1.1,sp:.008+Math.random()*.02}}
+  function tick(){t+=1;cx.clearRect(0,0,W,H);const sp=matchMedia('(prefers-color-scheme: dark)').matches?SP.dark:SP.light;
+    const wind=Math.sin(t*.0021)*.6+Math.sin(t*.0007+1)*.5+Math.max(0,Math.sin(t*.004))*.5;
+    for(const f of fl){f.s+=f.sp;f.y+=f.v;f.x+=(wind*(.35+f.z)+Math.sin(f.s)*f.sw*.5);
+      if(f.y>H+10)Object.assign(f,mk(-10));if(f.x>W+10)f.x=-10;if(f.x<-10)f.x=W+10;
+      const d=f.r*2.6;cx.globalAlpha=f.a;cx.drawImage(sp,f.x-d/2,f.y-d/2,d,d)}
+    cx.globalAlpha=1;raf=requestAnimationFrame(tick)}
   function apply(){cancelAnimationFrame(raf);cx.clearRect(0,0,W,H);const show=on&&home();cv.style.display=show?'':'none';if(show&&!document.hidden)tick()}
   function set(v){on=v;btn.setAttribute('aria-pressed',v);try{localStorage.setItem('2md-snow2',v?'1':'0')}catch(e){}apply()}
   btn.addEventListener('click',()=>set(!on));
