@@ -5071,5 +5071,32 @@
   "final": "",
   "next": "",
   "hook": "Rockets @ Raptors - can Barrett and the Raptors steal one without Barnes and Kawhi, or will Houston keep rolling?"
+ },
+ {
+  "id": "bears-vs-bills-recap",
+  "title": "Week 15: Bears vs. Bills Recap",
+  "name": "Bears vs. Bills Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-19",
+  "paras": [
+   "Josh Allen did it again, as the Bills beat the Bears **34-28** in a game that felt like a playoff game. Buffalo moves to **12-2** and keeps its hold on the 1 seed in the AFC, while Chicago falls to **11-3** and sees its **8 game win streak** come to an end.",
+   "This game did not start well for the Bills at all, as the Bears went up **14-0** in the 1st quarter. Kyle Monangai ran in an 18 yard touchdown on the first drive, and then Caleb Williams took off for a **24 yard touchdown run**. Allen also threw a pick to Dillon Thieneman before the half, but the Bears defense couldn't get off the field after that, and Chicago only led **14-9** at halftime.",
+   "The second half was all Allen. He hit DJ Moore for a 4 yard touchdown on 4th and 3 and ran in the 2 point conversion himself to make it 17-14, which was the first time all year the Bears gave up a lead. Then he found Khalil Shakir for a **36 yard touchdown** and Keon Coleman for a 10 yarder to go up 31-21 with 4:48 left. The Bears didn't quit, as Williams scrambled and found Luther Burden III for a **7 yard touchdown** with 2:42 left to make it 31-28, but Tyler Bass hit a **45 yard field goal** with 23 seconds left and the Bears couldn't get one more score.",
+   "One thing that stood out for me was Allen, who threw for **4 touchdowns** for the second straight week and was close to **300 yards**. DJ Moore was great against his old team with **2 touchdowns** and over **100 yards**, and I think Allen has to be right in the MVP talk again after these last two weeks. On the other side Williams played really well too, with over **230 passing yards** in the first half alone and a rushing touchdown, but the Bears offense went quiet in the 3rd quarter and that was the difference. Chicago was also without Kyler Gordon, who got hurt in warmups, and you could tell the secondary missed him late.",
+   "Overall, I picked the Bills 27-24 and I got this one right, as Allen was just too much in the second half. The Bears are still in great shape in the NFC North, but they have to finish games better in the second half if they want to win in January."
+  ],
+  "final": "Final score Bills 34 Bears 28.",
+  "stats": [
+   "**Josh Allen 4 passing TDs** 1 interception, 2 point conversion run",
+   "**DJ Moore 2 receiving TDs** (22 and 4 yards), over 100 receiving yards",
+   "Khalil Shakir 36 yard receiving TD | Keon Coleman 10 yard receiving TD",
+   "**Caleb Williams 24 yard rushing TD**, 7 yard TD pass to Luther Burden III",
+   "Kyle Monangai 18 yard rushing TD",
+   "Dillon Thieneman 1 interception",
+   "Tyler Bass 45 yard field goal, 37 yard field goal"
+  ],
+  "next": "The 12-2 Bills will travel to the Broncos on Christmas at 4:30 on Netflix, while the 11-3 Bears host the Packers on Christmas at 1:00 on Netflix."
  }
 ]
