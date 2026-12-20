@@ -5183,5 +5183,207 @@
   "final": "Final score Hawks 99 Magic 91.",
   "next": "The 17-10 Hawks will host the Thunder Sunday at 7:00 on League Pass on the second night of a back-to-back.",
   "hook": ""
+ },
+ {
+  "id": "bengals-vs-panthers-recap",
+  "title": "Week 15: Bengals vs. Panthers Recap",
+  "name": "Bengals vs. Panthers Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-20",
+  "paras": [
+   "The Panthers are NFC South champs again, blowing out the Bengals **45-20** in Charlotte to move to **8-6** and clinch the division for the second straight year, while Cincinnati falls to **9-5**.",
+   "This game was over by halftime. Carolina scored on 4 of its first 5 drives, starting with a **56 yard touchdown** from Bryce Young to Tetairoa McMillan on 3rd and 3 on the opening drive, and Young hit Tommy Tremble with **2 seconds** left in the half to make it **31-13**. The Bengals had a few chances to hang around, but they kept settling for field goals and Burrow threw a pick to Chau Smith-Wade at the Carolina 7 in the second half.",
+   "I said this could turn into a shootout and that Carolina had to protect Young, and they did both, as the Bengals didn't sack him once. The Panthers put up **500 yards** of total offense and ran for over **150 yards**, and Cincinnati just couldn't bring the runners to the ground.",
+   "One thing that stood out for me was Bryce Young, who went **23 for 31 for 340 yards and 4 touchdowns** with no picks, and he became the first Panthers quarterback ever to throw 4 touchdowns in back to back games. McMillan was unreal with only 5 catches but **171 yards and 2 touchdowns**, and Chuba Hubbard got the run game going just like I said he had to, with **100 yards and 2 touchdowns** on 19 carries. For the Bengals, Burrow threw for 257 yards and 2 touchdowns and Ja'Marr Chase had **9 catches for 121 yards**, but he got 16 targets and Cincinnati still only scored 20. I think the Bengals defense is a real problem, as you can't give up 45 points to anybody and expect to make a run in January.",
+   "Overall, I picked the Bengals 34-27 and I got this one totally wrong, as Young was the best quarterback on the field today. Carolina looks like a team nobody wants to see in the playoffs, and the Bengals have to fix their defense fast with the Steelers right behind them."
+  ],
+  "stats": [
+   "**Bryce Young 23/31 340 passing yards 4 passing TDs**",
+   "Joe Burrow 22/37 257 passing yards 2 passing TDs 1 interception",
+   "**Chuba Hubbard 19 carries 100 rushing yards 2 rushing TDs**",
+   "Chase Brown 13 carries 88 rushing yards",
+   "**Tetairoa McMillan 5 receptions 171 receiving yards 2 receiving TDs**",
+   "Ja'Marr Chase 9 receptions 121 receiving yards 1 receiving TD",
+   "Tee Higgins 6 receptions 96 receiving yards 1 receiving TD",
+   "Total yards Panthers 500, Bengals 369"
+  ],
+  "final": "Final score Panthers 45 Bengals 20.",
+  "next": "The 8-6 Panthers will travel to the Steelers Sunday at 1:00 on FOX, while the 9-5 Bengals travel to the Colts Saturday at 4:30 on NFL Network.",
+  "hook": ""
+ },
+ {
+  "id": "dolphins-vs-packers-recap",
+  "title": "Week 15: Dolphins vs. Packers Recap",
+  "name": "Dolphins vs. Packers Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-20",
+  "paras": [
+   "The Packers took care of business at Lambeau, beating the Dolphins **28-7** to get to **8-6** and stay alive in the wild card race, while Miami falls to **1-13** and has now lost **8 straight**.",
+   "This one was closer than it should have been for a while, as it was tied 7-7 late in the 2nd quarter after Malik Willis hit Kevin Coleman Jr. for a **38 yard touchdown**. Green Bay took the lead when Jordan Love found Chris Brooks for an 11 yard touchdown with 37 seconds left in the half, and then the Packers put it away in the 4th quarter with a Josh Jacobs touchdown run and a 4 yard touchdown to Christian Watson.",
+   "I said Green Bay had to get the run game going to take pressure off Love, and they did, running for a season high **163 yards**. The Packers had the ball for over **38 minutes** and held Miami to only **161 yards** of total offense and 9 first downs, so this was total control even if the score stayed close for a half.",
+   "One thing that stood out for me was Jordan Love, who was responsible for **3 touchdowns**. He went **21 for 31 for 215 yards and 2 touchdowns**, and he also ran for a career high **47 yards** including a **12 yard touchdown** scramble. Josh Jacobs had 22 carries for 82 yards and a touchdown, and Watson caught his **10th touchdown** of the season. On defense the Packers kept Miami out of the end zone after that one long pass, and I think this defense is good enough to win a playoff game if the offense keeps running the ball like this. Miami also lost a bunch of guys to injuries today, including Jaylen Wright and Kyle Louis.",
+   "Overall, I picked the Packers 31-13 and I was pretty close, as this game played out like I expected once Green Bay got going. They are still a game behind Seattle for the last playoff spot, so they have to win in Chicago on Christmas."
+  ],
+  "stats": [
+   "**Jordan Love 21/31 215 passing yards 2 passing TDs**, 47 rushing yards 1 rushing TD",
+   "Malik Willis 9/15 110 passing yards 1 passing TD",
+   "Josh Jacobs 22 carries 82 rushing yards 1 rushing TD",
+   "Jaylen Wright 11 carries 36 rushing yards",
+   "Christian Watson 6 receptions 56 receiving yards 1 receiving TD",
+   "Kevin Coleman Jr. 2 receptions 43 receiving yards 1 receiving TD",
+   "**Packers 163 rushing yards** | Total yards Packers 380, Dolphins 161"
+  ],
+  "final": "Final score Packers 28 Dolphins 7.",
+  "next": "The 8-6 Packers will travel to the Bears on Christmas at 1:00 on Netflix, while the 1-13 Dolphins host the Chargers Sunday at 1:00 on FOX.",
+  "hook": ""
+ },
+ {
+  "id": "jaguars-vs-texans-recap",
+  "title": "Week 15: Jaguars vs. Texans Recap",
+  "name": "Jaguars vs. Texans Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-20",
+  "paras": [
+   "The Jaguars won the AFC South without Trevor Lawrence, beating the Texans **16-10** in Houston to get to **10-4** and clinch the division for the second straight year, while the Texans fall to **5-9**.",
+   "This was the low scoring game I expected with Lawrence out, as Quinn Ewers made his first start for Jacksonville and the defense and kicker Cam Little carried them. Little hit **3 field goals**, including a 47 yarder and a 42 yarder, and Bhayshul Tuten ran in a 4 yard touchdown in the 2nd quarter to help put the Jaguars up 16-3. Houston cut it to **16-10** when Stroud hit Marvin Harrison Jr. for a **27 yard touchdown** late in the 3rd, but the Texans never scored again.",
+   "Ewers just had to manage the game and he did that, but not much else, as he went **11 for 23 for 80 yards** with a pick. The Jaguars got the run game going though, running for **161 yards**, and they held the ball for over 34 minutes.",
+   "One thing that stood out for me was the Jaguars defense, which forced **3 turnovers** and held Houston to only **29 rushing yards** and 1 for 13 on third down. Josh Hines-Allen had a huge **strip sack** that he recovered and returned 32 yards, Montaric Brown picked off Stroud and returned it to the Houston 5, and Travis Hunter sealed the game with an **interception** on the last play. Tuten was the workhorse with 21 carries for 70 yards and the touchdown. I said the Houston pass rush going against a backup was a big edge for them, but the Jaguars defense was the one that took over this game. Stroud threw for over 200 yards, but the Texans couldn't get anything going on the ground and that put everything on him.",
+   "Overall, I picked the Jaguars 20-17 and I got it right, as the defense won this one just like I thought it would. Jacksonville is back in the playoffs, and now they need Lawrence healthy for January."
+  ],
+  "stats": [
+   "Quinn Ewers 11/23 80 passing yards 1 interception",
+   "C.J. Stroud 27/45 235 passing yards 1 passing TD 2 interceptions",
+   "Bhayshul Tuten 21 carries 70 rushing yards 1 rushing TD",
+   "Woody Marks 4 carries 7 rushing yards",
+   "Parker Washington 5 receptions 33 receiving yards",
+   "Marvin Harrison Jr. 4 receptions 58 receiving yards 1 receiving TD",
+   "**Jaguars defense 3 takeaways** | Josh Hines-Allen strip sack and recovery, Montaric Brown INT, Travis Hunter INT",
+   "Cam Little 3 field goals (47, 23, 42 yards)"
+  ],
+  "final": "Final score Jaguars 16 Texans 10.",
+  "next": "The 10-4 Jaguars will travel to the Cowboys Sunday at 8:20 on NBC, while the 5-9 Texans travel to the Eagles on Christmas Eve at 8:15 on Prime Video.",
+  "hook": ""
+ },
+ {
+  "id": "browns-vs-giants-recap",
+  "title": "Week 15: Browns vs. Giants Recap",
+  "name": "Browns vs. Giants Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-20",
+  "paras": [
+   "The Giants came back from **10 down** at halftime to beat the Browns **21-13** at MetLife, moving to **8-5-1** and staying on top of the NFC East, while Cleveland falls to **8-6** and takes a hit in the AFC playoff race.",
+   "The first half was all Cleveland, as the Browns went up 10-0 on an Andre Szmyt field goal and a Raheim Sanders touchdown run, and the Giants only had **52 yards** of offense before halftime. Everything changed after the break, as the Giants went 71 yards on 14 plays and Cam Skattebo punched it in, and then Tyrone Tracy ran in a 13 yard touchdown to take the lead with 12:48 left. J.J. McCarthy put it away with an **18 yard touchdown** to Malik Nabers with 3:34 left.",
+   "I thought the Browns pass rush would get to McCarthy, but he was great when it mattered, going **11 for 18 for 133 yards** and a touchdown with no turnovers. The Giants also got the run game going with **163 rushing yards**.",
+   "One thing that stood out for me was Abdul Carter, who was a monster with **10 tackles, a sack, a forced fumble and 2 tackles for loss**, and he hit Shedeur 4 more times on top of that. Shedeur was coming off two great games, but he had **3 turnovers** today with 2 picks and a fumble, as Arvell Reese and Colton Hood both picked him off. Skattebo ran for **117 yards** and a touchdown, and Nabers had 6 catches for over 90 yards and the game sealing score. For Cleveland, Harold Fannin Jr. was really good with **7 catches for 114 yards**, but I think the Browns offense went away from what was working in the second half and ball security killed them.",
+   "Overall, I picked the Browns 23-17 and I got this one wrong, as the Giants defense took over after halftime. The Browns are still right there at 8-6, but they have to win in Baltimore next week and protect the ball."
+  ],
+  "stats": [
+   "Shedeur Sanders 15/25 208 passing yards 2 interceptions, 1 fumble lost",
+   "J.J. McCarthy 11/18 133 passing yards 1 passing TD",
+   "**Cam Skattebo 18 carries 117 rushing yards 1 rushing TD**",
+   "Dylan Sampson 9 carries 48 rushing yards",
+   "Malik Nabers 6 receptions 94 receiving yards 1 receiving TD",
+   "Harold Fannin Jr. 7 receptions 114 receiving yards",
+   "**Abdul Carter 10 tackles 1 sack 1 forced fumble 2 tackles for loss**",
+   "Turnovers Browns 3, Giants 0"
+  ],
+  "final": "Final score Giants 21 Browns 13.",
+  "next": "The 8-5-1 Giants will travel to the Lions next Monday at 8:15 on ESPN/ABC, while the 8-6 Browns travel to the Ravens Sunday at 1:00 on CBS.",
+  "hook": ""
+ },
+ {
+  "id": "saints-vs-buccaneers-recap",
+  "title": "Week 15: Saints vs. Buccaneers Recap",
+  "name": "Saints vs. Buccaneers Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-20",
+  "paras": [
+   "The Saints played spoiler in Tampa, scoring **22 points** in the 3rd quarter to beat the Bucs **32-20**, which snaps their 5 game losing streak at **4-10** and knocks Tampa out of the playoff race at **5-9**.",
+   "The Bucs led 10-3 at halftime and went up 17-6 early in the 3rd quarter on Sean Tucker's second 1 yard touchdown, but then the whole game flipped. Audric Estime broke a **46 yard touchdown run**, Spencer Rattler hit Chris Olave for a **65 yard touchdown**, the longest Saints play of the season, and then Travis Etienne Jr. scored with 6 seconds left in the quarter after a Chase Young interception to make it 25-17. Estime added a 2 yard touchdown late after a muffed punt.",
+   "I said turnovers would decide this game, but I had it backwards, as the Saints won the turnover battle **5-1**. Baker Mayfield threw **2 picks** and the Bucs fumbled the ball away **3 times**, and Bucky Irving wasn't even with the team after walking away during the week.",
+   "One thing that stood out for me was Chase Young, who had his **first career interception** and a strip sack, and he now has **10 sacks** on the season. Cam Jordan also got his first sack of the year and moved up to **15th** on the all time sack list, and Quincy Riley picked off Mayfield too. Rattler had a solid day with **241 yards** and the long touchdown to Olave, who I said was the one guy who could hurt the Bucs, and he did with **104 yards** on just 3 catches. For Tampa, Sean Tucker ran for 93 yards and 2 touchdowns, but Mayfield only threw for 167 yards and I think he looked nothing like the guy who beat Baltimore last week.",
+   "Overall, I picked the Bucs 30-17 and I got this one wrong, as Tampa just gave the game away in the 3rd quarter. Their season is basically over now, and the Saints at least get to play spoiler the rest of the way."
+  ],
+  "stats": [
+   "Spencer Rattler 24/35 241 passing yards 1 passing TD 1 interception",
+   "**Baker Mayfield 17/34 167 passing yards 2 interceptions**",
+   "Audric Estime 5 carries 57 rushing yards 2 rushing TDs",
+   "Sean Tucker 21 carries 93 rushing yards 2 rushing TDs",
+   "**Chris Olave 3 receptions 104 receiving yards 1 receiving TD (65 yards)**",
+   "Cade Otton 2 receptions 32 receiving yards",
+   "**Turnovers Buccaneers 5, Saints 1**",
+   "Chase Young 1 interception, 1 strip sack | Cam Jordan 1 sack | Quincy Riley 1 interception"
+  ],
+  "final": "Final score Saints 32 Buccaneers 20.",
+  "next": "The 4-10 Saints will host the Cardinals Sunday at 1:00 on FOX, while the 5-9 Buccaneers travel to the Falcons Sunday at 1:00 on CBS.",
+  "hook": ""
+ },
+ {
+  "id": "colts-vs-titans-recap",
+  "title": "Week 15: Colts vs. Titans Recap",
+  "name": "Colts vs. Titans Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-20",
+  "paras": [
+   "The Titans got the win I called, holding off the Colts **20-14** in Nashville to get to **3-11** and sweep the season series, while Indy falls to **4-10**.",
+   "Tennessee came out on fire, as Cam Ward hit Elic Ayomanor for a 10 yard touchdown on the first drive, and then Anthony Hill Jr. punched the ball out of Tyler Warren's hands and Gunnar Helm caught a 9 yard touchdown on the next drive. The Titans outgained the Colts **206-17** in the 1st quarter, and two Joey Slye field goals made it **20-0**. The Colts came back with an Anthony Richardson touchdown run before halftime and a **57 yard touchdown run** by Seth McGowan in the 3rd, but the Titans defense held in the 4th and sacked Richardson on 3rd down to end the last drive.",
+   "The Colts beat the Eagles last week by running it down their throat, but Jonathan Taylor had only **16 yards** on 11 carries today, and Richardson only threw for **145 yards** with no touchdowns.",
+   "One thing that stood out for me was Tony Pollard, who ran for **143 yards** on 25 carries and kept the Colts defense on the field all day. Cam Ward was really good too with **249 passing yards and 2 touchdowns** and no picks, and I said he had to make plays, and he made them early when the game was decided. Ayomanor led the Titans with 6 catches for 70 yards and a touchdown. On defense Anthony Hill Jr. had the big forced fumble that John Franklin-Myers recovered, and I think that play changed the whole game. Tennessee did lose Carnell Tate to an ankle injury in the 1st quarter, so that is something to watch.",
+   "Overall, I picked the Titans 24-20 and I got it right, as Ward and the Titans won at home just like I thought. The Colts have to figure out why Taylor disappeared, because you can't win a game where your best player has 16 yards."
+  ],
+  "stats": [
+   "**Cam Ward 249 passing yards 2 passing TDs**",
+   "Anthony Richardson 18/32 145 passing yards, 1 rushing TD",
+   "**Tony Pollard 25 carries 143 rushing yards**",
+   "Seth McGowan 4 carries 55 rushing yards 1 rushing TD (57 yards)",
+   "Jonathan Taylor 11 carries 16 rushing yards",
+   "Elic Ayomanor 6 receptions 70 receiving yards 1 receiving TD",
+   "Tyler Warren 8 receptions 65 receiving yards",
+   "Total yards Titans 365, Colts 256"
+  ],
+  "final": "Final score Titans 20 Colts 14.",
+  "next": "The 3-11 Titans will travel to the Raiders Sunday at 4:05 on FOX, while the 4-10 Colts host the Bengals Saturday at 4:30 on NFL Network.",
+  "hook": ""
+ },
+ {
+  "id": "falcons-vs-commanders-recap",
+  "title": "Week 15: Falcons vs. Commanders Recap",
+  "name": "Falcons vs. Commanders Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-20",
+  "paras": [
+   "The Falcons stole one in Washington, as Andy Dalton hit Zachariah Branch for a **29 yard touchdown** with **25 seconds** left and then found Chris Blair for the 2 point conversion to win **22-21**. Atlanta snaps its 6 game losing streak at **4-10**, and the Commanders fall to **6-7-1** and are basically out of the playoff race.",
+   "Washington led 7-0 at halftime on a Jayden Daniels touchdown to Treylon Burks, and the 3rd quarter went back and forth, as Sonny Styles returned a Bijan Robinson fumble **57 yards** for a touchdown. Daniels hit Antonio Williams for a 21 yard touchdown to make it **21-14** in the 4th, and the Commanders had the ball up 7 with about 3 minutes left, but they lost 18 yards on three plays and punted. Dalton then went **80 yards in 1:45** for the win.",
+   "I said Dalton wasn't going to win this game with his arm on the road, and I was wrong, as he threw for **309 yards and 3 touchdowns**. Atlanta outgained Washington **400-277** and held the ball for over 34 minutes.",
+   "One thing that stood out for me was how the Commanders lost a game where their defense made so many plays. Sonny Styles had an unreal **20 tackles** plus the fumble return touchdown, and DeMarcco Hellams picked off Daniels **twice**, but the offense couldn't do anything when it mattered. I said ball security was the best thing about this Washington team, as they only had 9 giveaways coming in, but Daniels threw **2 picks** and they had 3 turnovers. Bijan only had 68 yards on 23 carries, so the Falcons won this game through the air, with Branch making 3 catches for 81 yards and Kyle Pitts and Jahan Dotson each catching a touchdown. I think that last Washington drive was awful play calling, as you have to be able to get one first down there.",
+   "Overall, I picked the Commanders 24-13 and I got this one wrong, as Washington gave away a game it should have won. The Falcons finally get a win, and the Commanders' playoff hopes are close to gone."
+  ],
+  "stats": [
+   "**Andy Dalton 24/37 309 passing yards 3 passing TDs** 1 interception",
+   "Jayden Daniels 15/22 192 passing yards 2 passing TDs 2 interceptions",
+   "Bijan Robinson 23 carries 68 rushing yards, 1 fumble lost",
+   "Jacory Croskey-Merritt 12 carries 34 rushing yards",
+   "**Zachariah Branch 3 receptions 81 receiving yards 1 receiving TD (29 yard game winner)**",
+   "Antonio Williams 4 receptions 46 receiving yards 1 receiving TD",
+   "**Sonny Styles 20 tackles, 57 yard fumble return TD** | DeMarcco Hellams 2 interceptions",
+   "Total yards Falcons 400, Commanders 277"
+  ],
+  "final": "Final score Falcons 22 Commanders 21.",
+  "next": "The 4-10 Falcons will host the Buccaneers Sunday at 1:00 on CBS, while the 6-7-1 Commanders travel to the Vikings Saturday at 8:00 on NFL Network.",
+  "hook": ""
  }
 ]
