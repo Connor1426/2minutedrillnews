@@ -123,9 +123,10 @@ os.makedirs(os.path.join(ROOT, "feeds"), exist_ok=True)
 fp = os.path.join(ROOT, "feeds", f"{kind}.xml")
 guid = f"{SITE}/feeds/{kind}/{today.isoformat()}"
 old = open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
-if guid in old:
+rebuild = os.environ.get("REBUILD") == "1"  # REBUILD=1 replaces today's item (e.g. to add a late game before it sends)
+if guid in old and not rebuild:
     print("ALREADY-SENT", guid); sys.exit(0)
-items = re.findall(r"<item>.*?</item>", old, re.S)[:7]
+items = [i for i in re.findall(r"<item>.*?</item>", old, re.S) if guid not in i][:7]
 pub = dt.datetime.combine(today, dt.time(12, 0)).strftime("%a, %d %b %Y %H:%M:%S +0000")
 item = (f"<item><title>{e(subject)}</title><link>{SITE}</link><guid isPermaLink=\"false\">{guid}</guid>"
         f"<pubDate>{pub}</pubDate><description><![CDATA[{content}]]></description></item>")
