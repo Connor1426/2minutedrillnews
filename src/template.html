@@ -489,7 +489,8 @@ const card = p => `<a class="card" href="#${p.id}">
   <h3>${esc(p.title)}</h3>
   <p>${esc(plain(p.paras[0] || ''))}</p></a>`;
 
-const field = `<div class="field" role="img" aria-label="A stadium scoreboard showing 2:00 left in the 4th quarter">
+const SB = ((HIGHLIGHTS[0] || {}).gotw || {}).board;
+const field = `<div class="field" role="img" aria-label="${SB ? esc(`Game of the Week scoreboard: ${SB.home} ${SB.hs}, ${SB.away} ${SB.as}, final in ${SB.per}`) : 'A stadium scoreboard showing 2:00 left in the 4th quarter'}">
 <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
   <defs>
     <radialGradient id="sky" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#2f6447"/><stop offset="1" stop-color="#0c1f14"/></radialGradient>
@@ -500,17 +501,17 @@ const field = `<div class="field" role="img" aria-label="A stadium scoreboard sh
   ${[90,190,450,550].map(x => `<g opacity=".9"><rect x="${x-34}" y="10" width="68" height="16" rx="3" fill="#f5efe2"/>${[0,1,2,3].map(k=>`<circle cx="${x-24+k*16}" cy="18" r="4.5" fill="#fff8d8"/>`).join('')}<path d="M${x-34} 26 L${x-120} 360 L${x+120} 360 L${x+34} 26Z" fill="#fff6cc" opacity=".035"/></g>`).join('')}
   <rect x="58" y="52" width="524" height="270" rx="14" fill="#0b100d" stroke="#3a5a45" stroke-width="4"/>
   <rect x="58" y="52" width="524" height="270" rx="14" fill="url(#led)"/>
-  <text x="140" y="94" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="26" fill="#f5efe2" letter-spacing="3">HOME</text>
-  <text x="500" y="94" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="26" fill="#f5efe2" letter-spacing="3">AWAY</text>
-  <text x="140" y="160" text-anchor="middle" font-family="Share Tech Mono,monospace" font-size="62" fill="#ff3b30" filter="url(#glw)">24</text>
-  <text x="500" y="160" text-anchor="middle" font-family="Share Tech Mono,monospace" font-size="62" fill="#ff3b30" filter="url(#glw)">27</text>
+  <text x="140" y="94" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="26" fill="#f5efe2" letter-spacing="3">${SB ? esc(SB.home) : 'HOME'}</text>
+  <text x="500" y="94" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="26" fill="#f5efe2" letter-spacing="3">${SB ? esc(SB.away) : 'AWAY'}</text>
+  <text x="140" y="160" text-anchor="middle" font-family="Share Tech Mono,monospace" font-size="62" fill="#ff3b30" filter="url(#glw)">${SB ? SB.hs : 24}</text>
+  <text x="500" y="160" text-anchor="middle" font-family="Share Tech Mono,monospace" font-size="62" fill="#ff3b30" filter="url(#glw)">${SB ? SB.as : 27}</text>
   <rect x="250" y="76" width="140" height="92" rx="8" fill="#101812" stroke="#ffb000" stroke-opacity=".5" stroke-width="2"/>
-  <text x="320" y="143" text-anchor="middle" font-family="Share Tech Mono,monospace" font-size="60" fill="#ffb000" filter="url(#glw)">2<tspan class="blink">:</tspan>00</text>
+  ${SB ? `<text x="320" y="137" text-anchor="middle" font-family="Share Tech Mono,monospace" font-size="40" fill="#ffb000" filter="url(#glw)">FINAL</text>` : `<text x="320" y="143" text-anchor="middle" font-family="Share Tech Mono,monospace" font-size="60" fill="#ffb000" filter="url(#glw)">2<tspan class="blink">:</tspan>00</text>`}
   <line x1="78" y1="196" x2="562" y2="196" stroke="#2c4536" stroke-width="2"/>
-  ${[['QTR','4',140],['DOWN','1',260],['TO GO','10',380],['BALL ON','25',500]].map(([l,v,x]) => `<text x="${x}" y="226" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="18" fill="#b9b19c" letter-spacing="2">${l}</text><text x="${x}" y="280" text-anchor="middle" font-family="Share Tech Mono,monospace" font-size="46" fill="#ffb000" filter="url(#glw)">${v}</text>`).join('')}
+  ${(SB ? [['QTR',SB.per,140],[SB.home,SB.hr,320],[SB.away,SB.ar,500]] : [['QTR','4',140],['DOWN','1',260],['TO GO','10',380],['BALL ON','25',500]]).map(([l,v,x]) => `<text x="${x}" y="226" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="18" fill="#b9b19c" letter-spacing="2">${l}</text><text x="${x}" y="280" text-anchor="middle" font-family="Share Tech Mono,monospace" font-size="46" fill="#ffb000" filter="url(#glw)">${v}</text>`).join('')}
   ${[0,1,2].map(k => `<rect x="${106+k*24}" y="168" width="16" height="6" rx="2" fill="#ffb000" opacity="${k<1?'.2':'.95'}"/><rect x="${466+k*24}" y="168" width="16" height="6" rx="2" fill="#ffb000" opacity=".95"/>`).join('')}
   <polygon points="74,136 86,128 86,144" fill="#ffb000"/>
-  <text x="320" y="310" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="18" fill="#ff3b30" letter-spacing="4">TWO MINUTE WARNING</text>
+  <text x="320" y="310" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="18" fill="#ff3b30" letter-spacing="4">${SB ? 'GAME OF THE WEEK' : 'TWO MINUTE WARNING'}</text>
   <g class="xl" aria-hidden="true">${(() => { const pts = []; const X0=58,Y0=52,X1=582,Y1=322,st=30; for (let x=X0+12; x<=X1-12; x+=st) pts.push([x,Y0]); for (let y=Y0+st; y<=Y1-st; y+=st) pts.push([X1,y]); for (let x=X1-12; x>=X0+12; x-=st) pts.push([x,Y1]); for (let y=Y1-st; y>=Y0+st; y-=st) pts.push([X0,y]); const C=['#ff3b30','#2ecc71','#ffc93c','#3ea6ff']; let w=`<rect x="${X0}" y="${Y0}" width="${X1-X0}" height="${Y1-Y0}" rx="14" fill="none" stroke="#1d2b22" stroke-width="2.5"/>`; pts.forEach(([x,y],i) => { const c=C[i%4]; w += `<g class="xb" style="animation-delay:${(i%7)*-0.37}s"><circle cx="${x}" cy="${y}" r="10" fill="${c}" opacity=".35" filter="url(#glw)"/><ellipse cx="${x}" cy="${y}" rx="4.6" ry="6" fill="${c}"/><circle cx="${x-1.4}" cy="${y-2}" r="1.4" fill="#fff" opacity=".7"/></g>`; }); return w; })()}</g>
 </svg></div>`;
 
@@ -701,7 +702,7 @@ function home() {
   <section class="hero band"><div class="wrap">
     <div>
       <div class="herobrand"><span class="cspn big" aria-label="CSPN">CSPN</span><span>presents</span></div>
-      <p class="tag">● 4TH QTR · CLOCK RUNNING</p>
+      <p class="tag">● ${SB ? 'FINAL · GAME OF THE WEEK' : '4TH QTR · CLOCK RUNNING'}</p>
       <h1>2 Minute Drill</h1>
       <p>Game recaps and previews by Connor Stern. NFL, college football and the NBA, with the stats and the moments that actually decided it, all the takes you need before the clock hits zero.</p>
       <div class="cta"><a class="btn" href="#nfl">NFL</a><a class="btn ghost" href="#college">College</a><a class="btn ghost" href="#nba">NBA</a></div>

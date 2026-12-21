@@ -1,5 +1,149 @@
 [
  {
+  "label": "Week of Dec. 13",
+  "title": "Week 15",
+  "moments": [
+   {
+    "sport": "nfl",
+    "id": "falcons-vs-commanders-recap",
+    "text": "Andy Dalton was without his top receiver and running back and still hit Zachariah Branch for a 29 yard touchdown on 4th and 1 with 25 seconds left, then found Chris Blair for 2 to steal it 22-21 in Washington.",
+    "video": {
+     "url": "https://www.foxsports.com/watch/fmc-0gyev9eglz06rsch",
+     "source": "FOX Sports",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nfl",
+    "id": "broncos-vs-raiders-recap",
+    "text": "Fernando Mendoza broke three tackles, almost fell down twice, and somehow stumbled 56 yards for a touchdown that had Vegas going crazy.",
+    "video": {
+     "url": "https://www.raiders.com/video/fernando-mendoza-56-yard-touchdown-run-broncos-2026-season",
+     "source": "Raiders.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nfl",
+    "id": "bears-vs-bills-recap",
+    "text": "The Bears went up 14-0 in Buffalo, and then Josh Allen threw 4 touchdowns, 2 of them to former Bear DJ Moore, to win 34-28 and clinch the AFC East.",
+    "video": {
+     "url": "https://www.buffalobills.com/video/bills-beat-bears-34-28-full-game-highlights-week-15",
+     "source": "BuffaloBills.com",
+     "kind": "game"
+    }
+   },
+   {
+    "sport": "college",
+    "id": "cfp-first-round-texas-tech-vs-miami-recap",
+    "text": "4th and goal from the 9 in double overtime, Castellanos scrambled way back, threw it up, and Terrance Carter Jr. dove and caught it to give Texas Tech one more chance at the 2 point try.",
+    "video": {
+     "url": "https://www.espn.com/video/clip/_/id/50835041/carter-jr-incredible-td-catch-vain-miami-prevails-texas-tech-2ot",
+     "source": "ESPN",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "college",
+    "id": "cfp-first-round-indiana-vs-byu-recap",
+    "text": "Indiana had it at the BYU 1 on the opening drive, and Faletau Satuala picked off Josh Hoover and took it 100 yards the other way to knock out the champs.",
+    "video": {
+     "url": "https://www.espn.com/video/clip/_/id/50822598/faletau-satuala-takes-100-yard-pick-six-house-byu",
+     "source": "ESPN",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "college",
+    "id": "cfp-first-round-iowa-vs-tennessee-recap",
+    "text": "Iowa went into Neyland, blew a 16 point lead, and still won 25-24 for Iowa's first College Football Playoff win after Hank Brown fell on his own fumble in the end zone.",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=2zTHEegPqUs",
+     "source": "ESPN CFB on YouTube",
+     "kind": "game"
+    }
+   },
+   {
+    "sport": "nba",
+    "id": "lakers-vs-timberwolves-dec-18-recap",
+    "text": "Luka went for 42 points and 11 assists in Minnesota for his second straight 42, and one of those dimes was the NBA's Assist of the Night.",
+    "video": {
+     "url": "https://www.nba.com/watch/video/assist-of-the-night-luka-doncic-december-18",
+     "source": "NBA.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nba",
+    "id": "nuggets-vs-trail-blazers-recap",
+    "text": "Jokic and Ja Morant got tangled up with 2:45 left in Portland and it spilled over to the Blazers bench, and both of them got tossed.",
+    "video": {
+     "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
+     "source": "ESPN",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nba",
+    "id": "clippers-vs-spurs-recap",
+    "text": "The Spurs were down 24 to the Clippers, and Wemby dropped 46, 15 and 8 to win it in overtime.",
+    "video": {
+     "url": "https://www.youtube.com/watch?v=TnOLg3z2tkg",
+     "source": "NBA on ESPN",
+     "kind": "game"
+    }
+   }
+  ],
+  "potw": [
+   {
+    "sport": "nfl",
+    "name": "Bryce Young",
+    "team": "Panthers QB · vs. Bengals",
+    "line": "23/31, 340 yds, 4 TD, 0 INT",
+    "why": "Young carved up Cincinnati with 4 touchdowns and wasn't sacked once, and Tetairoa McMillan turned just 5 catches into 171 yards in a 45-20 blowout.",
+    "link": "bengals-vs-panthers-recap",
+    "cta": "Read the Panthers recap"
+   },
+   {
+    "sport": "college",
+    "name": "Darian Mensah",
+    "team": "Miami QB · vs. Texas Tech",
+    "line": "41/52, 360 yds, 2 TD + 1 rush TD",
+    "why": "Mensah threw a touchdown in both overtimes and set up the tying field goal at the end of regulation to send Miami to the Fiesta Bowl.",
+    "link": "cfp-first-round-texas-tech-vs-miami-recap",
+    "cta": "Read the Miami recap"
+   },
+   {
+    "sport": "nba",
+    "name": "Luka Dončić",
+    "team": "Lakers G · 2 games at Wolves",
+    "line": "42 pts and 42 pts, 14 threes",
+    "why": "Luka came back from his calf injury and dropped 42 in back to back games in Minnesota as the Lakers swept the two game set.",
+    "link": "lakers-vs-timberwolves-dec-18-recap",
+    "cta": "Read the Lakers recap"
+   }
+  ],
+  "gotw": {
+   "sport": "college",
+   "id": "cfp-first-round-texas-tech-vs-miami-recap",
+   "headline": "Miami 35, Texas Tech 33 (2OT)",
+   "why": "A tying field goal with 6 seconds left, a fumble call that had fans throwing stuff on the field, Castellanos' crazy 4th and goal touchdown, and then Miami stopped the 2 point try to win it in double overtime.",
+   "video": {
+    "url": "https://www.espn.com/watch/player/_/id/50835138",
+    "source": "ESPN"
+   },
+   "board": {
+    "home": "MIAMI",
+    "away": "TX TECH",
+    "hs": 35,
+    "as": 33,
+    "per": "2OT",
+    "hr": "12-2",
+    "ar": "11-3"
+   }
+  }
+ },
+ {
   "label": "Week of Dec. 6",
   "title": "Week 14",
   "moments": [
