@@ -5499,5 +5499,35 @@
   "kind": "recap",
   "week": "Week 15",
   "date": "2026-12-20"
+ },
+ {
+  "id": "rockets-vs-raptors-recap",
+  "title": "Rockets vs. Raptors Recap",
+  "name": "Rockets vs. Raptors Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-20",
+  "paras": [
+   "I did not see this one coming at all. The Raptors played without Scottie Barnes, Kawhi and Jakob Poeltl and still came back from **16 down** to beat the Rockets **108-106**. Toronto is now **12-16** and has won 2 straight, and Houston falls to **21-8** with a really bad loss.",
+   "Houston was in control early and led 59-51 at the half, and a Fred VanVleet three made it 72-56 with 9:12 left in the 3rd. Then the Toronto bench took over behind Jamison Battle and Toronto won the 3rd **31-20** to lead 82-79 going into the 4th. Sengun gave Houston a 1 point lead with 50 seconds left, but Murray-Boyles answered with a reverse layup off a Barrett pass and VanVleet and Durant both missed threes at the end.",
+   "Neither team shot it well from deep. Toronto went just **11 for 41** from three but made **21 of 25** free throws. Houston actually won the glass 51-42 with **17 offensive rebounds**, but they turned it over **19 times** and that killed them.",
+   "One thing that stood out for me was Collin Murray-Boyles. In my preview I said I didn't know how Toronto would guard Durant, and the answer was Murray-Boyles. He had **20 points, 8 rebounds, 6 assists, 3 steals and 5 blocks** and he was on Durant on the last possession and forced an air ball. I said Barrett had to carry them and he didn't really, going 6 for 15 with 5 turnovers, but he made the pass on the game winner. Ja'Kobe Walter was huge off the bench with **17 points** and he was **+19**, and Quickley added 18. For Houston Sengun had **26 points and 10 rebounds** and VanVleet hit **6 threes** for 22, but Durant only had 21. I think Houston has to get Durant a better look late than a contested three. I picked Houston to win by 15, so I got this one really wrong.",
+   "Overall, this is the best win of the year for Toronto when you look at who was out. Houston has to take care of the ball better, and losing Jabari Smith Jr. to an ankle sprain doesn't help."
+  ],
+  "stats": [
+   "**Collin Murray-Boyles 20 points 8 rebounds 6 assists 3 steals 5 blocks**, 7/15 FG",
+   "**Ja'Kobe Walter 17 points 3 rebounds 2 assists**, 6/12 FG 3/8 3PT",
+   "Immanuel Quickley 18 points 1 rebound 7 assists, 5/10 FG 4/8 3PT",
+   "RJ Barrett 16 points 9 rebounds 4 assists 3 steals, 6/15 FG",
+   "**Alperen Sengun 26 points 10 rebounds 7 assists**, 8/14 FG",
+   "Fred VanVleet 22 points, **6 threes**",
+   "Kevin Durant 21 points",
+   "Raptors 43% FG, 11/41 3PT, **21/25 FT** | Rockets 15/38 3PT, 15/19 FT",
+   "**Turnovers Rockets 19, Raptors 13** | Rebounds Rockets 51, Raptors 42"
+  ],
+  "final": "Final score Raptors 108 Rockets 106.",
+  "next": "The 12-16 Raptors will travel to the Wizards Tuesday.",
+  "hook": ""
  }
 ]
