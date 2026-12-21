@@ -5529,5 +5529,63 @@
   "final": "Final score Raptors 108 Rockets 106.",
   "next": "The 12-16 Raptors will travel to the Wizards Tuesday.",
   "hook": ""
+ },
+ {
+  "id": "lions-vs-vikings-recap",
+  "title": "Week 15: Lions vs. Vikings Recap",
+  "name": "Lions vs. Vikings Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 15",
+  "date": "2026-12-20",
+  "paras": [
+   "The Lions roar into a tie for first place, beating the Vikings 27-24 on Sunday Night Football to improve to **11-3** and sweep the season series, while Minnesota falls to **10-4** and loses its grip on the division race.",
+   "This was a back and forth game for three quarters, as it was tied 10-10 at the half after a Vikings flea flicker touchdown and a Will Reichard field goal at the buzzer. The game swung on turnovers, as Detroit didn't turn it over once and picked off Kirk Cousins twice, and the first one went the other way for a touchdown to make it 24-17 early in the 4th. Minnesota made it close with a Hockenson touchdown with 2:04 left but couldn't finish it.",
+   "The Lions offense didn't light up the stat sheet, as Jared Goff was just **19 for 26 for 167 yards** with no touchdowns, and they lost Amon-Ra St. Brown to a rib injury in the 2nd quarter. But they ran the ball **135 yards** and Jake Bates hit a **53 yard field goal** that ended up being the difference. Cousins actually threw for **262 yards and 3 touchdowns** on 35 of 44, but the two picks killed him.",
+   "One thing that stood out for me was Jahmyr Gibbs, who came back from his ankle injury and carried this team with **26 carries for 133 yards and 2 touchdowns**, including a **57 yard run** up the middle in the 3rd quarter. He set the Lions record for rushing touchdowns in a season with **19**, and I think he is the best running back in the NFL right now. The defense was huge too with a banged up roster, as Trevor Nowaske tipped a pass to Reed for the pick six and Derrick Barnes had **2 sacks**. Andre Cisco, filling in for a suspended Chuck Clark, sealed it with a pick after Devin White and Brian Branch hit Cousins. I picked the Vikings to win 20-17 and their pass rush to take over, but I was wrong, as Detroit only gave up one sack with two starting tackles out.",
+   "Overall, this was a statement win for the Lions without a lot of their best players, and now they are tied with the Bears at 11-3 with a trip to Chicago coming in Week 17. The Vikings have to clean up the turnovers, as you can't throw 2 picks in a game like this and expect to win."
+  ],
+  "stats": [
+   "Jared Goff 19/26 167 passing yards",
+   "Kirk Cousins 35/44 262 passing yards 3 passing TDs **2 interceptions**",
+   "**Jahmyr Gibbs 26 carries 133 rushing yards 2 rushing TDs**",
+   "Aaron Jones 8 carries 32 rushing yards",
+   "Jameson Williams 6 receptions 78 receiving yards",
+   "Jordan Addison 7 receptions 91 receiving yards 1 receiving TD",
+   "**Reed pick six** | Andre Cisco 1 interception | **Derrick Barnes 2 sacks**",
+   "Total yards Lions 293, Vikings 278 | Turnovers Vikings 2, Lions 0"
+  ],
+  "final": "Final score Lions 27 Vikings 24.",
+  "next": "The 11-3 Lions will host the Giants Monday, Dec. 28 at 8:15 on ESPN, while the 10-4 Vikings host the Commanders Saturday at 8:00 on NFL Network.",
+  "hook": ""
+ },
+ {
+  "id": "pistons-vs-celtics-dec-20-recap",
+  "title": "Pistons vs. Celtics Recap",
+  "name": "Pistons vs. Celtics Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 13",
+  "date": "2026-12-20",
+  "paras": [
+   "The Celtics make it **9 straight** but had to sweat it out, beating the Pistons 118-115 to move to **21-8** and stay 1st in the East, while Detroit falls to **16-12** in a really good effort without Cade.",
+   "Detroit came out on fire and went on a **16-0 run** in the 1st quarter to lead 33-19, but Boston took a 65-63 lead into the half. It went back and forth from there, and the Pistons led 92-91 after three. Duncan Robinson and Kevin Huerter hit back to back threes late to cut a 7 point lead to 1, and Huerter tied it at 110 with 1:44 left, but Jayson Tatum hit two huge threes and Boston held on at the line.",
+   "The Pistons got hot from three, making **18 of 42**, which tied a season high, and that kept them in it all night. Daniss Jenkins had **23 points on 8 of 12** shooting and John Collins added **16 and 10**, and Ebuka Okorie, a Boston native, put up a career high **14 points** in his first game at TD Garden. Boston also hit 18 threes, and they shot 18 for 24 from the line while Detroit went 15 for 20.",
+   "One thing that stood out for me was Tatum, who finished with **35 points, 9 rebounds and 4 assists** and scored **14 in the last 6 minutes**. That's 4 straight games with 35 or more, which ties a Celtics record with Isaiah Thomas, Paul Pierce and John Havlicek, and I think he is right there in the MVP race. Paul George was great too with **30 points on 12 of 18** and 6 threes, and Mitchell Robinson cleaned up the glass with **11 rebounds** and hit the free throw that put it away with 1.1 seconds left. For Detroit, Ausar Thompson did a little of everything with 12 points, 8 rebounds and 7 assists. I said the Celtics would make it 9 straight and win by around 12, and I got the streak right, but this was way closer than I thought, as the Pistons had **9 turnovers in the 2nd half** and that cost them.",
+   "Overall, the Celtics keep finding ways to win, and Tatum looks like the best player in the East right now. The Pistons should feel good about hanging with the best team in the East without Cade and Duren, but they have to take better care of the ball late in games."
+  ],
+  "stats": [
+   "**Jayson Tatum 35 points 9 rebounds 4 assists**",
+   "**Paul George 30 points**, 12/18 FG 6/11 3PT",
+   "Mitchell Robinson 12 points 11 rebounds",
+   "**Daniss Jenkins 23 points**, 8/12 FG, 4 threes",
+   "John Collins 16 points 10 rebounds",
+   "Duncan Robinson 15 points 6 assists | Kevin Huerter 15 points 2 steals",
+   "Ausar Thompson 12 points 8 rebounds 7 assists",
+   "**Pistons 18/42 3PT**, 15/20 FT | Celtics 18 threes, 18/24 FT"
+  ],
+  "final": "Final score Celtics 118 Pistons 115.",
+  "next": "The 21-8 Celtics will host the Trail Blazers Wednesday, while the 16-12 Pistons look to bounce back in their next game.",
+  "hook": ""
  }
 ]
