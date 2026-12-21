@@ -1,4 +1,5 @@
 [
   {"sport": "nfl", "date": "2026-12-06", "winner": "Steelers", "ws": 13, "loser": "Texans", "ls": 10, "ot": ""},
-  {"sport": "nfl", "date": "2026-12-13", "winner": "Bills", "ws": 40, "loser": "Packers", "ls": 37, "ot": ""}
+  {"sport": "nfl", "date": "2026-12-13", "winner": "Bills", "ws": 40, "loser": "Packers", "ls": 37, "ot": ""},
+  {"sport": "nfl", "date": "2026-12-20", "winner": "Lions", "ws": 27, "loser": "Vikings", "ls": 24, "ot": ""}
 ]
