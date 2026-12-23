@@ -5660,5 +5660,37 @@
   "final": "Final score Pistons 127 Thunder 117.",
   "next": "The 17-12 Pistons will travel to the Hawks Wednesday night on the second night of a back-to-back, while the 15-14 Thunder head to New Orleans.",
   "hook": ""
+ },
+ {
+  "id": "mavericks-vs-warriors-dec-22-recap",
+  "title": "Mavericks vs. Warriors Recap (Dec. 22)",
+  "name": "Mavericks vs. Warriors Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-22",
+  "paras": [
+   "The Mavericks rained threes on a Warriors team with no Steph Tuesday night, winning 128-118 in San Francisco to move to **17-11**, while Golden State falls to **15-14**.",
+   "The big storyline going in was Steph having to carry a short handed Warriors team, but he never got the chance as Golden State sat Curry, Draymond and Al Horford on the front end of a back-to-back. Dallas led 66-58 at the half and Flagg opened the 3rd with two free throws and a three to push it to 13. The Warriors hung around and Graham Ike's floater cut it to 118-110 with about 5 minutes left, but Flagg answered with a driving finger roll with 2 minutes left and that was pretty much it.",
+   "Dallas got hot from three and made a **season high 18 threes**, with 12 of them coming in the first half. Max Christie came off the bench and hit **6 of 11 threes** for 22 points, and Caleb Martin added a season high 16 going 4 for 8 from deep. The Mavs also cleaned up the glass 48 to 39, as Morez Johnson Jr. and Daniel Gafford both grabbed **13 rebounds**.",
+   "One thing that stood out for me was Cooper Flagg, who didn't need a monster night to run this game. He had **29 points, 8 rebounds and 7 assists** on 9 of 17 shooting with 2 blocks, and he did it without Kyrie or PJ Washington next to him. Risacher gave them 20 and Gafford had a double double with 13 points, 13 rebounds and 6 assists. For Golden State, Podziemski was really good with a **season high 29 points** and 11 assists, and he made 7 threes, but he just didn't have enough help. I think resting Steph, Draymond and Horford on the same night makes sense with the Clippers tomorrow, but it basically handed Dallas this one. I said Flagg would go for 35 or more and the Mavs would win a close one 117-112, so I got the winner right but Flagg came up short of 35 and it wasn't that close.",
+   "Overall, Dallas has now won 5 of 6 and they keep winning without Kyrie, which is a really good sign. The Warriors have lost 4 of 5 and they need to get healthy fast because they can't keep giving up 18 threes a night."
+  ],
+  "stats": [
+   "**Cooper Flagg 29 points** 8 rebounds 7 assists 2 blocks, 9/17 FG 3/7 3PT",
+   "**Max Christie 22 points**, 6/11 3PT",
+   "Zaccharie Risacher 20 points",
+   "Morez Johnson Jr. 16 points **13 rebounds**",
+   "Caleb Martin 16 points, 4/8 3PT",
+   "Daniel Gafford 13 points 13 rebounds 6 assists",
+   "**Brandin Podziemski 29 points 11 assists**, 9/14 FG 7 threes",
+   "Gui Santos 18 points",
+   "Charles Bassey 13 points 13 rebounds",
+   "**Mavericks 18 threes** (season high), 12/27 3PT in the first half",
+   "Rebounds Mavericks 48, Warriors 39"
+  ],
+  "final": "Final score Mavericks 128 Warriors 118.",
+  "next": "The 17-11 Mavericks will travel to the Kings Wednesday night on the second night of a back-to-back, while the 15-14 Warriors head to the Clippers on the second night of a back-to-back.",
+  "hook": ""
  }
 ]
