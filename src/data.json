@@ -5765,5 +5765,35 @@
   "final": "Final score Rockets 124 76ers 97.",
   "next": "The 22-8 Rockets will host the Thunder Sunday at 2:30, while the 19-11 76ers travel to the Lakers on Christmas Day at 4:00.",
   "hook": ""
+ },
+ {
+  "id": "nuggets-vs-lakers-recap",
+  "title": "Nuggets vs. Lakers Recap (Dec. 23)",
+  "name": "Nuggets vs. Lakers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-23",
+  "paras": [
+   "The Nuggets got their revenge for Saturday and then some, running the Lakers right out of their own building 132-110 to move to **16-12**. LA falls to **23-7** and their **five game win streak** is over, and it got even worse for them in the 3rd when Luka went down with a right quad bruise and never came back.",
+   "The Lakers actually started fast and went up 15-5 early, but Denver answered and Jokic hit a three at the buzzer to make it 41-37 after one. A 19-6 run late in the 2nd put the Nuggets up 71-58 at the half, and then they won the 3rd 36-24 to make it 107-82 going into the 4th. The lead got as big as **32** and it was the first time all year LA was down 20.",
+   "Denver got hot from three and just never cooled off. They went **22 for 47** from deep, which is their most made threes all season, and shot 52 percent as a team with seven guys in double figures. LA shot 40 percent and turned it over 16 times, and Luka had 6 of those by himself.",
+   "One thing that stood out for me was Jamal Murray, who was even better than he was on Saturday. He had **39 points** on 12 of 16 shooting and went **8 for 12 from three** and 7 for 7 at the line, and he had two four point plays in this one. Jokic didn't need to score much with 14 points and **10 assists**, and Strawther gave them 15 while Kris Dunn was all over the place with **5 steals**. For LA, Luka had 24 points and 8 assists before his leg hit Rui Hachimura's knee on a drive in the 3rd, and Reaves added 18. I said Denver needed a big game from Jokic to steal this one but it was Murray who did it. I also had Luka going for 35 and the Lakers winning 121-113, so I missed this one bad.",
+   "Overall, this was a statement win for Denver and the season series is now tied at one. The Lakers have to hope Luka's injury is just a bruise because they have the Sixers on Christmas, while the Nuggets head up to Golden State for a Christmas game of their own."
+  ],
+  "stats": [
+   "**Jamal Murray 39 points** 7 rebounds, 12/16 FG **8/12 3PT**, 7/7 FT",
+   "Nikola Jokic 14 points 6 rebounds **10 assists**",
+   "Julian Strawther 15 points",
+   "Kris Dunn 11 points 5 assists **5 steals**",
+   "**Luka Doncic 24 points 8 assists**, 7/15 FG, 6 turnovers (left in 3rd with quad bruise)",
+   "Austin Reaves 18 points",
+   "Ziaire Williams 16 points",
+   "**Nuggets 52 FG%, 22/47 3PT** | Lakers 40 FG%, 17/39 3PT",
+   "Turnovers Nuggets 11, Lakers 16 | Rebounds Nuggets 47, Lakers 44"
+  ],
+  "final": "Final score Nuggets 132 Lakers 110.\n",
+  "next": "The 16-12 Nuggets will travel to the Warriors on Christmas Day at 10:30 on ABC, while the 23-7 Lakers will host the 76ers on Christmas Day at 5:00 on ABC.",
+  "hook": ""
  }
 ]
