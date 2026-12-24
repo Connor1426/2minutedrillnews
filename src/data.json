@@ -5734,5 +5734,36 @@
   "stats": [],
   "final": "",
   "next": ""
+ },
+ {
+  "id": "rockets-vs-76ers-recap",
+  "title": "Rockets vs. 76ers Recap (Dec. 23)",
+  "name": "Rockets vs. 76ers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-23",
+  "paras": [
+   "The Rockets bounced back in a big way Wednesday night, blowing out a short handed Sixers team 124-97 in Philly to move to **22-8**, while Philadelphia falls to **19-11** and has now lost **six of their last seven**.",
+   "After blowing a 16 point lead in Toronto on Sunday, Houston never let this one get close. Philly scored first but Amen Thompson tied it at the line and the Rockets never trailed again. Houston was up 65-47 at the half and then won the 3rd 32-20 to make it 97-67 going into the 4th, and the lead got as big as **32**. The Philly crowd was booing by the end and I don't really blame them.",
+   "Houston got hot from three and went **17 for 33**, including all **7 threes** they took in the 2nd quarter. Nine different guys made a three for them. Marcus Smart started with Jabari Smith Jr. out and hit three of them in the 1st quarter alone, and he finished with 16 points and zero turnovers. The Rockets shot almost 52 percent and cleaned up the glass 49 to 33, while Philly shot under 42 percent.",
+   "One thing that stood out for me was Sengun, who did exactly what I thought he would do with no Embiid in there. He had **27 points, 11 rebounds and 7 assists** on 10 of 20 shooting, and 13 of those came in the 2nd quarter. Durant added **26 points** in his first game since Nike dropped him and Amen gave them 20 on 8 of 12 shooting. Tari Eason was questionable coming in but he played and had 12 points and 7 rebounds off the bench. For Philly, Jaylen Brown had 20 points and 6 assists but he needed 17 shots to get there, and Maxey couldn't buy a bucket again as he went 6 for 18. With LeBron and Embiid both sitting again the Sixers just had nobody to stop Sengun down low. I said Houston would cover and Sengun would have a big night, so I got both of those right, but I had it 115-104 and this one wasn't close at all.",
+   "Overall, this was a really good response from Houston after the Toronto collapse and they have now beat Philly by 38 and 27 this year. The Sixers head to LA on Christmas next and they need Embiid back bad because this slide is getting ugly."
+  ],
+  "stats": [
+   "**Alperen Sengun 27 points 11 rebounds 7 assists**, 10/20 FG",
+   "**Kevin Durant 26 points** 6 rebounds 3 assists, 8/16 FG",
+   "Amen Thompson 20 points 4 rebounds 3 assists, 8/12 FG",
+   "Marcus Smart 16 points 5 rebounds, 5/6 FG 4/5 3PT, 0 turnovers",
+   "Tari Eason 12 points 7 rebounds 2 steals",
+   "**Jaylen Brown 20 points 6 assists**, 6/17 FG",
+   "Tyrese Maxey 17 points 6 rebounds, 6/18 FG",
+   "Anfernee Simons 12 points",
+   "**Rockets 51.9 FG%, 17/33 3PT** | 76ers 41.7 FG%, 11/30 3PT",
+   "Rebounds Rockets 49, 76ers 33 | Assists Rockets 26, 76ers 20"
+  ],
+  "final": "Final score Rockets 124 76ers 97.",
+  "next": "The 22-8 Rockets will host the Thunder Sunday at 2:30, while the 19-11 76ers travel to the Lakers on Christmas Day at 4:00.",
+  "hook": ""
  }
 ]
