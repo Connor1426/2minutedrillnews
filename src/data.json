@@ -5797,6 +5797,34 @@
   "hook": ""
  },
  {
+  "id": "texans-vs-eagles-recap",
+  "title": "Week 16: Texans vs. Eagles Recap",
+  "name": "Texans vs. Eagles Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-24",
+  "paras": [
+   "The Birds got coal for Christmas, as the Texans scored with **46 seconds** left to beat the Eagles 17-13 in the rain at the Linc, and Philly falls to **4-11** with its 4th straight loss while Houston improves to **6-9** and snaps a 3 game skid.",
+   "This was a sloppy game in the rain, as 7 of the first 8 possessions ended in punts and neither team threw an interception. Houston went up 7-0 on a 16 yard touchdown from C.J. Stroud to Foster Moreau, but Tank Bigsby tied it with a **19 yard touchdown run** and it was 10-10 after Jake Elliott hit a 41 yarder to start the 3rd quarter. Elliott then made a **45 yard field goal** with about 4 minutes left to give the Birds a 13-10 lead.",
+   "The Eagles offense couldn't get anything going for most of the night, as they only had **217 yards of total offense**, averaged 3.8 yards a play and went **2 for 14 on third down**. Tanner McKee was **14 of 26 for 119 yards**, and Bigsby was the best part of the offense with **69 yards on 12 carries**.",
+   "One thing that stood out for me was the final drive for Houston, as Stroud went 72 yards in 9 plays and rolled right and found Marvin Harrison Jr. in the back corner for a **29 yard touchdown**. Stroud only threw for **114 yards** but had **2 touchdowns** and didn't turn it over, and Harrison was his guy all night with **6 catches for 66 yards**. McKee got the Birds to the Houston 16 at the end, but his last pass fell incomplete. I picked the Texans to win 24-13, and I got the winner right, but the Eagles defense played way better than I thought it would and held Houston to **256 yards**. Also, Zach Ertz needed just 1 catch to break the Eagles receptions record and didn't get one target, which I don't understand at all.",
+   "Overall, the defense did enough to win this game, but the offense has to be able to finish drives and score touchdowns instead of field goals. With 2 games left and this being the last home game of the year, I expect a lot of fans to be thinking about next season already."
+  ],
+  "stats": [
+   "C.J. Stroud 16/28 114 passing yards **2 passing TDs**",
+   "Tanner McKee 14/26 119 passing yards",
+   "Woody Marks 17 carries 68 rushing yards",
+   "**Tank Bigsby 12 carries 69 rushing yards 1 rushing TD**",
+   "**Marvin Harrison Jr. 6 receptions 66 receiving yards 1 receiving TD**",
+   "DeVonta Smith 3 receptions 44 receiving yards",
+   "Total yards Texans 256, Eagles 217 | Eagles 2/14 on third down"
+  ],
+  "final": "Final score Texans 17 Eagles 13.",
+  "next": "The 4-11 Eagles will travel to the 49ers Sunday, Jan. 3 at 4:25 on FOX, while the 6-9 Texans travel to the Packers Monday, Jan. 4 at 8:15 on ESPN.",
+  "hook": ""
+ },
+ {
   "id": "texans-vs-eagles-preview",
   "title": "Week 16: Texans vs. Eagles Preview",
   "name": "Texans vs. Eagles Preview",
