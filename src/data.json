@@ -6219,5 +6219,147 @@
   "final": "",
   "next": "",
   "hook": "76ers @ Lakers - can LeBron spoil Christmas for his old team, or can Reaves and the Lakers win without Luka?"
+ },
+ {
+  "id": "packers-vs-bears-recap",
+  "title": "Week 16: Packers vs. Bears Recap",
+  "name": "Packers vs. Bears Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-25",
+  "paras": [
+   "The Bears got the best Christmas present they could ask for, as they held on to beat the Packers 21-19 at Soldier Field to clinch a playoff spot and move to **12-3**, while Green Bay falls to **8-7** and its division hopes are basically gone.",
+   "Caleb Williams capped a **17 play, 94 yard drive** with a touchdown to Rome Odunze, but Micah Parsons strip sacked him to set up a Jordan Love touchdown to Matthew Golden and the Packers led 10-7 at the half. Chicago took over in the second half, as D'Andre Swift scored on a pitch after the Bears went for it on 4th down, and then he ran in a **19 yard touchdown** to make it 21-10 with 9:32 left.",
+   "The Bears offense didn't put up big numbers, as Caleb was only **17 of 28 for 120 yards** and the team had 230 total yards, but they ran it **37 times for 123 yards** and went **4 for 4 on 4th down**. Green Bay couldn't get the run game going at all, as Josh Jacobs played but only had **29 yards on 16 carries** and the Packers ran for 33 yards as a team.",
+   "One thing that stood out for me was how the Bears defense stepped up at the end. Love threw for **270 yards and 2 touchdowns** and led a 90 yard drive that ended with a 14 yard touchdown to Savion Williams, who had a career high **6 catches for 105 yards**, to make it 21-19 with 1:16 left. But D'Marco Jackson broke up the 2 point try to Golden, and T.J. Edwards recovered the onside kick to end it. The Bears also picked off Love **2 times** and won the turnover battle 2 to 1. I picked the Bears to win 27-20 and said this was the game that ends Green Bay's division hopes, and I think I got that one right.",
+   "Overall, the Bears are going to the playoffs again, but they have to find a way to throw the ball better if they want to make a run, and losing Kyle Monangai to a knee injury hurts. I expect the Lions game next week to decide the division."
+  ],
+  "stats": [
+   "Caleb Williams 17/28 120 passing yards 1 passing TD, 1 fumble lost",
+   "Jordan Love 21/37 **270 passing yards 2 passing TDs** 2 interceptions",
+   "**D'Andre Swift 19 carries 63 rushing yards 2 rushing TDs**",
+   "Josh Jacobs 16 carries 29 rushing yards",
+   "**Savion Williams 6 receptions 105 receiving yards 1 receiving TD**",
+   "Luther Burden III 3 receptions 22 receiving yards",
+   "Total yards Packers 297, Bears 230 | **Bears 4/4 on fourth down**"
+  ],
+  "final": "Final score Bears 21 Packers 19.",
+  "next": "The 12-3 Bears will host the Lions Sunday, Jan. 3 at 4:25 on FOX, while the 8-7 Packers host the Texans Monday, Jan. 4 at 8:15 on ESPN.",
+  "hook": ""
+ },
+ {
+  "id": "bills-vs-broncos-recap",
+  "title": "Week 16: Bills vs. Broncos Recap",
+  "name": "Bills vs. Broncos Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-25",
+  "paras": [
+   "Josh Allen did it again, as the Bills scored with **1:10 left** to beat the Broncos 24-20 in Denver and move to **13-2** with the inside track to the 1 seed in the AFC, while the Broncos fall to **11-4**.",
+   "This was a grind for most of the night, as Buffalo only led 10-6 at the half and Wil Lutz kicked three field goals for Denver. The Broncos finally got in the end zone in the 4th, as Bo Nix hit Pat Bryant from 2 yards out and ran in the 2 point try himself to make it 17-10. Allen answered with a **71 yard drive** that ended with a touchdown to Khalil Shakir, but then Brandon Dortch fumbled a punt return and Lutz made it 20-17 with 1:30 left.",
+   "The Bills couldn't get the run game going like they usually do, as they only ran for **82 yards** and James Cook had 56, and Allen got sacked **4 times**. Denver had more yards with 377, but Bryant was huge with **10 catches for 131 yards** and Nix threw for **311 yards** without being sacked one time.",
+   "One thing that stood out for me was how fast Allen won it after Denver went ahead. He needed **3 plays and 20 seconds** to go 63 yards, and he threw a **46 yard touchdown** to DJ Moore, who had hurt his knee and fumbled earlier in the game. Allen finished **26 of 39 for 291 yards and 3 touchdowns** with no picks, and Shakir had **7 catches for 103 yards**. Then Nix tried to work his late game magic again, but Bryant fumbled at the Buffalo 23 and Amani Hooker recovered it to seal the game. This also ended Denver's NFL record streak of **18 straight** one score wins. I picked the Bills to win 27-23, and I got the winner right, and I think Allen is the MVP right now.",
+   "Overall, Buffalo has to clean up the ball security after 2 fumbles, but they can lock up the 1 seed with one more win. Denver played well enough to win, and I expect them to be a tough out in the playoffs."
+  ],
+  "stats": [
+   "**Josh Allen 26/39 291 passing yards 3 passing TDs**",
+   "Bo Nix 28/46 **311 passing yards** 1 passing TD",
+   "James Cook 16 carries 56 rushing yards",
+   "RJ Harvey 8 carries 33 rushing yards",
+   "**Khalil Shakir 7 receptions 103 receiving yards 1 receiving TD**",
+   "**DJ Moore 3 receptions 70 receiving yards 1 receiving TD**",
+   "**Pat Bryant 10 receptions 131 receiving yards 1 receiving TD**, 1 fumble lost",
+   "Total yards Broncos 377, Bills 362 | Turnovers Bills 2, Broncos 1"
+  ],
+  "final": "Final score Bills 24 Broncos 20.",
+  "next": "The 13-2 Bills will travel to the Dolphins Sunday, Jan. 3 at 1:00 on CBS, while the 11-4 Broncos travel to the Patriots Sunday, Jan. 3 at 8:20 on NBC.",
+  "hook": ""
+ },
+ {
+  "id": "rams-vs-seahawks-recap",
+  "title": "Week 16: Rams vs. Seahawks Recap",
+  "name": "Rams vs. Seahawks Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-25",
+  "paras": [
+   "The Seahawks made it 4 straight wins on Christmas night, as they beat the Rams 20-13 to move to **10-5** and take a two game lead for the last wild card spot, while the Rams fall to **8-7** and are on the edge of being eliminated.",
+   "The Rams started fast, as Blake Corum scored from 1 yard out on the opening drive, but Ty Okada picked off Matthew Stafford and A.J. Barner ran in a direct snap to give Seattle the lead, and it was 10-10 at the half. Early in the 4th the Rams got stuffed on a quarterback sneak, and on the next play Sam Darnold hit Jaxon Smith-Njigba for a **29 yard touchdown** on 4th and 1 to make it 17-10.",
+   "The Rams offense couldn't get anything going after the first drive, as Stafford was **24 of 41 for 191 yards** with no touchdowns and **2 interceptions**, and Devon Witherspoon picked him off deep in the 4th. Corum only had **56 yards on 13 carries**. Seattle ran it way better, as Emanuel Wilson started for the injured Zach Charbonnet and ran for a career high **113 yards on 24 carries**.",
+   "One thing that stood out for me was Smith-Njigba, who is having one of the best seasons I have ever seen from a receiver. He had **9 catches for 121 yards and a touchdown**, and that was his **16th touchdown catch** of the year, which is a Seahawks record. Darnold was really efficient at **19 of 23 for 173 yards**, and the Seattle defense won the turnover battle 2 to 0 and held the Rams to 261 yards. I picked the Rams to pull the upset 20-17 and said Myles Garrett would make a big play late, but Garrett only had 2 tackles and a neutral zone penalty that gave Seattle a free first down, so I missed this one.",
+   "Overall, Seattle is in great shape and can clinch with a win in Carolina. The Rams have to win out and get help, and I don't know if this offense can do that without its top receivers."
+  ],
+  "stats": [
+   "Sam Darnold 19/23 173 passing yards 1 passing TD",
+   "Matthew Stafford 24/41 191 passing yards 2 interceptions",
+   "**Emanuel Wilson 24 carries 113 rushing yards**",
+   "Blake Corum 13 carries 56 rushing yards 1 rushing TD",
+   "**Jaxon Smith-Njigba 9 receptions 121 receiving yards 1 receiving TD**",
+   "Konata Mumpfield 6 receptions 73 receiving yards",
+   "Total yards Seahawks 312, Rams 261 | Turnovers Rams 2, Seahawks 0"
+  ],
+  "final": "Final score Seahawks 20 Rams 13.",
+  "next": "The 10-5 Seahawks will travel to the Panthers Sunday, Jan. 3 at 1:00 on CBS, while the 8-7 Rams travel to the Buccaneers Sunday, Jan. 3 at 1:00 on FOX.",
+  "hook": ""
+ },
+ {
+  "id": "heat-vs-celtics-recap",
+  "title": "Heat vs. Celtics Recap (Dec. 25)",
+  "name": "Heat vs. Celtics Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-25",
+  "paras": [
+   "Merry Christmas from Boston, as the Celtics blew out the Heat 131-85 to win their **11th straight** game and move to **23-8**, while Miami falls to **20-11** and has now lost two in a row by a combined 79 points.",
+   "Boston came out hot and never let up, as they made **9 threes** in the 1st quarter and led 60-41 at the half. Then the 3rd quarter was a disaster for Miami, as the Celtics scored the first **13 points** and the Heat went 0 for 9 with 7 turnovers to start the half. It was 93-59 going into the 4th, and the lead got all the way to **50** late.",
+   "Miami couldn't buy a bucket all day, as they shot **28 for 82** which is 34 percent. Boston went **21 for 47** from three and cleaned up the glass with a **54 to 34** edge on the boards, and they won the paint 40-20 against a team with Giannis and Bam.",
+   "One thing that stood out for me was Tatum, who had **30 points and 9 assists** on 12 of 22 shooting and went 5 for 11 from three, and he didn't even play in the 4th. Derrick White added **20 points**, Payton Pritchard had **19 off the bench**, and Neemias Queta was everywhere with 15 points, 9 rebounds and **3 blocks**. For Miami, Giannis had 21 points and 7 rebounds, but Bam only had 10 again after his 4 points against Chicago, and nobody else really showed up. This was also Spoelstra's first ever loss on Christmas after he won his first nine. I said Boston had too much shooting and would make it 11 in a row, and I got that right, but I had it 118-110 and this was not close at all. I think Boston is the best team in the East right now.",
+   "Overall, the Celtics are rolling and look like the team to beat. Miami has to figure out what is going on fast, because getting blown out twice in a row like this is a really bad sign."
+  ],
+  "stats": [
+   "**Jayson Tatum 30 points** 4 rebounds **9 assists**, 12/22 FG 5/11 3PT",
+   "Derrick White 20 points",
+   "Payton Pritchard 19 points",
+   "Neemias Queta 15 points 9 rebounds **3 blocks**",
+   "Giannis Antetokounmpo 21 points 7 rebounds",
+   "Bam Adebayo 10 points",
+   "**Celtics 21/47 3PT** | Heat 28/82 FG (34.1 percent)",
+   "**Rebounds Celtics 54, Heat 34** | Points in the paint Celtics 40, Heat 20"
+  ],
+  "final": "Final score Celtics 131 Heat 85.",
+  "next": "The 23-8 Celtics will host the Cavaliers Monday, Dec. 28 at 8:00 on NBC, while the 20-11 Heat host the Hornets Sunday, Dec. 27 at 6:00 on NBA League Pass.",
+  "hook": ""
+ },
+ {
+  "id": "76ers-vs-lakers-recap",
+  "title": "76ers vs. Lakers Recap (Dec. 25)",
+  "name": "76ers vs. Lakers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-25",
+  "paras": [
+   "LeBron spoiled Christmas for his old team, as the 76ers came back from 13 down to beat the Lakers 126-104 in his first game back in LA and move to **20-11**, while the Lakers fall to **23-8** and lose two in a row for the first time all year.",
+   "The Lakers came out flying and led 39-26 after the 1st, but Philly won the 2nd quarter 37-22 to lead 63-61 at the half. LA was still up 79-72 midway through the 3rd, and then the Sixers went on a **23-9 run** to end the quarter and took over in the 4th, winning it 31-16.",
+   "Philly shot **50.5 percent** from the field and went 11 for 31 from three, and the defense forced almost 20 turnovers. The Lakers shot just 41 percent without Luka, and after that fast start they just couldn't get anything going.",
+   "One thing that stood out for me was LeBron, who looked way younger than almost 42. He had **24 points, 12 rebounds and 6 assists** on 8 of 14 shooting, and late in the game he got to go against Bronny for the first time ever, which was the first father and son matchup in NBA history. Maxey broke out of his slump with **29 points** and had a dunk to put Philly up 20, and VJ Edgecombe added **21 points** in his first Christmas game. I said Reaves had to step up without Luka and he did with **25 points**, and Grimes had 18 in the starting lineup, but nobody else could keep up. I picked the Lakers to win 114-108 so I missed this one, but I did say LeBron would want this one bad and play well, and he did.",
+   "Overall, Philly needed this after losing six of seven, and they did it without Embiid. The Lakers have to hope Luka is back soon, because I don't know if they can beat good teams without him."
+  ],
+  "stats": [
+   "**LeBron James 24 points 12 rebounds 6 assists**, 8/14 FG",
+   "**Tyrese Maxey 29 points**",
+   "VJ Edgecombe 21 points",
+   "**Austin Reaves 25 points**",
+   "Quentin Grimes 18 points",
+   "Collin Sexton 14 points",
+   "**76ers 50.5 FG%**, 11/31 3PT | Lakers 41.4 FG%, 12/37 3PT"
+  ],
+  "final": "Final score 76ers 126 Lakers 104.",
+  "next": "The 20-11 76ers will travel to the Clippers Sunday, Dec. 27 at 9:00 on NBC Sports Philadelphia, while the 23-8 Lakers host the Grizzlies Sunday, Dec. 27 at 9:00 on NBA TV.",
+  "hook": ""
  }
 ]
