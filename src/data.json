@@ -6406,5 +6406,33 @@
   "final": "",
   "next": "",
   "hook": "Pistons @ Bulls - can Detroit bounce back without Cade, or will Powell and the Bulls stay hot at home?"
+ },
+ {
+  "id": "bengals-vs-colts-recap",
+  "title": "Week 16: Bengals vs. Colts Recap",
+  "name": "Bengals vs. Colts Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-26",
+  "paras": [
+   "The Bengals took over in Indianapolis, forcing **5 turnovers** and crushing the Colts 41-23 to move to **10-5** and keep their lead in the AFC North, while the Colts fall to **4-11**.",
+   "This game was actually close for a half, as the Colts went up 13-10 after an Anthony Richardson touchdown run and Cincinnati only led 20-16 at the break. Then the third quarter happened, as Richardson threw picks to DJ Turner and Jordan Battle and fumbled after Isaiah Foskey got to him, and the Bengals turned those into touchdowns to Ja'Marr Chase and Tee Higgins to make it 34-16.",
+   "Chase Brown was out like I expected, but the run game was way better than usual, as the Bengals ran for **179 yards** after only averaging 87 a game. Indy ran it well too, as Richardson had **83 yards** and Jonathan Taylor bounced back with **62 yards** and a touchdown, but that doesn't matter when you turn it over 5 times.",
+   "One thing that stood out for me was Samaje Perine stepping up in place of Brown. He broke a **58 yard run** on the second play of the game and finished with **137 rushing yards** and a touchdown, plus a touchdown catch, for **166 total yards**, the first 100 yard game by a Bengal all season. Joe Burrow was questionable but he played and was super efficient, going **17 of 23 for 4 touchdowns** with no picks, and he now leads the league with **36 touchdown passes**. The defense I said had been bad lately was the best part of this game, as Battle had **2 interceptions** and Bryan Cook added another. Richardson threw for 203 yards but had **4 picks and a fumble**. I picked the Bengals to win 27-17, so I got the winner right.",
+   "Overall, Cincinnati has to clean up the first half, but they could lock up the division if Pittsburgh loses Sunday. I expect the Ravens game to be a lot tougher, and the Bengals have to play a full 60 minutes in that one."
+  ],
+  "stats": [
+   "**Joe Burrow 17/23 117 passing yards 4 passing TDs**",
+   "Anthony Richardson 18/33 203 passing yards 1 passing TD **4 interceptions**, 1 fumble lost",
+   "**Samaje Perine 20 carries 137 rushing yards 1 rushing TD**, 3 receptions 29 receiving yards 1 receiving TD",
+   "Anthony Richardson 10 carries 83 rushing yards 1 rushing TD",
+   "Jonathan Taylor 62 rushing yards 1 rushing TD",
+   "Ja'Marr Chase 5 receptions 30 receiving yards 1 receiving TD",
+   "Bengals rushing yards 179 | **Colts turnovers 5**"
+  ],
+  "final": "Final score Bengals 41 Colts 23.",
+  "next": "The 10-5 Bengals will host the Ravens Thursday, Dec. 31 at 8:15 on Thursday Night Football.",
+  "hook": ""
  }
 ]
