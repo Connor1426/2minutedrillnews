@@ -6521,5 +6521,49 @@
   "final": "Final score Pistons 115 Bulls 106.",
   "next": "The 18-13 Pistons will host the Trail Blazers Sunday, Dec. 27 at 7:00 on the second night of a back-to-back, while the 13-18 Bulls travel to the Hawks Tuesday, Dec. 29.",
   "hook": ""
+ },
+ {
+  "id": "hawks-vs-spurs-preview",
+  "title": "Hawks vs. Spurs Preview (Dec. 27)",
+  "name": "Hawks vs. Spurs Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-27",
+  "time": "7:00",
+  "tv": "League Pass",
+  "paras": [
+   "The **18-12** Hawks visit the **27-6** Spurs tonight at 7:00 on NBA League Pass, and San Antonio has the best record in the NBA. Atlanta is 4th in the East but this is the second night of a back to back for them after they lost 111-107 to Charlotte last night, so I don't know how much they will have in their legs.",
+   "The Spurs have won **4 straight** and 10 of their last 11, and they just beat the Knicks 93-91 on Christmas. Wemby was unreal in that game with **41 points and 13 rebounds**, but he landed on Karl-Anthony Towns' foot and sprained his left ankle. He is listed as doubtful tonight and some reports already have him out, which hurts because he is averaging **31.9 points and 12.7 rebounds** a game.",
+   "San Antonio is also still without De'Aaron Fox and Keldon Johnson with hamstring injuries, so if Wemby sits it is going to be on Castle and Dylan Harper. Both of them are scoring in the high teens.",
+   "One thing that stood out for me was how banged up Atlanta is too. Jalen Johnson is out with an ankle and he is putting up **19.7 points, 8.9 rebounds and 6.2 assists**, and CJ McCollum and Aaron Wiggins are out as well. That means Nickeil Alexander-Walker has to carry the offense, and he is averaging over **20 points** a game. Okongwu has to clean up the glass.",
+   "The Spurs are favored, and the Spurs defense only gives up **105.2 points** a game, which is 2nd in the league. I think even without Wemby they have enough at home against a tired Hawks team, and I expect San Antonio to win it 114-106."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Hawks @ Spurs - can the Spurs make it 5 straight without Wemby, or will a banged up Atlanta team steal one on the road?"
+ },
+ {
+  "id": "grizzlies-vs-lakers-preview",
+  "title": "Grizzlies vs. Lakers Preview (Dec. 27)",
+  "name": "Grizzlies vs. Lakers Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-27",
+  "time": "9:00",
+  "tv": "NBA TV",
+  "paras": [
+   "The **22-11** Grizzlies visit the **23-8** Lakers tonight at 9:00 on NBA TV. The Lakers are 2nd in the West but they have lost two straight for the first time all year, and both were really bad losses, 132-110 to Denver and 126-104 to Philly on Christmas.",
+   "The big story is Luka. He hurt his right quad against Denver, then missed Christmas, and he is doubtful again tonight. He is averaging **36.0 points** a game which leads the NBA, so without him the Lakers have to get a lot from Reaves, who had **25 points** against Philly. Ball security has to be better too after nine turnovers from Reaves and Grimes.",
+   "Memphis has won **3 straight** and just crushed the Clippers 122-100 last night, so this is the second night of a back to back for them. Taylor Hendricks had a career high **23 points** off the bench and Cam Spencer had **20 points and 11 assists** with no turnovers. Cedric Coward is averaging **17.8 points and 7.8 rebounds** and he is the guy the Lakers have to slow down.",
+   "One thing that stood out for me was that the Lakers have beaten Memphis **7 straight** times. The last one was 103-95 in Memphis on Nov. 29 when Luka went off for **38 points**, and he probably won't be out there tonight. Walker Kessler is pulling down **11.3 rebounds** a game, and I think he has to win the battle with Edey on the glass.",
+   "The Lakers are a small favorite at home. I think Memphis is playing better right now, but they are on a back to back and the Lakers need this one bad, so I expect a close one with the Lakers winning it 112-109."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Grizzlies @ Lakers - can the Lakers snap their skid without Luka, or will the Grizzlies finally beat LA and make it 4 straight?"
  }
 ]
