@@ -6434,5 +6434,92 @@
   "final": "Final score Bengals 41 Colts 23.",
   "next": "The 10-5 Bengals will host the Ravens Thursday, Dec. 31 at 8:15 on Thursday Night Football.",
   "hook": ""
+ },
+ {
+  "id": "commanders-vs-vikings-recap",
+  "title": "Week 16: Commanders vs. Vikings Recap",
+  "name": "Commanders vs. Vikings Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-26",
+  "paras": [
+   "Washington played spoiler in Minnesota, scoring 17 unanswered points to upset the Vikings 17-10 and move to **7-7-1**, while the Vikings fall to **10-5** and miss their chance to clinch a playoff spot.",
+   "This game did not start well for the Commanders, as Cousins finished an 11 play drive with a QB sneak and Will Reichard hit a 55 yard field goal to make it 10-0. Washington got a field goal before the half and then Bill Croskey-Merritt punched in a 1 yard touchdown to open the 3rd and tie it at 10. Daniels hit Antonio Williams for a **22 yard touchdown** with 6:25 left and the defense held on from there.",
+   "The run game was the difference for Washington, as Croskey-Merritt ran for **128 yards** on 23 carries against a defense that is supposed to be one of the best in the league. Minnesota punted 6 times and Aaron Jones only had 71 yards on 13 carries.",
+   "One thing that stood out for me was Jayden Daniels taking care of the ball, which is what I said he had to do after throwing 2 picks against Atlanta. He went **13 of 19 for 218 yards** and a touchdown with **no turnovers**, and Williams had a huge night with **5 catches for 103 yards**. I did say the Vikings pass rush would get to him and they sacked him **4 times**, but it didn't matter. The Commanders defense was the best part of this game, as Sonny Styles forced a Hockenson fumble inside the Washington 10 in the 3rd, and then K'Lavon Chaisson picked off a tipped Cousins pass near the goal line with under 2 minutes left to seal it. Cousins went 27 of 36 for 231 yards with no touchdown passes, and Jefferson was held to **59 yards** on 10 targets. I picked the Vikings to win 24-16, so I missed this one.",
+   "Overall, Washington is still alive in the NFC East but they still need help from the Giants. Minnesota has to clean up the turnovers fast, as they gave it away twice in Washington territory and it cost them a playoff spot tonight."
+  ],
+  "stats": [
+   "**Jayden Daniels 13/19 218 passing yards 1 passing TD**, 4 sacks taken",
+   "Kirk Cousins 27/36 231 passing yards **1 interception**, 1 rushing TD",
+   "**Jacory Croskey-Merritt 23 carries 128 rushing yards 1 rushing TD**",
+   "Aaron Jones 13 carries 71 rushing yards",
+   "**Antonio Williams 5 receptions 103 receiving yards 1 receiving TD**",
+   "Justin Jefferson 6 receptions 59 receiving yards",
+   "**Vikings turnovers 2** | Commanders turnovers 0"
+  ],
+  "final": "Final score Commanders 17 Vikings 10.",
+  "next": "The 7-7-1 Commanders will travel to the Jaguars Saturday, Jan. 2 at 4:30 on NBC, while the 10-5 Vikings will travel to the Jets Sunday, Jan. 3.",
+  "hook": ""
+ },
+ {
+  "id": "suns-vs-mavericks-recap",
+  "title": "Suns vs. Mavericks Recap (Dec. 26)",
+  "name": "Suns vs. Mavericks Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-26",
+  "paras": [
+   "Cooper Flagg did it again, as the Mavericks took over in the 4th to beat the Suns 117-109 and win their **4th straight** to move to **19-11**, while Phoenix drops under .500 at **15-16**.",
+   "Phoenix played a lot better than they did against Indiana, and they led 55-52 at the half and 89-84 after 3. Then Dallas won the 4th quarter **33-20**, as Flagg kept getting to the rim and the Suns couldn't get a stop when they needed one.",
+   "The Mavs shot **56 percent** from the field and went 10 for 23 from three, and they got to the line a ton, going **27 for 31**. Phoenix actually hit 15 threes but they needed 41 tries to do it, and they only got to the line 16 times. Dallas did turn it over 18 times, so this could have been a lot easier for them.",
+   "One thing that stood out for me was Flagg, who followed up his big night in Sacramento with **41 points and 15 assists** on 13 of 23 shooting. He didn't make a three all night and it didn't matter, as he went **15 for 16** from the line and ran the whole offense without Kyrie or P.J. Washington. Santi Aldama gave them a big lift off the bench with **18 points** on 6 of 8, and Gafford had 11 points and 7 rebounds in 34 minutes. Booker got his like I expected with **31 points** on 11 of 19, and Bridges and Jordan Goodwin had 16 each, but nobody could slow down Flagg. I think the Suns have to find a way to stop fouling, as they had 27 fouls compared to 15 for Dallas. I picked Dallas to win 116-108 so I got this one pretty much right.",
+   "Overall, Dallas keeps winning without half of their guys and I think Flagg is the reason why. Phoenix has now lost two in a row and they need Dillon Brooks back soon because Booker can't do it alone."
+  ],
+  "stats": [
+   "**Cooper Flagg 41 points 6 rebounds 15 assists**, 13/23 FG, 15/16 FT",
+   "Santi Aldama 18 points 3 rebounds, 6/8 FG 3/4 3PT",
+   "Daniel Gafford 11 points 7 rebounds, 4/7 FG",
+   "**Devin Booker 31 points 5 rebounds 4 assists**, 11/19 FG 4/10 3PT",
+   "Miles Bridges 16 points 5 rebounds 4 assists, 7/13 FG",
+   "Jordan Goodwin 16 points, 6/10 FG 3/7 3PT",
+   "**Mavericks 56 FG%**, 10/23 3PT | Suns 49 FG%, 15/41 3PT",
+   "Turnovers Mavericks 18, Suns 11 | Rebounds Mavericks 39, Suns 31 | Bench points Mavericks 41, Suns 36"
+  ],
+  "final": "Final score Mavericks 117 Suns 109.",
+  "next": "The 19-11 Mavericks will host the Heat Tuesday, Dec. 29, while the 15-16 Suns host the Warriors Monday, Dec. 28 at 9:00.",
+  "hook": ""
+ },
+ {
+  "id": "pistons-vs-bulls-recap",
+  "title": "Pistons vs. Bulls Recap (Dec. 26)",
+  "name": "Pistons vs. Bulls Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-26",
+  "paras": [
+   "Detroit got the bounce back they needed, as Isaiah Joe got hot from three and the Pistons held off the Bulls 115-106 to move to **18-13**, while Chicago falls to **13-18**.",
+   "The Pistons took the lead late in the 1st and led 63-58 at the half, and they were up 12 in the 4th before Chicago came all the way back. Giddey hit a floater to give the Bulls a 101-100 lead with about 4:30 left, but Joe answered with two big corner threes and Duncan Robinson hit a three with **43.7 seconds** left to put it away.",
+   "Detroit shot 48 percent and made 13 threes, and they only turned it over **6 times**, which was a season low. Chicago shot 51 percent but they couldn't buy a three, going **5 for 27**, and they went just 19 for 34 from the line, missing 7 of 10 in the 4th alone.",
+   "One thing that stood out for me was Joe stepping up with Cade still out. He had a season high **28 points** on 10 of 17 and hit **7 of 13 from three**, and Robinson added 16 with 4 threes. Ronald Holland II was huge off the bench with **16 points and 8 rebounds** on 7 of 8, and he hit the go ahead layup at 103-103. Daniss Jenkins only scored 9 but he had **13 assists**. For Chicago, Powell led them with **21 points** like I said he would, and Claxton was perfect at 7 for 7 with 18 points and 15 rebounds. Giddey had 4 turnovers and missed two big free throws late. The Bulls won the glass **49-32**, but I think the missed free throws killed them. I picked Detroit to win 112-108, so I got the winner right.",
+   "Overall, Detroit has to keep winning with defense and threes until Cade is back, and this was a really good sign after the Atlanta game. Chicago has now lost 3 of 4 and they have to be able to hit free throws late in close games."
+  ],
+  "stats": [
+   "**Isaiah Joe 28 points 3 assists**, 10/17 FG **7/13 3PT**",
+   "Duncan Robinson 16 points 2 rebounds 2 assists, 4/11 FG 4/8 3PT",
+   "**Ronald Holland II 16 points 8 rebounds**, 7/8 FG, 2 blocks",
+   "Daniss Jenkins 9 points 4 rebounds **13 assists**",
+   "**Norman Powell 21 points**, 9/17 FG",
+   "Nic Claxton 18 points 15 rebounds, 7/7 FG",
+   "Josh Giddey 11 points 8 rebounds 9 assists, 5/12 FG",
+   "Pistons 48 FG%, 13/35 3PT | Bulls 51 FG%, **5/27 3PT**",
+   "Turnovers Pistons 6, Bulls 14 | Rebounds Bulls 49, Pistons 32 | Bench points Pistons 50, Bulls 38"
+  ],
+  "final": "Final score Pistons 115 Bulls 106.",
+  "next": "The 18-13 Pistons will host the Trail Blazers Sunday, Dec. 27 at 7:00 on the second night of a back-to-back, while the 13-18 Bulls travel to the Hawks Tuesday, Dec. 29.",
+  "hook": ""
  }
 ]
