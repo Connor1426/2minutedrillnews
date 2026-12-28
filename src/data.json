@@ -6705,5 +6705,90 @@
   "final": "Final score Saints 41 Cardinals 16.",
   "next": "The 5-10 Saints will travel to the Falcons Sunday, Jan. 3 at 1:00, while the 4-11 Cardinals finish out the season.",
   "hook": ""
+ },
+ {
+  "id": "browns-vs-ravens-recap",
+  "title": "Week 16: Browns vs. Ravens Recap",
+  "name": "Browns vs. Ravens Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-27",
+  "paras": [
+   "The Ravens played spoiler in Baltimore, beating the Browns 23-20 in overtime on a Tyler Loop walk-off field goal and moving to **5-9-1**, while the Browns fall to **8-7** and really hurt their playoff hopes.",
+   "This game looked like it was over in the 4th quarter, as Baltimore was up by 14 after a Justice Hill 24 yard touchdown run, two Loop field goals and a 16 yard touchdown from Jacoby Brissett to Elijah Sarratt. Cleveland finally got going on a 17 play, 80 yard drive that ended with Shedeur Sanders hitting Denzel Boston for a **5 yard touchdown**, and then Jared Verse stripped Derrick Henry and Denzel Ward took it back **53 yards** for the tying touchdown. Both teams punted to start overtime, but Hill broke off a 28 yard run and Loop hit the **44 yard field goal** to win it.",
+   "I said in my preview that Shedeur had to take care of the ball, and he did that with **23 of 37 for 232 yards**, a touchdown and no picks. The problem was the offensive line, as the Browns went just **2 of 16 on 3rd down** and couldn't get the run game going, with Quinshon Judkins only getting 9 carries for 36 yards.",
+   "One thing that stood out for me was the Ravens pass rush, which sacked Sanders **7 times** for 57 yards. Calais Campbell was unreal with **3 sacks** and 4 QB hits, his first 3 sack game since 2020, and Kyle Hamilton and Chandler Rivers also got to him. I thought the Browns pass rush would take over against Brissett, but it was the other way around. The Browns did a good job bringing Henry to the ground, holding him to **24 yards on 17 carries**, but Hill went for **102 yards** and was the best player on the field. I also said Loop could keep Baltimore around in close games, and he went **3 for 3** including a 55 yarder. I picked the Browns to win 20-16, so I got this one wrong.",
+   "Overall, Cleveland has to protect Shedeur better and has to be better on 3rd down, because you can't win going 2 of 16. As for Baltimore, I think this win gives them some life, but Henry has to fix the ball security after another 4th quarter fumble."
+  ],
+  "stats": [
+   "Shedeur Sanders 23/37 232 passing yards 1 passing TD, **7 sacks taken**",
+   "Jacoby Brissett 22/33 217 passing yards 1 passing TD 1 interception",
+   "**Justice Hill 16 carries 102 rushing yards 1 rushing TD**",
+   "Derrick Henry 17 carries 24 rushing yards, 1 fumble lost",
+   "Quinshon Judkins 9 carries 36 rushing yards",
+   "Denzel Boston 5 receptions 79 receiving yards 1 receiving TD",
+   "Ja'Kobi Lane 5 receptions 78 receiving yards",
+   "**Calais Campbell 3 sacks** | Denzel Ward 53 yard fumble return TD | Tyler Loop 3/3 FG"
+  ],
+  "final": "Final score Ravens 23 Browns 20 (OT).",
+  "next": "The 5-9-1 Ravens will travel to the Bengals Thursday, Dec. 31 at 8:15 on Thursday Night Football, while the 8-7 Browns will host the Colts next Sunday.",
+  "hook": ""
+ },
+ {
+  "id": "titans-vs-raiders-recap",
+  "title": "Week 16: Titans vs. Raiders Recap",
+  "name": "Titans vs. Raiders Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-27",
+  "paras": [
+   "The Raiders bounced back from the Denver heartbreaker, beating the Titans 16-10 in Las Vegas to move to **6-9**, while the Titans fall to **3-12**.",
+   "This one was a grind, as the Raiders went up 10-0 in the 2nd quarter on a **7 yard touchdown** run from Ashton Jeanty and a Matt Gay field goal, then Gay added two more to make it 16-0. Tennessee finally got on the board with a 53 yard Joey Slye field goal late in the 3rd, and Tony Pollard ran in a 1 yard touchdown out of the wildcat with 4:38 left to finish a 14 play, 93 yard drive, but that was all the Titans could do.",
+   "The Raiders offense moved the ball with **376 total yards**, but they were just 1 of 3 in the red zone and had to settle for field goals way too much. Cam Ward went **20 of 35 for 225 yards** with a pick, and Calvin Ridley had a season high **101 yards**, but the Titans only ran for **66 yards** and Ward got sacked 4 times.",
+   "One thing that stood out for me was how efficient Fernando Mendoza was, going **29 of 35 for 241 yards** with no turnovers. I said in my preview that Mendoza and Brock Bowers would have a big day against that Titans secondary, and Bowers had **9 catches for 99 yards**, including a big 4th and 2 conversion, but they never found the end zone through the air. Jeanty was the guy who carried the offense with **101 rushing yards** and a touchdown, plus 6 catches for 56 yards, even though he put the ball on the ground once. The Raiders defense also stepped up without Maxx Crosby, as Dalton Johnson picked off Ward and they held Tennessee scoreless until late in the 3rd. I picked the Raiders to win 27-20, so I got the winner right but this game was way lower scoring than I thought.",
+   "Overall, Las Vegas has to finish drives in the red zone, because 3 field goals won't be enough against better teams. As for Tennessee, I think Ward has to get more help, because the run game couldn't get anything going and Pollard only had 51 yards."
+  ],
+  "stats": [
+   "Cam Ward 20/35 225 passing yards 1 interception, 4 sacks taken",
+   "**Fernando Mendoza 29/35 241 passing yards**",
+   "Tony Pollard 19 carries 51 rushing yards 1 rushing TD",
+   "**Ashton Jeanty 19 carries 101 rushing yards 1 rushing TD**, 6 receptions 56 receiving yards",
+   "Calvin Ridley 6 receptions 101 receiving yards",
+   "**Brock Bowers 9 receptions 99 receiving yards**",
+   "Matt Gay 3/3 FG | Raiders 376 total yards | Titans 269 total yards"
+  ],
+  "final": "Final score Raiders 16 Titans 10.",
+  "next": "The 6-9 Raiders will travel to the Cardinals Sunday, Jan. 3, while the 3-12 Titans will host the Steelers Sunday, Jan. 3 at 1:00 on CBS.",
+  "hook": ""
+ },
+ {
+  "id": "49ers-vs-chiefs-recap",
+  "title": "Week 16: 49ers vs. Chiefs Recap",
+  "name": "49ers vs. Chiefs Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-27",
+  "paras": [
+   "The Chiefs snapped their skid at Arrowhead, beating the 49ers 20-9 to move to **10-5** and ending San Francisco's **7 game winning streak**, as the 49ers fall to **13-2**.",
+   "This game was tied 6-6 at the half, as Eddy Pineiro and Justin Tucker traded field goals, and the 49ers gave one away when Brock Purdy threw a pick to Nohl Williams at the Kansas City 5. Patrick Mahomes hit Rashee Rice for a **4 yard touchdown** in the 3rd, and after Pineiro made it 13-9, the Chiefs went on a 12 play, 68 yard drive that ended with Mahomes flipping it to Kenneth Walker III for a 3 yard touchdown with 4:07 left.",
+   "The 49ers offense, which leads the league in scoring, couldn't get anything going and only got **9 points**. San Francisco runs for 136 yards a game, but they only had **37 rushing yards** on 16 carries, with Christian McCaffrey getting just 20 yards. They also got stopped on 4th and goal from the 2 in the 3rd quarter, which was a huge swing.",
+   "One thing that stood out for me was the Chiefs defense, which forced **3 turnovers** and just took over the game. Purdy went **20 of 33 for 206 yards** with **2 interceptions** and a lost fumble, as Drue Tranquill picked him off late and Ashton Gillotte had **2 sacks**, including a strip sack that Tranquill recovered. I said Mahomes couldn't keep up if he played like he did Monday, but he was a lot better with **23 of 35 for 196 yards and 2 touchdowns**, even with a pick by Fred Warner. Keenan Allen was the one bright spot for the 49ers with **7 catches for 79 yards**. The 49ers also had a ton of penalties, which killed a few drives. I picked the 49ers to win 27-17, so I was way off on this one, and Kyle Shanahan is now 0-6 against Andy Reid with no win at Arrowhead since 1982.",
+   "Overall, San Francisco has to get the run game going and clean up the ball security, because they missed a chance to lock up the 1 seed. As for Kansas City, I think this was the bounce back they needed, and I expect them to be a tough out in January."
+  ],
+  "stats": [
+   "**Brock Purdy 20/33 206 passing yards 2 interceptions**, 1 fumble lost",
+   "Patrick Mahomes 23/35 196 passing yards 2 passing TDs 1 interception",
+   "Christian McCaffrey 10 carries 20 rushing yards",
+   "Kenneth Walker III 20 carries 65 rushing yards, 3 receptions 16 receiving yards 1 receiving TD",
+   "Keenan Allen 7 receptions 79 receiving yards",
+   "Demarcus Robinson 5 receptions 74 receiving yards",
+   "**Ashton Gillotte 2 sacks** | **49ers 37 rushing yards** | Chiefs 3 takeaways"
+  ],
+  "final": "Final score Chiefs 20 49ers 9.",
+  "next": "The 10-5 Chiefs will travel to the Chargers Saturday, Jan. 2 at 8:00 on Peacock, while the 13-2 49ers will host the Eagles Sunday, Jan. 3 at 4:25 on FOX.",
+  "hook": ""
  }
 ]
