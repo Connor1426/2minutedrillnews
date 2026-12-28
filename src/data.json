@@ -6879,5 +6879,49 @@
   "final": "Final score Lakers 110 Grizzlies 98.",
   "next": "The 24-8 Lakers will host the Rockets Tuesday, Dec. 29 at 10:30, while the 22-12 Grizzlies host the Spurs Tuesday, Dec. 29 at 8:00.",
   "hook": ""
+ },
+ {
+  "id": "timberwolves-vs-nuggets-preview",
+  "title": "Timberwolves vs. Nuggets Preview (Dec. 28)",
+  "name": "Timberwolves vs. Nuggets Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 27",
+  "date": "2026-12-28",
+  "time": "10:30",
+  "tv": "NBC",
+  "paras": [
+   "The **21-12** Timberwolves visit the **18-12** Nuggets tonight at 10:30 on NBC, and this is a rematch of last year's first round when Minnesota knocked Denver out in 6 games. Minnesota is the 5 seed in the West right now and Denver is sitting at 7.",
+   "Denver has won **4 straight** and they just beat Indiana on Sunday. Jokic has been passing like crazy, he has at least **10 assists** in all four games of the streak including **12** against the Pacers. Murray is scoring over **26 points** a game and he has been really good from three, so the Wolves have to be able to stay with him off screens.",
+   "The big story for Minnesota is Anthony Edwards. He is out with a knee injury, and DiVincenzo, Hyland and Shannon are all out too. Kuminga hurt his shoulder in the loss at Golden State last night and he is day to day, so this team is really banged up and they are on the second night of a back to back.",
+   "One thing that stood out for me was Minnesota is just **4-6** in their last 10 so they haven't been great lately. LaMelo, Dosunmu and McDaniels have to carry the scoring, and Gobert is grabbing over **10 rebounds** a game so he has to clean up the glass and make life hard for Jokic down low. Denver is missing DeRozan and Hachimura so their bench is a little thin too.",
+   "Denver is a **5.5 point** favorite at home. I think without Ant the Wolves just don't have enough, and Jokic is rolling right now, so I expect Denver to win 118-108."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Timberwolves @ Nuggets - can Minnesota steal one without Ant, or will Jokic and Denver make it 5 straight?"
+ },
+ {
+  "id": "cavaliers-vs-celtics-preview",
+  "title": "Cavaliers vs. Celtics Preview (Dec. 28)",
+  "name": "Cavaliers vs. Celtics Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 27",
+  "date": "2026-12-28",
+  "time": "8:00",
+  "tv": "NBC",
+  "paras": [
+   "The **15-17** Cavaliers visit the **23-8** Celtics tonight at 8:00 on NBC. Boston leads the East and they are on a win streak that is in double digits, while Cleveland has been weird all year but they have won **4 straight** coming in.",
+   "Boston is coming off a Christmas blowout where they beat Miami **131-85**, so they have had three days of rest and they are **13-2** at home. Tatum has been unreal lately and he is averaging **28.9 points** over his last 10 games. He is also putting up **8.3 rebounds** a game in that stretch so he is doing everything for them.",
+   "Cleveland just beat Washington to keep their streak going, but they are missing Jaylon Tyson with an ankle injury and Nae'Qwan Tomlin with a back injury. I don't know if they have the depth to hang with Boston for 48 minutes, and Mitchell has to have a big night if they want any chance.",
+   "One thing that stood out for me was Boston has won the last **3** meetings with Cleveland, and one of those was a 117-115 game last November. Amari Williams is day to day after a dental procedure but other than that Boston is pretty healthy, and that is scary for everybody else in the East.",
+   "Boston is a **10.5 point** favorite which is a lot. I think Cleveland keeps it close for a half but Boston pulls away in the 3rd, so I expect the Celtics to win 119-107."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Cavaliers @ Celtics - can Cleveland make it 5 straight as a big underdog, or will Boston keep the streak rolling?"
  }
 ]
