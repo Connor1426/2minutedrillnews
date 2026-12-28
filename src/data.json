@@ -6820,5 +6820,64 @@
   "final": "Final score Spurs 132 Hawks 96.",
   "next": "The 28-6 Spurs will travel to the Grizzlies Tuesday, Dec. 29 at 8:00, while the 18-13 Hawks host the Bulls Tuesday, Dec. 29.",
   "hook": ""
+ },
+ {
+  "id": "jaguars-vs-cowboys-recap",
+  "title": "Week 16: Jaguars vs. Cowboys Recap",
+  "name": "Jaguars vs. Cowboys Recap",
+  "sport": "nfl",
+  "kind": "recap",
+  "week": "Week 16",
+  "date": "2026-12-27",
+  "paras": [
+   "The Jaguars avoided the upset on Sunday night, holding off the Cowboys 30-24 to move to **11-4**, while Dallas falls to **5-10** and has now lost 4 straight.",
+   "This game started great for Jacksonville, as Bhayshul Tuten ran it in from 18 yards and Trevor Lawrence found Jakobi Meyers for a touchdown to go up 14-0 in the 1st quarter. Dallas came all the way back though, as George Pickens caught two touchdowns in the 2nd quarter to tie it 17-17, and Dak hit Brevyn Spann-Ford early in the 3rd to take a 24-20 lead.",
+   "Lawrence was back from the concussion, but he didn't look fully like himself, going **12 for 24 for 141 yards** with 2 touchdowns and a pick. The run game is what kept them going just like I thought it would, as J.K. Dobbins had **79 yards** on 13 carries and Tuten added 55 yards and the score. Cam Little was huge too, making field goals from **55, 50 and 54 yards**.",
+   "One thing that stood out for me was Montaric Brown, who picked off Dak **twice**. Prescott threw for **287 yards and 3 touchdowns** and Pickens had **10 catches for 93 yards and 2 touchdowns**, so the Cowboys offense did their part again, but the turnovers killed them. After Lawrence hit Ameer Abdullah for a 7 yard touchdown to go back up 27-24, Brown picked Dak at the Dallas 41 and Little hit the 54 yarder to make it a 6 point game. Then Dallas drove all the way down to the Jacksonville 10, and on 4th and 8 with about 55 seconds left Antonio Johnson broke up the pass for Ryan Flournoy to end it. I said the Jaguars defense would get to Dak enough to win, and they did it with picks instead of sacks. I picked Jaguars 24-20, so I got the winner right, but this one turned into more of a shootout than I expected.",
+   "Overall, the Jaguars have to get the passing game going before the playoffs, because 141 yards is not going to cut it against the good teams. They are winning ugly right now but they keep finding ways to win, and I expect them to handle Washington at home next week."
+  ],
+  "stats": [
+   "Trevor Lawrence 12/24 141 passing yards 2 passing TDs 1 interception",
+   "**Dak Prescott 26/41 287 passing yards 3 passing TDs 2 interceptions**",
+   "J.K. Dobbins 13 carries 79 rushing yards",
+   "Bhayshul Tuten 15 carries 55 rushing yards 1 rushing TD",
+   "Jakobi Meyers 4 receptions 41 receiving yards 1 receiving TD",
+   "**George Pickens 10 receptions 93 receiving yards 2 receiving TDs**",
+   "Brevyn Spann-Ford 6 receptions 93 receiving yards 1 receiving TD",
+   "**Montaric Brown 2 interceptions** | Cam Little 3/3 FG (55, 50, 54)"
+  ],
+  "final": "Final score Jaguars 30 Cowboys 24.",
+  "next": "The 11-4 Jaguars will host the Commanders Saturday, Jan. 2 at 4:30 on NBC.",
+  "hook": ""
+ },
+ {
+  "id": "grizzlies-vs-lakers-recap",
+  "title": "Grizzlies vs. Lakers Recap (Dec. 27)",
+  "name": "Grizzlies vs. Lakers Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-27",
+  "paras": [
+   "Austin Reaves was sick and the Lakers were without Luka again, but none of that mattered as LA beat the Grizzlies 110-98 to snap their 2 game skid and move to **24-8**, while Memphis falls to **22-12**.",
+   "This one did not start well for the Lakers, as Memphis came out hot and led 57-49 at the half. Then the 3rd quarter happened, and the Lakers went on a **27-5 run** and outscored Memphis **36-16** in the quarter to go up 85-73. The 4th was even at 25 apiece, so that 3rd quarter decided the whole game.",
+   "The Lakers shot **47%** from the field and hit 13 of 36 from three, while the Grizzlies couldn't buy a bucket from deep, going **9 for 35**. LA also had 28 assists to Memphis's 18 and won the paint 50-42. Matisse Thybulle had **5 steals** and that defense is a big reason the run got going.",
+   "One thing that stood out for me was Reaves, who almost sat out because he felt so sick before the game and then went for **40 points and 9 assists** on **14 for 22** shooting. He went 6 for 6 for 17 points in the first 6 and a half minutes of the 3rd, and that was the stretch that won it. Quentin Grimes stepped up too with **23 points and 5 assists**, and Walker Kessler held his own on the glass with **11 rebounds and 4 blocks**, even though Edey had 12 and 11 with 6 offensive boards. Cedric Coward led Memphis with 16 and Cam Spencer had 15, but nobody else could get hot for them. I think being on the second night of a back to back showed in the second half, as Memphis only scored 16 in the 3rd. I picked the Lakers 112-109 so I got the winner right, but it wasn't as close as I thought it would be.",
+   "Overall, this was a huge win for the Lakers, as they have now beaten Memphis **8 straight** times and stopped the bleeding without Luka. They still need him back soon, but if Reaves can play like this when he's sick, I don't know what he does healthy."
+  ],
+  "stats": [
+   "**Austin Reaves 40 points** 3 rebounds **9 assists**, 14/22 FG 4/8 3PT",
+   "Quentin Grimes 23 points 3 rebounds 5 assists 2 steals",
+   "Walker Kessler 5 points **11 rebounds 4 blocks**",
+   "Cedric Coward 16 points 5 rebounds",
+   "Cam Spencer 15 points 3 rebounds 4 assists",
+   "Zach Edey 12 points 11 rebounds 3 blocks",
+   "Lakers 47.0% FG, 13/36 3PT | Grizzlies 41.3% FG, **9/35 3PT**",
+   "Matisse Thybulle **5 steals** | Points in the paint Lakers 50, Grizzlies 42",
+   "By quarter Grizzlies 30 27 16 25, Lakers 25 24 36 25"
+  ],
+  "final": "Final score Lakers 110 Grizzlies 98.",
+  "next": "The 24-8 Lakers will host the Rockets Tuesday, Dec. 29 at 10:30, while the 22-12 Grizzlies host the Spurs Tuesday, Dec. 29 at 8:00.",
+  "hook": ""
  }
 ]
