@@ -6790,5 +6790,35 @@
   "final": "Final score Chiefs 20 49ers 9.",
   "next": "The 10-5 Chiefs will travel to the Chargers Saturday, Jan. 2 at 8:00 on Peacock, while the 13-2 49ers will host the Eagles Sunday, Jan. 3 at 4:25 on FOX.",
   "hook": ""
+ },
+ {
+  "id": "hawks-vs-spurs-recap",
+  "title": "Hawks vs. Spurs Recap (Dec. 27)",
+  "name": "Hawks vs. Spurs Recap",
+  "sport": "nba",
+  "kind": "recap",
+  "week": "Week of Dec. 20",
+  "date": "2026-12-27",
+  "paras": [
+   "No Wemby, no problem, as Dylan Harper and Stephon Castle took over and the Spurs blew out the Hawks 132-96 to win their **5th straight** and move to **28-6**, while Atlanta falls to **18-13** with its second loss in two nights.",
+   "Atlanta actually led early and there were five lead changes in the 1st, but Harper hit a three from beyond half court at the buzzer to make it 28-19 and the Spurs never looked back. San Antonio went on an 8-0 run in the 2nd to go up 55-29 and led 65-41 at the half, and they were up 103-72 after three, with the lead getting as big as **38** in the 4th.",
+   "The Spurs moved the ball really well, with **34 assists on 47 made baskets**, and they made over 20 threes. Atlanta on the other hand couldn't buy a bucket from deep, going just **9 for 40** from three, and I think the legs were gone on the second night of a back to back like I thought they might be.",
+   "One thing that stood out for me was how Harper and Castle handled it with Wemby out with the sprained ankle. Harper had **26 points and 8 assists** on 11 of 19 and hit 4 of 9 from three, and Castle added **24 points**, 4 rebounds and 4 assists and got to the line 13 times. Carter Bryant was the big surprise with a career high **21 points** on 8 of 12, and he hit 4 threes too. In the preview I said Alexander-Walker had to carry Atlanta with Jalen Johnson and McCollum out, and he just couldn't get anything going, going **1 for 14** from the field. Jalen Wilson led the Hawks with 16 and went 10 for 10 at the line, and Dyson Daniels and Kingston Flemings each had 13. I picked the Spurs to win 114-106, so I got the winner right, but this was way more lopsided than I thought and it was Atlanta's worst loss of the year.",
+   "Overall, the Spurs keep proving they are the best team in the league, and if the young guys can do this without Wemby and Fox it's scary. Atlanta has now lost two straight and has to get healthy and find somebody besides Alexander-Walker who can score."
+  ],
+  "stats": [
+   "**Dylan Harper 26 points 8 assists**, 11/19 FG 4/9 3PT",
+   "**Stephon Castle 24 points** 4 rebounds 4 assists, 6/13 FG, 9/13 FT",
+   "**Carter Bryant 21 points** (career high), 8/12 FG 4/8 3PT",
+   "Jalen Wilson 16 points, 10/10 FT",
+   "Dyson Daniels 13 points",
+   "Kingston Flemings 13 points",
+   "Nickeil Alexander-Walker **1/14 FG**",
+   "Spurs 34 assists on 47 made shots | Hawks **9/40 3PT**",
+   "By quarter Hawks 19 22 31 24, Spurs 28 37 38 29"
+  ],
+  "final": "Final score Spurs 132 Hawks 96.",
+  "next": "The 28-6 Spurs will travel to the Grizzlies Tuesday, Dec. 29 at 8:00, while the 18-13 Hawks host the Bulls Tuesday, Dec. 29.",
+  "hook": ""
  }
 ]
