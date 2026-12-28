@@ -5,5 +5,6 @@
   {"sport": "nfl", "date": "2026-12-21", "winner": "Patriots", "ws": 23, "loser": "Chiefs", "ls": 20, "ot": ""},
   {"sport": "nfl", "date": "2026-12-27", "winner": "Ravens", "ws": 23, "loser": "Browns", "ls": 20, "ot": "OT"},
   {"sport": "nfl", "date": "2026-12-27", "winner": "Raiders", "ws": 16, "loser": "Titans", "ls": 10, "ot": ""},
-  {"sport": "nfl", "date": "2026-12-27", "winner": "Chiefs", "ws": 20, "loser": "49ers", "ls": 9, "ot": ""}
+  {"sport": "nfl", "date": "2026-12-27", "winner": "Chiefs", "ws": 20, "loser": "49ers", "ls": 9, "ot": ""},
+  {"sport": "nfl", "date": "2026-12-27", "winner": "Jaguars", "ws": 30, "loser": "Cowboys", "ls": 24, "ot": ""}
 ]
