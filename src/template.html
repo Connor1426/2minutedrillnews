@@ -188,7 +188,44 @@ mark{background:#f3dc9f;color:#1a1200;border-radius:3px;padding:0 2px}
 .vsrc{font-size:14px;color:var(--soft)}
 footer{background:var(--turf2);color:#cfc8b6;text-align:center;font-size:15px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mlist li{grid-template-columns:minmax(0,1fr);gap:6px}nav{margin-inline-start:0}}
-@media(max-width:720px){.bar{gap:6px 10px;padding-block:8px}nav{width:100%;display:grid!important;grid-template-columns:repeat(4,1fr);gap:2px}.navlink{font-size:16px;padding:6px 4px;justify-content:center;min-height:40px}}
+@media(max-width:720px){.bar{gap:6px 10px;padding-block:8px}nav{width:100%;display:grid!important;grid-template-columns:repeat(5,1fr);gap:2px}.navlink{font-size:15px;padding:6px 4px;justify-content:center;min-height:40px}}
+.arthero{background:var(--turf2);color:var(--chalk);border-radius:14px;padding:22px 24px;margin:0 0 20px;border-bottom:4px solid var(--pylon)}
+.arthero h1{margin:0 0 6px;color:var(--chalk)}.arthero p{margin:0;opacity:.9}
+.acard{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:inherit;border-top:5px solid var(--pylon)}
+.acard:hover{transform:translateY(-2px)}
+.acard h3{margin:0;font:700 26px/1.1 "Barlow Condensed",sans-serif;color:var(--ink)}
+.acard p{margin:0;color:var(--soft)}
+.atag{align-self:flex-start;font:700 13px "Share Tech Mono",monospace;letter-spacing:1px;text-transform:uppercase;background:var(--pylon);color:#1a1200;padding:2px 8px;border-radius:4px}
+.apick{align-self:flex-start;font-weight:700;font-size:15px;background:var(--turf);color:var(--chalk);padding:3px 10px;border-radius:6px}
+.dek{font-size:21px;color:var(--soft);margin:0 0 18px;font-style:italic}
+.brk-tabs{display:flex;gap:8px;margin:0 0 18px;flex-wrap:wrap}
+.brk-tabs button{min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--turf);background:transparent;color:var(--ink);font:700 18px "Source Sans 3",sans-serif;cursor:pointer}
+.brk-tabs button[aria-pressed=true]{background:var(--turf);color:var(--chalk)}
+.brk{display:grid;grid-template-columns:repeat(4,minmax(200px,1fr));gap:16px;overflow-x:auto;padding-bottom:8px}
+.brk-col{display:flex;flex-direction:column;gap:10px}.brk-g{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:14px}
+.brk-col h3{margin:0 0 4px;font:700 18px "Share Tech Mono",monospace;letter-spacing:1px;text-transform:uppercase;color:var(--goldtext)}
+.bg{display:block;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--turf);border-radius:10px;padding:10px 12px;text-decoration:none;color:inherit}
+a.bg:hover{border-color:var(--pylon)}
+.bg .bowl{font-weight:700;font-size:14px;color:var(--soft);margin-bottom:4px}
+.bt{display:grid;grid-template-columns:28px 1fr auto;gap:6px;align-items:center;font-weight:700;font-size:17px;padding:2px 0}
+.bt .sd{font:700 13px "Share Tech Mono",monospace;color:var(--soft)}
+.bt.w{color:var(--ink)}.bt.l{color:var(--soft);font-weight:600}
+.bt .sc{font-family:"Share Tech Mono",monospace}
+.bg .when{font-size:14px;color:var(--soft);margin-top:4px}
+.bg .bp{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;padding:1px 8px;border-radius:999px;color:#fff}
+.bp.ok{background:var(--win)}.bp.no{background:var(--lose)}.bp.up{background:#718096}
+.champ{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--turf);color:var(--chalk);border-radius:12px;padding:16px 20px;margin:18px 0}
+.champ b{font:700 30px "Barlow Condensed",sans-serif;color:var(--pylon)}
+.champ a{color:var(--chalk);font-weight:700}
+.nflb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.seeds{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
+.seeds li{display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:700}
+.seeds li.bye{border-left:5px solid var(--pylon)}
+.seeds .sn{font:700 15px "Share Tech Mono",monospace;color:var(--goldtext)}
+.seeds small{color:var(--soft);font-weight:600}
+.wc{display:grid;gap:8px;margin:8px 0}
+.hunt{color:var(--soft);font-size:15px;margin:4px 0 0}
+@media(max-width:720px){.brk{grid-template-columns:minmax(0,1fr);overflow:visible}.nflb{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.blink{animation:none!important}}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:.15}}
 .blink{animation:blink 1s steps(1) infinite}
@@ -407,6 +444,8 @@ footer .cspn{margin-inline-end:6px}
       <a class="navlink" href="#nba">NBA</a>
       <a class="navlink" href="#moments">Moments</a>
       <a class="navlink" href="#picks">Picks</a>
+      <a class="navlink" href="#articles">Articles</a>
+      <a class="navlink" href="#bracket">Bracket</a>
       <a class="navlink" href="#teams">Teams</a>
       <a class="navlink" href="#players">Players</a>
     </nav>
@@ -422,6 +461,8 @@ footer .cspn{margin-inline-end:6px}
 <script type="application/json" id="players">__PLAYERS__</script>
 <script type="application/json" id="finals">__FINALS__</script>
 <script type="application/json" id="teams">__TEAMS__</script>
+<script type="application/json" id="articles">__ARTICLES__</script>
+<script type="application/json" id="bracket">__BRACKET__</script>
 <script>
 {
 const DATA = JSON.parse(document.getElementById('data').textContent);
@@ -437,6 +478,9 @@ const fdate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month:
 const ftime = p => (p && p.kind === 'preview' && p.time) ? p.time + ' PM ET' + (p.tv ? ' on ' + p.tv : '') : '';
 const fwhen = p => fdate(p.date) + (ftime(p) ? ' · ' + ftime(p) : '');
 const byId = Object.fromEntries(DATA.map(p => [p.id, p]));
+const ARTICLES = JSON.parse(document.getElementById('articles').textContent || '[]').slice().sort((x, y) => y.date.localeCompare(x.date));
+const BRACKET = JSON.parse(document.getElementById('bracket').textContent || '{}');
+const artById = Object.fromEntries(ARTICLES.map(a => [a.id, a]));
 let state = {kind:'all', q:'', week:'all', player:'', pweek:'all', hw:0, tsort:'rec', tview:'div', tq:'', tteam:'', tleague:'nfl'};
 try { const k = localStorage.getItem('4i-kind'); if (k) state.kind = k; } catch(e) {}
 
@@ -732,6 +776,12 @@ function home() {
       <button class="btn" type="submit">Look up</button>
     </form>
   </div></section>
+  ${ARTICLES.length ? `<section class="band sec"><div class="wrap">
+    <h2>Articles</h2>
+    <p class="sub">My awards picks, the hot seat, and the big stories. <a href="#bracket">See the bracket →</a></p>
+    <div class="grid">${ARTICLES.slice(0, 3).map(acard).join('')}</div>
+    <p><a class="pastlink" href="#articles">All articles →</a></p>
+  </div></section>` : ''}
   <section class="band sec"><div class="wrap">
     <h2>Latest</h2>
     <p class="sub">${DATA.length} recaps and previews so far.</p>
@@ -1135,8 +1185,59 @@ function article(p) {
   </div></article>`;
 }
 
+const acard = a => `<a class="acard" href="#${a.id}"><span class="atag">${esc(a.tag)}</span><h3>${esc(a.title)}</h3><p>${esc(a.dek)}</p>${a.pick ? `<span class="apick">My pick: ${esc(a.pick)}</span>` : ''}<span class="meta" style="font-size:15px;color:var(--soft)">${fdate(a.date)}</span></a>`;
+function articlesPage() {
+  return `<section class="band sec"><div class="wrap">
+    <div class="arthero"><h1>Articles</h1><p>My takes on the stuff that isn't one game. Awards picks, coaches on the hot seat, and the biggest stories in football.</p></div>
+    <div class="grid">${ARTICLES.map(acard).join('')}</div>
+  </div></section>${signup()}`;
+}
+function artPage(a) {
+  const i = ARTICLES.indexOf(a), newer = ARTICLES[i - 1], older = ARTICLES[i + 1];
+  return `<article class="band"><div class="article">
+    <a class="back" href="#articles">← All articles</a>
+    <h1>${esc(a.title)}</h1>
+    <p class="dek">${esc(a.dek)}</p>
+    <div class="byline"><span class="chip ${a.cat}">${SPORT[a.cat] || 'NFL'}</span><span class="chip kind">${esc(a.tag)}</span><span>By Connor Stern · ${fdate(a.date)}</span><span class="aiby">AI-assisted sports analysis</span></div>
+    ${shareHTML({title: a.title, final: ''})}
+    ${a.paras.map(t => `<p class="body">${fmt(t)}</p>`).join('')}
+    ${a.pick ? `<p class="hook">My pick: ${esc(a.pick)}</p>` : ''}
+    ${a.id === 'super-bowl-pick-bills' || a.id === 'cfb-champion-georgia' ? '<p><a class="btn" href="#bracket">See the full bracket →</a></p>' : ''}
+    <nav class="prevnext" aria-label="More articles">
+      ${newer ? `<a class="back" href="#${newer.id}">← ${esc(newer.title)}</a>` : '<span></span>'}
+      ${older ? `<a class="back" href="#${older.id}">${esc(older.title)} →</a>` : ''}
+    </nav>
+  </div></article>`;
+}
+function bgame(g) {
+  const done = g.a.score != null;
+  const win = done ? (g.a.score > g.b.score ? g.a.team : g.b.team) : '';
+  const row = t => `<div class="bt ${done ? (t.team === win ? 'w' : 'l') : ''}"><span class="sd">${t.seed ? t.seed : ''}</span><span>${esc(t.team)}</span><span class="sc">${t.score != null ? t.score : ''}</span></div>`;
+  const pk = g.pick ? `<span class="bp ${done ? (g.pick === win ? 'ok' : 'no') : 'up'}">My pick: ${esc(g.pick)}${done ? (g.pick === win ? ' ✓' : ' ✗') : ''}</span>` : '';
+  const inner = `${g.bowl ? `<div class="bowl">${esc(g.bowl)}</div>` : ''}${row(g.a)}${row(g.b)}<div class="when">${esc(g.when || '')}</div>${pk}`;
+  return g.id && byId[g.id] ? `<a class="bg" href="#${g.id}">${inner}</a>` : `<div class="bg">${inner}</div>`;
+}
+function bracketPage() {
+  const v = state.bview || 'cfp', C = BRACKET.cfp || {rounds: []}, N = BRACKET.nfl || {conf: []};
+  const cfp = `<div class="brk" role="list">${C.rounds.map(r => `<div class="brk-col" role="listitem"><h3>${esc(r.name)}</h3><div class="brk-g">${r.games.map(bgame).join('')}</div></div>`).join('')}</div>
+    <div class="champ"><span>My pick to win it all</span><b>${esc(C.champ_pick || '')}</b><a href="#${C.pick_link}">Read why →</a></div>`;
+  const conf = c => { const s = c.seeds; const m = (x, y) => `<div class="bg"><div class="bt"><span class="sd">${x}</span><span>${esc(s[x-1][0])}</span><span class="sc">${esc(s[x-1][1])}</span></div><div class="bt"><span class="sd">${y}</span><span>${esc(s[y-1][0])}</span><span class="sc">${esc(s[y-1][1])}</span></div></div>`;
+    return `<div><h2>${esc(c.name)}</h2><ol class="seeds">${s.map((t, i) => `<li class="${i === 0 ? 'bye' : ''}"><span class="sn">${i + 1}</span><span>${esc(t[0])} ${t[2] ? `<small>· ${esc(t[2])}</small>` : ''}${i === 0 ? ' <small>· Bye</small>' : ''}</span><span>${esc(t[1])}</span></li>`).join('')}</ol>
+      <h3 style="margin:10px 0 4px">Wild card round</h3><div class="wc">${m(2,7)}${m(3,6)}${m(4,5)}</div><p class="hunt">${esc(c.hunt || '')}</p></div>`; };
+  const nfl = `<p class="sub">${esc(N.note || '')}</p><div class="nflb">${N.conf.map(conf).join('')}</div>
+    <div class="champ"><span>${esc(N.sb || '')}</span><span>My pick</span><b>${esc(N.sb_pick || '')}</b><a href="#${N.pick_link}">Read why →</a></div>`;
+  return `<section class="band sec"><div class="wrap">
+    <div class="arthero"><h1>Bracket</h1><p>The College Football Playoff and the NFL playoff picture, with my picks on every game. Tap a finished game for the recap.</p></div>
+    <div class="brk-tabs" role="group" aria-label="Bracket">${[['cfp','College Football Playoff'],['nfl','NFL Playoffs']].map(([k, l]) => `<button type="button" data-bview="${k}" aria-pressed="${v === k}">${l}</button>`).join('')}</div>
+    ${v === 'cfp' ? cfp : nfl}
+  </div></section>${signup()}`;
+}
+const setNav = h => document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#' + h ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
 function route() {
   const h = location.hash.slice(1) || 'home';
+  if (h === 'articles') { setNav('articles'); app.innerHTML = articlesPage(); document.title = 'Articles · 2 Minute Drill'; window.scrollTo(0, 0); return; }
+  if (artById[h]) { setNav('articles'); app.innerHTML = artPage(artById[h]); document.title = artById[h].title + ' · 2 Minute Drill'; window.scrollTo(0, 0); return; }
+  if (h === 'bracket') { setNav('bracket'); app.innerHTML = bracketPage(); document.title = 'Bracket · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (h === 'moments') {
     document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#moments' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
     app.innerHTML = momentsPage(); document.title = 'Crazy moments · 2 Minute Drill'; window.scrollTo(0, 0); return;
@@ -1175,6 +1276,8 @@ app.addEventListener('submit', e => {
   if (e.target.id === 'pform') { state.pweek = 'all'; state.player = document.getElementById('pq').value; fillPlayers(); }
 });
 app.addEventListener('click', e => {
+  const bv = e.target.closest('[data-bview]');
+  if (bv) { state.bview = bv.dataset.bview; app.innerHTML = bracketPage(); return; }
   const tl = e.target.closest('[data-tleague]');
   if (tl) { state.tleague = tl.dataset.tleague; state.tteam = ''; state.tsort = state.tleague === 'cfb' ? 'ap' : 'rec'; state.tview = state.tleague === 'cfb' ? 'league' : 'div'; app.innerHTML = teamsPage(); fillTeams(); return; }
   if (e.target.closest('[data-tclear]')) { state.tteam = ''; app.innerHTML = teamsPage(); fillTeams(); return; }
