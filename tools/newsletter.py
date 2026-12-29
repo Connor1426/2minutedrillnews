@@ -79,6 +79,7 @@ if kind == "saturday":
     body = ""
     if launch:
         rk, new = blob("rankings"), []
+        if blob("stadiums"): new.append(("teams", "Team pages", "Every NFL stadium in 3D, plus stats, recaps and previews for your team"))
         if blob("articles"): new.append(("articles", "Articles", "My MVP, my Super Bowl pick and the coaches on the hot seat"))
         if rk: new.append(("rankings", "Power Rankings", f"All 32 NFL teams in my order, {rk[0]['teams'][0]['team']} at the top"))
         if blob("bracket"): new.append(("bracket", "Bracket", "The college playoff and the NFL picture, with my picks"))
@@ -99,8 +100,8 @@ if kind == "saturday":
             body += head(f"{name} &middot; {len(L)} PREVIEW{'S' if len(L) > 1 else ''}") + block("".join(row(f"{SITE}/#{p['id']}", e(short_title(p)), (f"Pick: {e(p['pick'])}" if p.get("pick") and p.get("sport") != "nba" else "Read &rarr;")) for p in L))
     ttl, intro = "This weekend's previews are out", "Every game I'm watching this weekend, with the key stats, injuries, storylines and my pick. Tap a game to read it."
     if launch:
-        intro = "There are four new tabs on the site, and every game I'm watching this weekend is below. Tap anything to read it."
-        if not pv: ttl, intro = "New on 2 Minute Drill", "There are four new tabs on the site. Tap one to check it out."
+        intro = "There's a lot of new stuff on the site, like every NFL stadium in 3D, and every game I'm watching this weekend is below. Tap anything to read it."
+        if not pv: ttl, intro = "New on 2 Minute Drill", "There's a lot of new stuff on the site, like every NFL stadium in 3D. Tap one to check it out."
     subject = f"{ttl} ({today.strftime('%b')}. {today.day})" if not pv else f"This weekend's previews are out ({today.strftime('%b')}. {today.day})"
     content = shell("Every preview for this weekend is up, with my picks.", "SATURDAY &middot; PREVIEW DAY",
                     ttl, intro,
