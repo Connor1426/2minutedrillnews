@@ -4,25 +4,172 @@
   "champ_pick": "Georgia",
   "pick_link": "cfb-champion-georgia",
   "rounds": [
-   {"name": "First round", "games": [
-    {"a": {"seed": 8, "team": "BYU", "score": 31}, "b": {"seed": 9, "team": "Indiana", "score": 21}, "pick": "Indiana", "id": "cfp-first-round-indiana-vs-byu-recap", "when": "Final"},
-    {"a": {"seed": 11, "team": "Iowa", "score": 25}, "b": {"seed": 6, "team": "Tennessee", "score": 24}, "pick": "Tennessee", "id": "cfp-first-round-iowa-vs-tennessee-recap", "when": "Final"},
-    {"a": {"seed": 5, "team": "Texas", "score": 44}, "b": {"seed": 12, "team": "Boise State", "score": 18}, "pick": "Texas", "id": "cfp-first-round-boise-state-vs-texas-recap", "when": "Final"},
-    {"a": {"seed": 7, "team": "Miami", "score": 35}, "b": {"seed": 10, "team": "Texas Tech", "score": 33}, "pick": "Miami", "id": "cfp-first-round-texas-tech-vs-miami-recap", "when": "Final (2OT)"}
-   ]},
-   {"name": "Quarterfinals", "games": [
-    {"bowl": "Peach Bowl", "a": {"seed": 1, "team": "Georgia"}, "b": {"seed": 8, "team": "BYU"}, "when": "Fri, Jan. 1 · 4:00 PM ET · ABC/ESPN"},
-    {"bowl": "Rose Bowl", "a": {"seed": 4, "team": "Wake Forest"}, "b": {"seed": 5, "team": "Texas"}, "when": "Fri, Jan. 1 · 8:00 PM ET · ESPN"},
-    {"bowl": "Fiesta Bowl", "a": {"seed": 2, "team": "Utah"}, "b": {"seed": 7, "team": "Miami"}, "when": "Wed, Dec. 30 · 7:30 PM ET · TNT"},
-    {"bowl": "Cotton Bowl", "a": {"seed": 3, "team": "Notre Dame"}, "b": {"seed": 11, "team": "Iowa"}, "when": "Fri, Jan. 1 · Noon ET · TNT"}
-   ]},
-   {"name": "Semifinals", "games": [
-    {"bowl": "Orange Bowl", "a": {"team": "Peach winner"}, "b": {"team": "Rose winner"}, "when": "Thu, Jan. 14 · 7:30 PM ET · TNT"},
-    {"bowl": "Sugar Bowl", "a": {"team": "Fiesta winner"}, "b": {"team": "Cotton winner"}, "when": "Fri, Jan. 15 · 7:30 PM ET · ABC/ESPN"}
-   ]},
-   {"name": "National Championship", "games": [
-    {"bowl": "Allegiant Stadium, Las Vegas", "a": {"team": "Orange winner"}, "b": {"team": "Sugar winner"}, "when": "Mon, Jan. 25 · 7:30 PM ET · ABC/ESPN"}
-   ]}
+   {
+    "name": "First round",
+    "games": [
+     {
+      "a": {
+       "seed": 8,
+       "team": "BYU",
+       "score": 31
+      },
+      "b": {
+       "seed": 9,
+       "team": "Indiana",
+       "score": 21
+      },
+      "pick": "Indiana",
+      "id": "cfp-first-round-indiana-vs-byu-recap",
+      "when": "Final"
+     },
+     {
+      "a": {
+       "seed": 11,
+       "team": "Iowa",
+       "score": 25
+      },
+      "b": {
+       "seed": 6,
+       "team": "Tennessee",
+       "score": 24
+      },
+      "pick": "Tennessee",
+      "id": "cfp-first-round-iowa-vs-tennessee-recap",
+      "when": "Final"
+     },
+     {
+      "a": {
+       "seed": 5,
+       "team": "Texas",
+       "score": 44
+      },
+      "b": {
+       "seed": 12,
+       "team": "Boise State",
+       "score": 18
+      },
+      "pick": "Texas",
+      "id": "cfp-first-round-boise-state-vs-texas-recap",
+      "when": "Final"
+     },
+     {
+      "a": {
+       "seed": 7,
+       "team": "Miami",
+       "score": 35
+      },
+      "b": {
+       "seed": 10,
+       "team": "Texas Tech",
+       "score": 33
+      },
+      "pick": "Miami",
+      "id": "cfp-first-round-texas-tech-vs-miami-recap",
+      "when": "Final (2OT)"
+     }
+    ]
+   },
+   {
+    "name": "Quarterfinals",
+    "games": [
+     {
+      "bowl": "Peach Bowl",
+      "a": {
+       "seed": 1,
+       "team": "Georgia"
+      },
+      "b": {
+       "seed": 8,
+       "team": "BYU"
+      },
+      "when": "Fri, Jan. 1 · 4:00 PM ET · ABC/ESPN",
+      "pick": "Georgia",
+      "id": "cfp-quarterfinal-byu-vs-georgia-preview"
+     },
+     {
+      "bowl": "Rose Bowl",
+      "a": {
+       "seed": 4,
+       "team": "Wake Forest"
+      },
+      "b": {
+       "seed": 5,
+       "team": "Texas"
+      },
+      "when": "Fri, Jan. 1 · 8:00 PM ET · ESPN",
+      "pick": "Texas",
+      "id": "cfp-quarterfinal-texas-vs-wake-forest-preview"
+     },
+     {
+      "bowl": "Fiesta Bowl",
+      "a": {
+       "seed": 2,
+       "team": "Utah"
+      },
+      "b": {
+       "seed": 7,
+       "team": "Miami"
+      },
+      "when": "Wed, Dec. 30 · 7:30 PM ET · TNT",
+      "pick": "Miami",
+      "id": "cfp-quarterfinal-miami-vs-utah-preview"
+     },
+     {
+      "bowl": "Cotton Bowl",
+      "a": {
+       "seed": 3,
+       "team": "Notre Dame"
+      },
+      "b": {
+       "seed": 11,
+       "team": "Iowa"
+      },
+      "when": "Fri, Jan. 1 · Noon ET · TNT",
+      "pick": "Notre Dame",
+      "id": "cfp-quarterfinal-iowa-vs-notre-dame-preview"
+     }
+    ]
+   },
+   {
+    "name": "Semifinals",
+    "games": [
+     {
+      "bowl": "Orange Bowl",
+      "a": {
+       "team": "Peach winner"
+      },
+      "b": {
+       "team": "Rose winner"
+      },
+      "when": "Thu, Jan. 14 · 7:30 PM ET · TNT"
+     },
+     {
+      "bowl": "Sugar Bowl",
+      "a": {
+       "team": "Fiesta winner"
+      },
+      "b": {
+       "team": "Cotton winner"
+      },
+      "when": "Fri, Jan. 15 · 7:30 PM ET · ABC/ESPN"
+     }
+    ]
+   },
+   {
+    "name": "National Championship",
+    "games": [
+     {
+      "bowl": "Allegiant Stadium, Las Vegas",
+      "a": {
+       "team": "Orange winner"
+      },
+      "b": {
+       "team": "Sugar winner"
+      },
+      "when": "Mon, Jan. 25 · 7:30 PM ET · ABC/ESPN"
+     }
+    ]
+   }
   ]
  },
  "nfl": {
@@ -32,8 +179,88 @@
   "pick_link": "super-bowl-pick-bills",
   "sb": "Super Bowl LXI · Sun, Feb. 14 · SoFi Stadium, Inglewood · ABC/ESPN",
   "conf": [
-   {"name": "AFC", "seeds": [["Bills","13-2","East champs"],["Broncos","11-4","Clinched"],["Jaguars","11-4","South champs"],["Bengals","10-5",""],["Chiefs","10-5",""],["Steelers","8-6-1",""],["Patriots","8-7",""]], "hunt": "In the hunt: Browns 8-7"},
-   {"name": "NFC", "seeds": [["49ers","13-2","West champs"],["Bears","12-3","Clinched"],["Giants","8-5-1",""],["Panthers","9-6","South champs"],["Lions","11-3","Clinched"],["Vikings","10-5",""],["Seahawks","10-5",""]], "hunt": "In the hunt: Rams 8-7, Packers 8-7, Commanders 7-7-1"}
+   {
+    "name": "AFC",
+    "seeds": [
+     [
+      "Bills",
+      "13-2",
+      "East champs"
+     ],
+     [
+      "Broncos",
+      "11-4",
+      "Clinched"
+     ],
+     [
+      "Jaguars",
+      "11-4",
+      "South champs"
+     ],
+     [
+      "Bengals",
+      "10-5",
+      ""
+     ],
+     [
+      "Chiefs",
+      "10-5",
+      ""
+     ],
+     [
+      "Steelers",
+      "8-6-1",
+      ""
+     ],
+     [
+      "Patriots",
+      "8-7",
+      ""
+     ]
+    ],
+    "hunt": "In the hunt: Browns 8-7"
+   },
+   {
+    "name": "NFC",
+    "seeds": [
+     [
+      "49ers",
+      "13-2",
+      "West champs"
+     ],
+     [
+      "Bears",
+      "12-3",
+      "Clinched"
+     ],
+     [
+      "Giants",
+      "8-5-1",
+      ""
+     ],
+     [
+      "Panthers",
+      "9-6",
+      "South champs"
+     ],
+     [
+      "Lions",
+      "11-3",
+      "Clinched"
+     ],
+     [
+      "Vikings",
+      "10-5",
+      ""
+     ],
+     [
+      "Seahawks",
+      "10-5",
+      ""
+     ]
+    ],
+    "hunt": "In the hunt: Rams 8-7, Packers 8-7, Commanders 7-7-1"
+   }
   ]
  }
 }
