@@ -17,6 +17,7 @@ tp = os.path.join(here, "teams.json")
 teams = json.load(open(tp)) if os.path.exists(tp) else {"asof": "", "nfl": []}
 # articles.json: opinion pieces (Articles tab). bracket.json: CFP + NFL playoff bracket (Bracket tab)
 ap = os.path.join(here, "articles.json"); articles = json.load(open(ap)) if os.path.exists(ap) else []
+rp = os.path.join(here, "rankings.json"); rankings = json.load(open(rp)) if os.path.exists(rp) else []  # newest week first
 bp = os.path.join(here, "bracket.json"); bracket = json.load(open(bp)) if os.path.exists(bp) else {}
 
 # newest first; recaps before previews on the same day
@@ -61,7 +62,7 @@ for f in finals:
 def js(x):
     return json.dumps(x).replace("</", "<\\/")
 
-out = tpl.replace("__DATA__", js(data)).replace("__HIGHLIGHTS__", js(highlights)).replace("__PLAYERS__", js(sorted(names))).replace("__FINALS__", js(finals)).replace("__TEAMS__", js(teams)).replace("__ARTICLES__", js(articles)).replace("__BRACKET__", js(bracket))
+out = tpl.replace("__DATA__", js(data)).replace("__HIGHLIGHTS__", js(highlights)).replace("__PLAYERS__", js(sorted(names))).replace("__FINALS__", js(finals)).replace("__TEAMS__", js(teams)).replace("__ARTICLES__", js(articles)).replace("__BRACKET__", js(bracket)).replace("__RANKINGS__", js(rankings))
 open(os.path.join(here, "index.html"), "w").write(out)
 
 bad = [m["id"] for w in highlights for m in w["moments"] if m["id"] not in ids] + \

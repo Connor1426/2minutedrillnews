@@ -1,0 +1,168 @@
+[
+ {
+  "label": "After Week 16",
+  "date": "2026-12-29",
+  "teams": [
+   {
+    "team": "Bills",
+    "rec": "13-2",
+    "note": "Josh Allen needed **20 seconds** to beat Denver on Christmas. That's my Super Bowl pick and I'm not moving off it."
+   },
+   {
+    "team": "Bears",
+    "rec": "12-3",
+    "note": "It wasn't pretty against Green Bay, but they went **4 for 4 on fourth down** and found a way. They already beat the Lions once too."
+   },
+   {
+    "team": "49ers",
+    "rec": "13-2",
+    "note": "The offense only put up **9 points** in Kansas City and Purdy had 3 turnovers. One bad game doesn't drop them far, but it drops them."
+   },
+   {
+    "team": "Lions",
+    "rec": "12-3",
+    "note": "Gibbs is up to **20 rushing touchdowns**, but they almost let the Giants back in it. Sunday in Chicago is huge."
+   },
+   {
+    "team": "Chiefs",
+    "rec": "10-5",
+    "note": "They just held the best scoring team in the league to **9 points**. Nobody wants to play this defense in January."
+   },
+   {
+    "team": "Broncos",
+    "rec": "11-4",
+    "note": "Bo Nix threw for **311 yards** against the Bills and they still lost. They were one play away from being way higher."
+   },
+   {
+    "team": "Jaguars",
+    "rec": "11-4",
+    "note": "Lawrence is back and they already won the division. They let a bad Cowboys team hang around way too long though."
+   },
+   {
+    "team": "Seahawks",
+    "rec": "10-5",
+    "note": "That's **4 straight wins**, and Smith-Njigba now has **16 touchdown catches**. They are one of the hottest teams in the league."
+   },
+   {
+    "team": "Bengals",
+    "rec": "10-5",
+    "note": "Burrow threw **4 touchdowns** and leads the league with **36**. If the defense keeps forcing turnovers, look out."
+   },
+   {
+    "team": "Vikings",
+    "rec": "10-5",
+    "note": "They got shut out in the second half by Washington and have lost 2 straight. The defense is good but Cousins can't keep turning it over."
+   },
+   {
+    "team": "Panthers",
+    "rec": "9-6",
+    "note": "**5 interceptions** in Pittsburgh and 3 straight wins. They already locked up the NFC South and nobody is talking about them."
+   },
+   {
+    "team": "Packers",
+    "rec": "8-7",
+    "note": "Love threw for **270 yards** but they only ran for 33. They were a 2 point try away from tying the Bears."
+   },
+   {
+    "team": "Rams",
+    "rec": "8-7",
+    "note": "The offense disappeared after the first drive in Seattle and Stafford threw **2 picks**. They need help now."
+   },
+   {
+    "team": "Giants",
+    "rec": "8-6-1",
+    "note": "They went **1 for 12 on third down** and still had a shot in Detroit. The defense is for real, the quarterback spot is the problem."
+   },
+   {
+    "team": "Commanders",
+    "rec": "7-7-1",
+    "note": "They went into Minnesota and scored **17 unanswered** to win. Daniels had no turnovers and that's the difference."
+   },
+   {
+    "team": "Browns",
+    "rec": "8-7",
+    "note": "Shedeur got sacked **7 times** and they lost to a backup quarterback in overtime. That one could cost them the playoffs."
+   },
+   {
+    "team": "Patriots",
+    "rec": "8-7",
+    "note": "They lost **34-0** to the Jets with only **96 total yards**. I don't care that they beat the Chiefs the week before."
+   },
+   {
+    "team": "Steelers",
+    "rec": "8-6-1",
+    "note": "Will Howard threw **4 picks** and they scored 6 points. T.J. Watt can't do everything."
+   },
+   {
+    "team": "Texans",
+    "rec": "6-9",
+    "note": "Stroud took them **72 yards** to beat my Birds at the end. They are way better than their record, but it's too late."
+   },
+   {
+    "team": "Buccaneers",
+    "rec": "6-9",
+    "note": "Sean Tucker ran it **30 times for 125 yards** and they finally held on to the ball. Where was this all year?"
+   },
+   {
+    "team": "Jets",
+    "rec": "6-9",
+    "note": "Klubnik came off the bench for **260 yards and 2 touchdowns** and they won 34-0. They have won 2 straight by a lot."
+   },
+   {
+    "team": "Raiders",
+    "rec": "6-9",
+    "note": "Mendoza went **29 of 35** and Jeanty ran for **101 yards**. This is going to be a fun team next year."
+   },
+   {
+    "team": "Ravens",
+    "rec": "5-9-1",
+    "note": "Calais Campbell had **3 sacks** and they ruined Cleveland's week. Without Lamar that's about as good as it gets."
+   },
+   {
+    "team": "Cowboys",
+    "rec": "5-10",
+    "note": "Dak threw for **287 yards and 3 touchdowns** and they lost again. That's 4 straight."
+   },
+   {
+    "team": "Saints",
+    "rec": "5-10",
+    "note": "Rattler threw **3 touchdowns** in a 41-16 win. Two in a row, and they might have found something."
+   },
+   {
+    "team": "Falcons",
+    "rec": "4-11",
+    "note": "No Bijan, no Drake London and only **199 yards**. The best part was a 64 yard field goal."
+   },
+   {
+    "team": "Colts",
+    "rec": "4-11",
+    "note": "Richardson threw **4 interceptions** and they turned it over 5 times. You can't win like that."
+   },
+   {
+    "team": "Titans",
+    "rec": "3-12",
+    "note": "Ward threw for **225 yards** but they only scored 10. At least they are playing people close."
+   },
+   {
+    "team": "Eagles",
+    "rec": "4-11",
+    "note": "It hurts to put the Birds here, but they went **2 for 14 on third down** and that's 4 losses in a row."
+   },
+   {
+    "team": "Cardinals",
+    "rec": "4-11",
+    "note": "Beck threw **3 picks** and they gave up 41 to the Saints. They have lost 2 straight and neither one was close."
+   },
+   {
+    "team": "Chargers",
+    "rec": "3-12",
+    "note": "They needed a field goal with **1:35 left** to beat the worst team in the league. A win is a win I guess."
+   },
+   {
+    "team": "Dolphins",
+    "rec": "1-14",
+    "note": "**9 straight losses**. They hit the upright from 58 yards to lose this one, which sums up the whole season."
+   }
+  ]
+ }
+]

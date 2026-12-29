@@ -188,7 +188,7 @@ mark{background:#f3dc9f;color:#1a1200;border-radius:3px;padding:0 2px}
 .vsrc{font-size:14px;color:var(--soft)}
 footer{background:var(--turf2);color:#cfc8b6;text-align:center;font-size:15px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mlist li{grid-template-columns:minmax(0,1fr);gap:6px}nav{margin-inline-start:0}}
-@media(max-width:720px){.bar{gap:6px 10px;padding-block:8px}nav{width:100%;display:grid!important;grid-template-columns:repeat(5,1fr);gap:2px}.navlink{font-size:15px;padding:6px 4px;justify-content:center;min-height:40px}}
+@media(max-width:720px){.bar{gap:6px 10px;padding-block:8px}nav{width:100%;display:grid!important;grid-template-columns:repeat(4,1fr);gap:2px}.navlink{font-size:15px;padding:6px 4px;justify-content:center;min-height:40px}}
 .arthero{background:var(--turf2);color:var(--chalk);border-radius:14px;padding:22px 24px;margin:0 0 20px;border-bottom:4px solid var(--pylon)}
 .arthero h1{margin:0 0 6px;color:var(--chalk)}.arthero p{margin:0;opacity:.9}
 .acard{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:inherit;border-top:5px solid var(--pylon)}
@@ -218,6 +218,14 @@ a.bg:hover{border-color:var(--pylon)}
 .champ b{font:700 30px "Barlow Condensed",sans-serif;color:var(--pylon)}
 .champ a{color:var(--chalk);font-weight:700}
 .nflb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.prl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.prl li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.prl li.top{border-left:6px solid var(--pylon)}
+.prl .pn{font:700 38px/1 "Barlow Condensed",sans-serif;color:var(--goldtext);text-align:center}
+.prl h3{margin:0;font:700 26px/1.1 "Barlow Condensed",sans-serif;color:var(--ink)}
+.prl h3 small{font:600 16px "Share Tech Mono",monospace;color:var(--soft);margin-left:8px}
+.prl p{margin:4px 0 0;color:var(--ink)}
+.mv{font:700 15px "Share Tech Mono",monospace;margin-left:8px}.mv.up{color:var(--win)}.mv.dn{color:var(--lose)}.mv.eq{color:var(--soft)}
 .seeds{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
 .seeds li{display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:700}
 .seeds li.bye{border-left:5px solid var(--pylon)}
@@ -444,6 +452,7 @@ footer .cspn{margin-inline-end:6px}
       <a class="navlink" href="#nba">NBA</a>
       <a class="navlink" href="#moments">Moments</a>
       <a class="navlink" href="#picks">Picks</a>
+      <a class="navlink" href="#rankings">Rankings</a>
       <a class="navlink" href="#articles">Articles</a>
       <a class="navlink" href="#bracket">Bracket</a>
       <a class="navlink" href="#teams">Teams</a>
@@ -463,6 +472,7 @@ footer .cspn{margin-inline-end:6px}
 <script type="application/json" id="teams">__TEAMS__</script>
 <script type="application/json" id="articles">__ARTICLES__</script>
 <script type="application/json" id="bracket">__BRACKET__</script>
+<script type="application/json" id="rankings">__RANKINGS__</script>
 <script>
 {
 const DATA = JSON.parse(document.getElementById('data').textContent);
@@ -480,6 +490,7 @@ const fwhen = p => fdate(p.date) + (ftime(p) ? ' · ' + ftime(p) : '');
 const byId = Object.fromEntries(DATA.map(p => [p.id, p]));
 const ARTICLES = JSON.parse(document.getElementById('articles').textContent || '[]').slice().sort((x, y) => y.date.localeCompare(x.date));
 const BRACKET = JSON.parse(document.getElementById('bracket').textContent || '{}');
+const RANKS = JSON.parse(document.getElementById('rankings').textContent || '[]');
 const artById = Object.fromEntries(ARTICLES.map(a => [a.id, a]));
 let state = {kind:'all', q:'', week:'all', player:'', pweek:'all', hw:0, tsort:'rec', tview:'div', tq:'', tteam:'', tleague:'nfl'};
 try { const k = localStorage.getItem('4i-kind'); if (k) state.kind = k; } catch(e) {}
@@ -776,6 +787,12 @@ function home() {
       <button class="btn" type="submit">Look up</button>
     </form>
   </div></section>
+  ${RANKS.length ? `<section class="band sec"><div class="wrap">
+    <h2>NFL Power Rankings</h2>
+    <p class="sub">My top 5 ${esc(RANKS[0].label.toLowerCase().replace('week', 'Week'))}.</p>
+    <ol class="prl">${RANKS[0].teams.slice(0, 5).map((t, i) => `<li class="top"><span class="pn">${i + 1}</span><div><h3>${esc(t.team)}<small>${esc(t.rec)}</small></h3></div></li>`).join('')}</ol>
+    <p><a class="pastlink" href="#rankings">See all 32 →</a></p>
+  </div></section>` : ''}
   ${ARTICLES.length ? `<section class="band sec"><div class="wrap">
     <h2>Articles</h2>
     <p class="sub">My awards picks, the hot seat, and the big stories. <a href="#bracket">See the bracket →</a></p>
@@ -1232,9 +1249,22 @@ function bracketPage() {
     ${v === 'cfp' ? cfp : nfl}
   </div></section>${signup()}`;
 }
+function rankingsPage() {
+  const W = RANKS[Math.min(state.rweek || 0, RANKS.length - 1)], prev = RANKS[RANKS.indexOf(W) + 1];
+  if (!W) return '';
+  const was = prev ? Object.fromEntries(prev.teams.map((t, i) => [t.team, i])) : null;
+  const mv = (t, i) => { if (!was || was[t.team] == null) return ''; const d = was[t.team] - i; return d > 0 ? `<span class="mv up">▲ ${d}</span>` : d < 0 ? `<span class="mv dn">▼ ${-d}</span>` : '<span class="mv eq">same</span>'; };
+  return `<section class="band sec"><div class="wrap">
+    <div class="arthero"><h1>NFL Power Rankings</h1><p>All 32 teams, my order. ${esc(W.label)} · ${fdate(W.date)} · By Connor Stern</p></div>
+    ${RANKS.length > 1 ? `<div class="brk-tabs" role="group" aria-label="Week">${RANKS.map((w, i) => `<button type="button" data-rweek="${i}" aria-pressed="${w === W}">${esc(w.label)}</button>`).join('')}</div>` : ''}
+    <ol class="prl">${W.teams.map((t, i) => `<li class="${i < 5 ? 'top' : ''}"><span class="pn">${i + 1}</span><div><h3>${esc(t.team)}<small>${esc(t.rec)}</small>${mv(t, i)}</h3><p>${fmt(t.note)}</p></div></li>`).join('')}</ol>
+    <p class="aiby" style="margin-top:14px">AI-assisted sports analysis</p>
+  </div></section>${signup()}`;
+}
 const setNav = h => document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#' + h ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
 function route() {
   const h = location.hash.slice(1) || 'home';
+  if (h === 'rankings' && RANKS.length) { setNav('rankings'); app.innerHTML = rankingsPage(); document.title = 'NFL Power Rankings · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (h === 'articles') { setNav('articles'); app.innerHTML = articlesPage(); document.title = 'Articles · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (artById[h]) { setNav('articles'); app.innerHTML = artPage(artById[h]); document.title = artById[h].title + ' · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (h === 'bracket') { setNav('bracket'); app.innerHTML = bracketPage(); document.title = 'Bracket · 2 Minute Drill'; window.scrollTo(0, 0); return; }
@@ -1276,6 +1306,8 @@ app.addEventListener('submit', e => {
   if (e.target.id === 'pform') { state.pweek = 'all'; state.player = document.getElementById('pq').value; fillPlayers(); }
 });
 app.addEventListener('click', e => {
+  const rw = e.target.closest('[data-rweek]');
+  if (rw) { state.rweek = +rw.dataset.rweek; app.innerHTML = rankingsPage(); return; }
   const bv = e.target.closest('[data-bview]');
   if (bv) { state.bview = bv.dataset.bview; app.innerHTML = bracketPage(); return; }
   const tl = e.target.closest('[data-tleague]');

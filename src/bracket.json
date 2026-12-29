@@ -174,7 +174,7 @@
  },
  "nfl": {
   "title": "NFL Playoffs",
-  "note": "If the season ended today. Seeds after Week 16, before the Giants-Lions Monday night game.",
+  "note": "If the season ended today. Seeds after Week 16.",
   "sb_pick": "Bills",
   "pick_link": "super-bowl-pick-bills",
   "sb": "Super Bowl LXI · Sun, Feb. 14 · SoFi Stadium, Inglewood · ABC/ESPN",
@@ -234,18 +234,18 @@
       "Clinched"
      ],
      [
-      "Giants",
-      "8-5-1",
-      ""
-     ],
-     [
       "Panthers",
       "9-6",
       "South champs"
      ],
      [
+      "Giants",
+      "8-6-1",
+      ""
+     ],
+     [
       "Lions",
-      "11-3",
+      "12-3",
       "Clinched"
      ],
      [
