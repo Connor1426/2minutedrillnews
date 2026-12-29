@@ -24,21 +24,6 @@
      },
      {
       "a": {
-       "seed": 11,
-       "team": "Iowa",
-       "score": 25
-      },
-      "b": {
-       "seed": 6,
-       "team": "Tennessee",
-       "score": 24
-      },
-      "pick": "Tennessee",
-      "id": "cfp-first-round-iowa-vs-tennessee-recap",
-      "when": "Final"
-     },
-     {
-      "a": {
        "seed": 5,
        "team": "Texas",
        "score": 44
@@ -66,6 +51,21 @@
       "pick": "Miami",
       "id": "cfp-first-round-texas-tech-vs-miami-recap",
       "when": "Final (2OT)"
+     },
+     {
+      "a": {
+       "seed": 11,
+       "team": "Iowa",
+       "score": 25
+      },
+      "b": {
+       "seed": 6,
+       "team": "Tennessee",
+       "score": 24
+      },
+      "pick": "Tennessee",
+      "id": "cfp-first-round-iowa-vs-tennessee-recap",
+      "when": "Final"
      }
     ]
    },

@@ -228,6 +228,31 @@ h2.scd{font-size:18px!important;margin:22px 0 8px;font:700 18px "Share Tech Mono
 .prl h3 small{font:600 16px "Share Tech Mono",monospace;color:var(--soft);margin-left:8px}
 .prl p{margin:4px 0 0;color:var(--ink)}
 .mv{font:700 15px "Share Tech Mono",monospace;margin-left:8px}.mv.up{color:var(--win)}.mv.dn{color:var(--lose)}.mv.eq{color:var(--soft)}
+.tree-x{overflow-x:auto;padding:4px 2px 12px}
+.tree{--g:22px;--ln:var(--soft);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.15fr) repeat(3,minmax(0,1fr));gap:var(--g);min-width:1152px;min-height:560px}
+.tc{display:flex;flex-direction:column;min-width:0}
+.tc h3{margin:0;height:34px;font:700 14px "Share Tech Mono",monospace;text-transform:uppercase;color:var(--goldtext);text-align:center;white-space:nowrap}
+.tr{flex:1;display:grid;grid-auto-rows:1fr}
+.tm{position:relative;display:flex;align-items:center;padding:7px 0;min-width:0}
+.tm>*{width:100%;min-width:0;box-sizing:border-box}
+.tree .bg{padding:8px 9px;border:2px solid var(--line);border-left:4px solid var(--turf);border-radius:8px}
+.tree .bg.bye{border-left-color:var(--pylon)}
+.tree .bt{grid-template-columns:16px minmax(0,1fr) auto;gap:4px;font-size:15px;line-height:1.25}.tree .bt .sc{font-size:14px;letter-spacing:-.6px;white-space:nowrap}.tree .bt:has(.sd:empty){grid-template-columns:0 minmax(0,1fr) auto;gap:0}
+.tree .bg .when,.tree .bg .bowl{font-size:12.5px;line-height:1.3}
+.tree .bg .bp{font-size:12px}
+.tc.l .tm::after,.tc.r .tm::after,.tc.in .tm::before{content:"";position:absolute;border:0 solid var(--ln);width:calc(var(--g)/2)}
+.tc.l .tm::after{left:100%}.tc.r .tm::after{right:100%}
+.tc.l.in .tm::before{right:100%}.tc.r.in .tm::before{left:100%}
+.tc.one .tm::after,.tc.in .tm::before{top:calc(50% - 1px);border-top-width:2px}
+.tc.one:has(+ .mid) .tm::after,.mid + .tc.one .tm::after{width:var(--g)}
+.tc.pair .tm:nth-child(odd)::after{top:calc(50% - 1px);height:calc(50% + 1px);border-top-width:2px}
+.tc.pair .tm:nth-child(even)::after{bottom:calc(50% - 1px);height:calc(50% + 1px);border-bottom-width:2px}
+.tc.l.pair .tm::after{border-right-width:2px}.tc.r.pair .tm::after{border-left-width:2px}
+.fin{position:relative}.fin .bg{border-color:var(--pylon)}
+.cup{position:absolute;top:calc(100% + 14px);left:0;right:0;background:var(--turf);color:var(--chalk);border-radius:10px;padding:12px;text-align:center;display:grid;gap:2px;font-size:14px}
+.cup b{font:700 32px/1 "Barlow Condensed",sans-serif;color:var(--pylon)}.cup a{color:var(--chalk);font-weight:700}
+.swipe{display:none;margin:0 0 6px;color:var(--soft);font-size:15px}
+@media(max-width:1180px){.swipe{display:block}}
 .seeds{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
 .seeds li{display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:700}
 .seeds li.bye{border-left:5px solid var(--pylon)}
@@ -1241,17 +1266,34 @@ function bgame(g) {
 }
 function bracketPage() {
   const v = state.bview || 'cfp', C = BRACKET.cfp || {rounds: []}, N = BRACKET.nfl || {conf: []};
-  const cfp = `<div class="brk" role="list">${C.rounds.map(r => `<div class="brk-col" role="listitem"><h3>${esc(r.name)}</h3><div class="brk-g">${r.games.map(bgame).join('')}</div></div>`).join('')}</div>
-    <div class="champ"><span>My pick to win it all</span><b>${esc(C.champ_pick || '')}</b><a href="#${C.pick_link}">Read why →</a></div>`;
-  const conf = c => { const s = c.seeds; const m = (x, y) => `<div class="bg"><div class="bt"><span class="sd">${x}</span><span>${esc(s[x-1][0])}</span><span class="sc">${esc(s[x-1][1])}</span></div><div class="bt"><span class="sd">${y}</span><span>${esc(s[y-1][0])}</span><span class="sc">${esc(s[y-1][1])}</span></div></div>`;
-    return `<div><h2>${esc(c.name)}</h2><ol class="seeds">${s.map((t, i) => `<li class="${i === 0 ? 'bye' : ''}"><span class="sn">${i + 1}</span><span>${esc(t[0])} ${t[2] ? `<small>· ${esc(t[2])}</small>` : ''}${i === 0 ? ' <small>· Bye</small>' : ''}</span><span>${esc(t[1])}</span></li>`).join('')}</ol>
-      <h3 style="margin:10px 0 4px">Wild card round</h3><div class="wc">${m(2,7)}${m(3,6)}${m(4,5)}</div><p class="hunt">${esc(c.hunt || '')}</p></div>`; };
-  const nfl = `<p class="sub">${esc(N.note || '')}</p><div class="nflb">${N.conf.map(conf).join('')}</div>
-    <div class="champ"><span>${esc(N.sb || '')}</span><span>My pick</span><b>${esc(N.sb_pick || '')}</b><a href="#${N.pick_link}">Read why →</a></div>`;
+  const col = (name, games, cls) => `<div class="tc ${cls}"><h3>${esc(name)}</h3><div class="tr">${games.map(g => `<div class="tm">${g}</div>`).join('')}</div></div>`;
+  const tree = (label, L, mid, R) => `<p class="swipe" aria-hidden="true">Swipe sideways to see the whole bracket →</p><div class="tree-x" tabindex="0" role="region" aria-label="${label}"><div class="tree">${L.join('')}${mid}${R.join('')}</div></div>`;
+  let body = '';
+  if (v === 'cfp') {
+    const R = C.rounds.map(r => r.games.map(bgame)), [a, q, sf, f] = R, nm = ['First round', 'Quarterfinals', 'Semifinal'];
+    body = tree('College Football Playoff bracket',
+      [col(nm[0], a.slice(0, 2), 'l one'), col(nm[1], q.slice(0, 2), 'l pair in'), col(nm[2], sf.slice(0, 1), 'l one in')],
+      `<div class="tc mid"><h3>Championship</h3><div class="tr"><div class="tm"><div class="fin">${f[0]}<div class="cup"><span>My champion</span><b>${esc(C.champ_pick || '')}</b><a href="#${C.pick_link}">Read why →</a></div></div></div></div></div>`,
+      [col(nm[2], sf.slice(1), 'r one in'), col(nm[1], q.slice(2), 'r pair in'), col(nm[0], a.slice(2), 'r one')]);
+  } else {
+    const row = (n, t, r) => `<div class="bt"><span class="sd">${n}</span><span>${esc(t)}</span><span class="sc">${esc(r)}</span></div>`;
+    const side = (c, d) => {
+      const S = c.seeds, g = (x, y) => `<div class="bg">${row(x, S[x-1][0], S[x-1][1])}${row(y, S[y-1][0], S[y-1][1])}</div>`;
+      const w = [`<div class="bg bye">${row(1, S[0][0], S[0][1])}<div class="when">First round bye</div></div>`, g(4, 5), g(3, 6), g(2, 7)];
+      const dv = [`<div class="bg">${row(1, S[0][0], '')}${row('', 'Lowest seed left', '')}</div>`, `<div class="bg">${row('', 'Other winner', '')}${row('', 'Other winner', '')}</div>`];
+      const cc = [`<div class="bg"><div class="bowl">${esc(c.name)} title game</div>${row('', 'TBD', '')}${row('', 'TBD', '')}</div>`];
+      const out = [col(c.name + ' wild card', w, d + ' pair'), col('Divisional', dv, d + ' pair in'), col(c.name + ' title', cc, d + ' one in')];
+      return d === 'l' ? out : out.reverse();
+    };
+    const [A, F] = N.conf;
+    body = `<p class="sub">${esc(N.note || '')} The NFL reseeds after the wild card round, so the 1 seed always plays the lowest seed left.</p>` + tree('NFL playoff bracket', side(A, 'l'),
+      `<div class="tc mid"><h3>Super Bowl</h3><div class="tr"><div class="tm"><div class="fin"><div class="bg">${row('', 'AFC champ', '')}${row('', 'NFC champ', '')}<div class="when">${esc(N.sb || '')}</div></div><div class="cup"><span>My champion</span><b>${esc(N.sb_pick || '')}</b><a href="#${N.pick_link}">Read why →</a></div></div></div></div></div>`, side(F, 'r'))
+      + `<div class="nflb" style="margin-top:26px">${N.conf.map(c => `<div><h2>${esc(c.name)} seeds</h2><ol class="seeds">${c.seeds.map((t, i) => `<li class="${i === 0 ? 'bye' : ''}"><span class="sn">${i + 1}</span><span>${esc(t[0])} ${t[2] ? `<small>· ${esc(t[2])}</small>` : ''}</span><span>${esc(t[1])}</span></li>`).join('')}</ol><p class="hunt">${esc(c.hunt || '')}</p></div>`).join('')}</div>`;
+  }
   return `<section class="band sec"><div class="wrap">
-    <div class="arthero"><h1>Bracket</h1><p>The College Football Playoff and the NFL playoff picture, with my picks on every game. Tap a finished game for the recap.</p></div>
+    <div class="arthero"><h1>Bracket</h1><p>The College Football Playoff and the NFL playoff picture, with my picks. Tap a game to read about it.</p></div>
     <div class="brk-tabs" role="group" aria-label="Bracket">${[['cfp','College Football Playoff'],['nfl','NFL Playoffs']].map(([k, l]) => `<button type="button" data-bview="${k}" aria-pressed="${v === k}">${l}</button>`).join('')}</div>
-    ${v === 'cfp' ? cfp : nfl}
+    ${body}
   </div></section>${signup()}`;
 }
 function scoresPage() {
