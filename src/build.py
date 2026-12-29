@@ -18,6 +18,7 @@ teams = json.load(open(tp)) if os.path.exists(tp) else {"asof": "", "nfl": []}
 # articles.json: opinion pieces (Articles tab). bracket.json: CFP + NFL playoff bracket (Bracket tab)
 ap = os.path.join(here, "articles.json"); articles = json.load(open(ap)) if os.path.exists(ap) else []
 rp = os.path.join(here, "rankings.json"); rankings = json.load(open(rp)) if os.path.exists(rp) else []  # newest week first
+pp = os.path.join(here, "press.json"); press = json.load(open(pp)) if os.path.exists(pp) else []  # Press Room quotes; "take" is Connor's own reaction, never made up
 bp = os.path.join(here, "bracket.json"); bracket = json.load(open(bp)) if os.path.exists(bp) else {}
 
 # newest first; recaps before previews on the same day
@@ -62,13 +63,14 @@ for f in finals:
 def js(x):
     return json.dumps(x).replace("</", "<\\/")
 
-out = tpl.replace("__DATA__", js(data)).replace("__HIGHLIGHTS__", js(highlights)).replace("__PLAYERS__", js(sorted(names))).replace("__FINALS__", js(finals)).replace("__TEAMS__", js(teams)).replace("__ARTICLES__", js(articles)).replace("__BRACKET__", js(bracket)).replace("__RANKINGS__", js(rankings))
+out = tpl.replace("__DATA__", js(data)).replace("__HIGHLIGHTS__", js(highlights)).replace("__PLAYERS__", js(sorted(names))).replace("__FINALS__", js(finals)).replace("__TEAMS__", js(teams)).replace("__ARTICLES__", js(articles)).replace("__BRACKET__", js(bracket)).replace("__RANKINGS__", js(rankings)).replace("__PRESS__", js(press))
 open(os.path.join(here, "index.html"), "w").write(out)
 
 bad = [m["id"] for w in highlights for m in w["moments"] if m["id"] not in ids] + \
       [pw["link"] for w in highlights for pw in w["potw"] if pw["link"] not in ids] + \
       [w["gotw"]["id"] for w in highlights if w.get("gotw") and w["gotw"]["id"] not in ids] + \
-      [g["id"] for r in bracket.get("cfp", {}).get("rounds", []) for g in r["games"] if g.get("id") and g["id"] not in ids]
+      [g["id"] for r in bracket.get("cfp", {}).get("rounds", []) for g in r["games"] if g.get("id") and g["id"] not in ids] + \
+      [q["link"] for q in press if q.get("link") and q["link"] not in ids]
 print(len(finals), "extra finals for the ticker")
 print(len(articles), "articles"); print(len(data), "pieces,", len(highlights), "weeks of highlights")
 print("broken links:", bad or "none")

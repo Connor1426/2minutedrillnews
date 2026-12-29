@@ -1,0 +1,46 @@
+[
+ {
+  "who": "Josh Allen",
+  "role": "Bills QB",
+  "date": "2026-12-25",
+  "quote": "It felt like, in Christmas terms, the Grinch came.",
+  "context": "On DJ Moore leaving the Broncos game with a knee injury. Moore came back and caught the 46-yard winner with 1:10 left.",
+  "url": "https://buffalobills.com/news/gave-him-a-shot-inside-the-two-plays-that-sealed-buffalo-s-christmas-day-victory",
+  "source": "BuffaloBills.com",
+  "link": "bills-vs-broncos-recap",
+  "take": ""
+ },
+ {
+  "who": "Nick Sirianni",
+  "role": "Eagles coach",
+  "date": "2026-12-24",
+  "quote": "I feel bad about that. I put that on my shoulders.",
+  "context": "On Zach Ertz getting zero targets in the last home game, a 17-13 loss to the Texans. Ertz needed one catch to pass Harold Carmichael for the most in Eagles history.",
+  "url": "https://bleacherreport.com/articles/25548855-eagles-sirianni-takes-blame-zach-ertz-having-0-targets-chance-set-record-home-finale",
+  "source": "Bleacher Report",
+  "link": "texans-vs-eagles-recap",
+  "take": ""
+ },
+ {
+  "who": "Dan Campbell",
+  "role": "Lions coach",
+  "date": "2026-12-22",
+  "quote": "They're going to punch you in the face over and over and over.",
+  "context": "On the Giants, six days before they played on Monday night. The Lions won it 17-10.",
+  "url": "https://clutchpoints.com/nfl/detroit-lions/lions-news-dan-campbell-sends-warning-to-detroit-about-john-harbaugh",
+  "source": "ClutchPoints",
+  "link": "giants-vs-lions-recap",
+  "take": ""
+ },
+ {
+  "who": "Dak Prescott",
+  "role": "Cowboys QB",
+  "date": "2026-12-20",
+  "quote": "I think he's done solid.",
+  "context": "On coach Brian Schottenheimer, right after the loss to the Rams that knocked the Cowboys out of the playoff race.",
+  "url": "https://bleacherreport.com/articles/25547673-everything-dak-prescott-said-about-cowboys-being-eliminated-nfl-playoff-race-schottenheimer",
+  "source": "Bleacher Report",
+  "link": "cowboys-vs-rams-recap",
+  "take": ""
+ }
+]

@@ -73,9 +73,20 @@ if kind == "saturday":
     # previews for games from this Saturday through Monday
     lo, hi = today, today + dt.timedelta(days=2)
     pv = [p for p in DATA if p["kind"] == "preview" and p["sport"] in ("college", "nfl", "nba") and lo.isoformat() <= p["date"] <= hi.isoformat()]
-    if not pv:
+    launch = today == dt.date(2027, 1, 2)  # one time: the new tabs + the CFP quarterfinal finals
+    if not pv and not launch:
         print("NOTHING-NEW"); sys.exit(0)
     body = ""
+    if launch:
+        rk, new = blob("rankings"), []
+        if blob("articles"): new.append(("articles", "Articles", "My MVP, my Super Bowl pick and the coaches on the hot seat"))
+        if rk: new.append(("rankings", "Power Rankings", f"All 32 NFL teams in my order, {rk[0]['teams'][0]['team']} at the top"))
+        if blob("bracket"): new.append(("bracket", "Bracket", "The college playoff and the NFL picture, with my picks"))
+        if blob("press"): new.append(("press", "Press Room", "The best things players and coaches have said lately"))
+        body += head("NEW ON THE SITE") + block("".join(row(f"{SITE}/#{h}", f'{n}<br><span style="font-weight:normal;font-size:16px;color:#3c463f">{e(d)}</span>', "Open &rarr;") for h, n, d in new))
+        qf = sorted([p for p in DATA if p["kind"] == "recap" and p["sport"] == "college" and "2026-12-30" <= p["date"] <= "2027-01-01"], key=lambda p: p["date"])
+        if qf:
+            body += head("COLLEGE PLAYOFF QUARTERFINALS") + block("".join(row(f"{SITE}/#{p['id']}", e(plain(p["final"]).replace("Final score ", "").rstrip(".")), "&rarr;") for p in qf))
     W, Lo = pick_record()
     if any(p.get("pick") for p in pv):
         body += (f'<tr><td style="padding:16px 18px 0"><a href="{SITE}/#picks" style="display:block;background:#0b0f14;border-radius:12px;padding:14px 18px;text-decoration:none">'
@@ -86,11 +97,14 @@ if kind == "saturday":
         L = sorted([p for p in pv if p["sport"] == sp], key=lambda p: p["date"])
         if L:
             body += head(f"{name} &middot; {len(L)} PREVIEW{'S' if len(L) > 1 else ''}") + block("".join(row(f"{SITE}/#{p['id']}", e(short_title(p)), (f"Pick: {e(p['pick'])}" if p.get("pick") and p.get("sport") != "nba" else "Read &rarr;")) for p in L))
-    subject = f"This weekend's previews are out ({today.strftime('%b')}. {today.day})"
+    ttl, intro = "This weekend's previews are out", "Every game I'm watching this weekend, with the key stats, injuries, storylines and my pick. Tap a game to read it."
+    if launch:
+        intro = "There are four new tabs on the site, and every game I'm watching this weekend is below. Tap anything to read it."
+        if not pv: ttl, intro = "New on 2 Minute Drill", "There are four new tabs on the site. Tap one to check it out."
+    subject = f"{ttl} ({today.strftime('%b')}. {today.day})" if not pv else f"This weekend's previews are out ({today.strftime('%b')}. {today.day})"
     content = shell("Every preview for this weekend is up, with my picks.", "SATURDAY &middot; PREVIEW DAY",
-                    "This weekend's previews are out",
-                    "Every game I'm watching this weekend, with the key stats, injuries, storylines and my pick. Tap a game to read it.",
-                    body, "Read every preview", SITE)
+                    ttl, intro,
+                    body, "Read every preview" if pv else "Go to the site", SITE)
 else:
     # recaps for games from last Thursday through Sunday
     lo, hi = today - dt.timedelta(days=4), today - dt.timedelta(days=1)

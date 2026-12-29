@@ -190,6 +190,14 @@ footer{background:var(--turf2);color:#cfc8b6;text-align:center;font-size:15px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mlist li{grid-template-columns:minmax(0,1fr);gap:6px}nav{margin-inline-start:0}}
 @media(max-width:720px){.bar{gap:6px 10px;padding-block:8px}}
 .arthero{background:var(--turf2);color:var(--chalk);border-radius:14px;padding:22px 24px;margin:0 0 20px;border-bottom:4px solid var(--pylon)}
+.navlink{position:relative}.nw{position:absolute;top:-5px;right:0;font:700 11px/1 "Source Sans 3",sans-serif;background:var(--red);color:#fff;padding:2px 5px;border-radius:4px;letter-spacing:0;text-transform:none}
+.newb{background:var(--pylon);color:#1a1200;padding-block:22px}.newb h2{margin:0 0 12px;color:#1a1200}
+.newg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.newg a{display:block;background:var(--turf2);color:var(--chalk);border-radius:10px;padding:14px 16px;text-decoration:none}
+.newg a:hover{background:var(--turf)}.newg b{display:block;font:800 27px/1.1 "Barlow Condensed",sans-serif;color:var(--pylon);margin-bottom:4px}.newg span{font-size:16px;line-height:1.35;display:block}
+@media(max-width:900px){.newg{grid-template-columns:1fr 1fr}}
+.prs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}.pq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.pq blockquote{margin:0 0 12px;font:700 34px/1.1 "Barlow Condensed",sans-serif;color:var(--ink);text-wrap:balance}.pq p{margin:0 0 10px}.pq .who{color:var(--soft)}.pq .who b{color:var(--ink)}
+.pq .take{background:var(--turf);color:var(--chalk);border-radius:8px;padding:12px 14px}.pq .pl{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0}.pq .pl a{font-weight:700;color:inherit;padding-block:6px}
 .arthero h1{margin:0 0 6px;color:var(--chalk)}.arthero p{margin:0;opacity:.9}
 .acard{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:inherit;border-top:5px solid var(--pylon)}
 .acard:hover{transform:translateY(-2px)}
@@ -391,6 +399,7 @@ footer .cspn{margin-inline-end:6px}
 .tleague{display:inline-flex;margin:0 0 14px}
 .tpick{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px}
 .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.hero .btn.ghost{color:var(--chalk);border-color:var(--chalk)}
 .tlead{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
 .tcard{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--pylon);border-radius:10px;padding:18px 20px;margin:0 0 22px}
 .tcard h3{margin:0 0 12px;font-size:32px}.tcard h3 span{font:600 16px "Source Sans 3",sans-serif;color:var(--soft)}
@@ -479,7 +488,7 @@ footer .cspn{margin-inline-end:6px}
       <a class="navlink" href="#nfl">NFL</a>
       <a class="navlink" href="#college">College</a>
       <a class="navlink" href="#nba">NBA</a>
-      <a class="navlink" href="#scores">Scores</a>
+      <a class="navlink" href="#press">Press Room</a>
       <a class="navlink" href="#moments">Moments</a>
       <a class="navlink" href="#picks">Picks</a>
       <a class="navlink" href="#rankings">Rankings</a>
@@ -500,6 +509,7 @@ footer .cspn{margin-inline-end:6px}
 <script type="application/json" id="players">__PLAYERS__</script>
 <script type="application/json" id="finals">__FINALS__</script>
 <script type="application/json" id="teams">__TEAMS__</script>
+<script type="application/json" id="press">__PRESS__</script>
 <script type="application/json" id="articles">__ARTICLES__</script>
 <script type="application/json" id="bracket">__BRACKET__</script>
 <script type="application/json" id="rankings">__RANKINGS__</script>
@@ -518,6 +528,9 @@ const fdate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {month:
 const ftime = p => (p && p.kind === 'preview' && p.time) ? p.time + ' PM ET' + (p.tv ? ' on ' + p.tv : '') : '';
 const fwhen = p => fdate(p.date) + (ftime(p) ? ' · ' + ftime(p) : '');
 const byId = Object.fromEntries(DATA.map(p => [p.id, p]));
+const PRESS = JSON.parse(document.getElementById('press').textContent || '[]').slice().sort((x, y) => y.date.localeCompare(x.date));
+// "New" tags and the homepage strip take themselves down after this date
+const NEW_ON = new Date() < new Date('2027-01-11T00:00:00-05:00');
 const ARTICLES = JSON.parse(document.getElementById('articles').textContent || '[]').slice().sort((x, y) => y.date.localeCompare(x.date));
 const BRACKET = JSON.parse(document.getElementById('bracket').textContent || '{}');
 const RANKS = JSON.parse(document.getElementById('rankings').textContent || '[]');
@@ -794,6 +807,7 @@ function home() {
     </div>
     ${field}
   </div></section>
+  ${newStrip()}
   ${gameOfWeek(H)}
   <section class="band sec"><div class="wrap">
     <h2>Players of the week</h2>
@@ -831,7 +845,7 @@ function home() {
   </div></section>` : ''}
   <section class="band sec"><div class="wrap">
     <h2>Latest</h2>
-    <p class="sub">${DATA.length} recaps and previews so far.</p>
+    <p class="sub">${DATA.length} recaps and previews so far. <a href="#scores">See every final score →</a></p>
     <div class="grid">${latest.map(card).join('')}</div>
   </div></section>
   ${signup()}`;
@@ -1296,6 +1310,18 @@ function bracketPage() {
     ${body}
   </div></section>${signup()}`;
 }
+function pressPage() {
+  return `<section class="band sec"><div class="wrap">
+    <div class="arthero"><h1>Press Room</h1><p>The best things players and coaches have said lately.</p></div>
+    <div class="prs">${PRESS.map(q => `<article class="pq"><blockquote>“${esc(q.quote)}”</blockquote><p class="who"><b>${esc(q.who)}</b> ${esc(q.role)} · ${fdate(q.date)}</p><p>${esc(q.context)}</p>${q.take ? `<p class="take"><b>My take</b> ${esc(q.take)}</p>` : ''}<p class="pl">${q.link ? `<a href="#${q.link}">Read the recap →</a>` : ''}<a href="${esc(q.url)}" target="_blank" rel="noopener">From ${esc(q.source)}</a></p></article>`).join('')}</div>
+  </div></section>${signup()}`;
+}
+function newStrip() {
+  if (!NEW_ON) return '';
+  const top = RANKS[0] && RANKS[0].teams[0], q = PRESS[0];
+  const L = [['articles', 'Articles', 'My MVP, my Super Bowl pick and the hot seat'], ['rankings', 'Rankings', top ? `All 32 teams, ${top.team} at the top` : 'All 32 teams'], ['bracket', 'Bracket', 'The college playoff and the NFL picture, with my picks'], ['press', 'Press Room', q ? `What ${q.who} and others said lately` : 'The best quotes lately']];
+  return `<section class="band newb"><div class="wrap"><h2>New on the site</h2><div class="newg">${L.map(([h, n, d]) => `<a href="#${h}"><b>${n}</b><span>${esc(d)}</span></a>`).join('')}</div></div></section>`;
+}
 function scoresPage() {
   const f = state.sfilter || 'all', seen = new Set(), G = [];
   const add = (sport, date, w, ws, l, ls, ot, id) => { const k = [sport, date, w, l].join('|'); if (seen.has(k)) return; seen.add(k); G.push({sport, date, w, ws, l, ls, ot, id}); };
@@ -1324,9 +1350,11 @@ function rankingsPage() {
     <p class="aiby" style="margin-top:14px">AI-assisted sports analysis</p>
   </div></section>${signup()}`;
 }
+if (NEW_ON) ['press', 'rankings', 'articles', 'bracket'].forEach(h => { const a = document.querySelector(`.navlink[href="#${h}"]`); if (a) a.insertAdjacentHTML('beforeend', '<i class="nw">New</i>'); });
 const setNav = h => document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#' + h ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
 function route() {
   const h = location.hash.slice(1) || 'home';
+  if (h === 'press') { setNav('press'); app.innerHTML = pressPage(); document.title = 'Press Room · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (h === 'scores') { setNav('scores'); app.innerHTML = scoresPage(); document.title = 'Scores · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (h === 'rankings' && RANKS.length) { setNav('rankings'); app.innerHTML = rankingsPage(); document.title = 'NFL Power Rankings · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (h === 'articles') { setNav('articles'); app.innerHTML = articlesPage(); document.title = 'Articles · 2 Minute Drill'; window.scrollTo(0, 0); return; }
