@@ -188,7 +188,7 @@ mark{background:#f3dc9f;color:#1a1200;border-radius:3px;padding:0 2px}
 .vsrc{font-size:14px;color:var(--soft)}
 footer{background:var(--turf2);color:#cfc8b6;text-align:center;font-size:15px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mlist li{grid-template-columns:minmax(0,1fr);gap:6px}nav{margin-inline-start:0}}
-@media(max-width:720px){.bar{gap:6px 10px;padding-block:8px}nav{width:100%;display:grid!important;grid-template-columns:repeat(12,1fr);gap:2px}.navlink{grid-column:span 3}.navlink:nth-last-child(-n+3){grid-column:span 4}.navlink{font-size:15px;padding:6px 4px;justify-content:center;min-height:40px}}
+@media(max-width:720px){.bar{gap:6px 10px;padding-block:8px}}
 .arthero{background:var(--turf2);color:var(--chalk);border-radius:14px;padding:22px 24px;margin:0 0 20px;border-bottom:4px solid var(--pylon)}
 .arthero h1{margin:0 0 6px;color:var(--chalk)}.arthero p{margin:0;opacity:.9}
 .acard{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:inherit;border-top:5px solid var(--pylon)}
@@ -218,6 +218,8 @@ a.bg:hover{border-color:var(--pylon)}
 .champ b{font:700 30px "Barlow Condensed",sans-serif;color:var(--pylon)}
 .champ a{color:var(--chalk);font-weight:700}
 .nflb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+h2.scd{font-size:18px!important;margin:22px 0 8px;font:700 18px "Share Tech Mono",monospace;color:var(--goldtext)}
+.scg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .prl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .prl li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
 .prl li.top{border-left:6px solid var(--pylon)}
@@ -399,7 +401,9 @@ footer .cspn{margin-inline-end:6px}
 .pickchip{display:inline-block;margin:6px 0 14px;padding:8px 14px;border-radius:8px;background:#1e4a34;color:#fff;font-weight:800;text-decoration:none}
 @media(max-width:560px){.pk-hero{grid-template-columns:1fr}.pk-rec{font-size:54px}}
 .aidisc{margin:22px 0 0;padding-top:10px;border-top:1px solid rgba(0,0,0,.12);font-size:13px;opacity:.65;font-style:italic}
-@media(min-width:721px){.bar nav{display:flex;flex-wrap:nowrap;gap:4px}.navlink{flex:1 1 0;justify-content:center;white-space:nowrap;padding-inline:2px;font-size:clamp(14px,1.65vw,20px)}}
+@media(min-width:1001px){.bar nav{display:flex;flex-wrap:nowrap;gap:0;justify-content:space-between}.navlink{white-space:nowrap;padding-inline:12px}}
+@media(max-width:1000px){.bar nav{display:grid!important;grid-template-columns:repeat(6,1fr);gap:4px}.navlink{justify-content:center;white-space:nowrap;padding:6px 4px;font-size:18px;min-height:42px}}
+@media(max-width:560px){.bar nav{grid-template-columns:repeat(4,1fr);gap:2px}.navlink{font-size:16px;min-height:40px}}
 .aiby{font-size:13px;font-style:italic;opacity:.7}
 
 /* sign-up popup */
@@ -450,6 +454,7 @@ footer .cspn{margin-inline-end:6px}
       <a class="navlink" href="#nfl">NFL</a>
       <a class="navlink" href="#college">College</a>
       <a class="navlink" href="#nba">NBA</a>
+      <a class="navlink" href="#scores">Scores</a>
       <a class="navlink" href="#moments">Moments</a>
       <a class="navlink" href="#picks">Picks</a>
       <a class="navlink" href="#rankings">Rankings</a>
@@ -1249,6 +1254,22 @@ function bracketPage() {
     ${v === 'cfp' ? cfp : nfl}
   </div></section>${signup()}`;
 }
+function scoresPage() {
+  const f = state.sfilter || 'all', seen = new Set(), G = [];
+  const add = (sport, date, w, ws, l, ls, ot, id) => { const k = [sport, date, w, l].join('|'); if (seen.has(k)) return; seen.add(k); G.push({sport, date, w, ws, l, ls, ot, id}); };
+  DATA.filter(p => p.kind === 'recap').forEach(p => { const m = (p.final || '').replace(/\*\*/g, '').match(/^Final score (.+?) (\d+),? (.+?) (\d+)\s*(\(.+?\))?/); if (m) add(p.sport, p.date, m[1], +m[2], m[3], +m[4], (m[5] || '').replace(/[()]/g, ''), p.id); });
+  let X = []; try { X = JSON.parse(document.getElementById('finals').textContent) || []; } catch (e) {}
+  X.forEach(x => add(x.sport, x.date, x.winner, x.ws, x.loser, x.ls, x.ot || '', ''));
+  const L = G.filter(g => f === 'all' || g.sport === f).sort((a, b) => b.date.localeCompare(a.date));
+  const days = [...new Set(L.map(g => g.date))], n = state.sdays || 14, tie = g => g.ws === g.ls;
+  const card = g => { const inner = `<div class="bowl">${SPORT[g.sport]} · Final${g.ot ? ' (' + esc(g.ot) + ')' : ''}</div><div class="bt ${tie(g) ? '' : 'w'}"><span></span><span>${esc(g.w)}</span><span class="sc">${g.ws}</span></div><div class="bt ${tie(g) ? '' : 'l'}"><span></span><span>${esc(g.l)}</span><span class="sc">${g.ls}</span></div>${g.id ? '<div class="when">Read the recap →</div>' : ''}`; return g.id ? `<a class="bg" href="#${g.id}">${inner}</a>` : `<div class="bg">${inner}</div>`; };
+  return `<section class="band sec"><div class="wrap">
+    <div class="arthero"><h1>Scores</h1><p>Every final I've covered this season. Tap a game for the recap.</p></div>
+    <div class="brk-tabs" role="group" aria-label="Sport">${[['all', 'All'], ['nfl', 'NFL'], ['college', 'College'], ['nba', 'NBA']].map(([k, l]) => `<button type="button" data-sfilter="${k}" aria-pressed="${f === k}">${l}</button>`).join('')}</div>
+    ${days.slice(0, n).map(d => `<h2 class="scd">${fdate(d)}</h2><div class="scg">${L.filter(g => g.date === d).map(card).join('')}</div>`).join('')}
+    ${days.length > n ? '<p style="margin-top:20px"><button type="button" class="btn" data-smore>Show older games</button></p>' : ''}
+  </div></section>${signup()}`;
+}
 function rankingsPage() {
   const W = RANKS[Math.min(state.rweek || 0, RANKS.length - 1)], prev = RANKS[RANKS.indexOf(W) + 1];
   if (!W) return '';
@@ -1264,6 +1285,7 @@ function rankingsPage() {
 const setNav = h => document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#' + h ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
 function route() {
   const h = location.hash.slice(1) || 'home';
+  if (h === 'scores') { setNav('scores'); app.innerHTML = scoresPage(); document.title = 'Scores · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (h === 'rankings' && RANKS.length) { setNav('rankings'); app.innerHTML = rankingsPage(); document.title = 'NFL Power Rankings · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (h === 'articles') { setNav('articles'); app.innerHTML = articlesPage(); document.title = 'Articles · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (artById[h]) { setNav('articles'); app.innerHTML = artPage(artById[h]); document.title = artById[h].title + ' · 2 Minute Drill'; window.scrollTo(0, 0); return; }
@@ -1306,6 +1328,9 @@ app.addEventListener('submit', e => {
   if (e.target.id === 'pform') { state.pweek = 'all'; state.player = document.getElementById('pq').value; fillPlayers(); }
 });
 app.addEventListener('click', e => {
+  const sf = e.target.closest('[data-sfilter]');
+  if (sf) { state.sfilter = sf.dataset.sfilter; state.sdays = 14; app.innerHTML = scoresPage(); return; }
+  if (e.target.closest('[data-smore]')) { state.sdays = (state.sdays || 14) + 30; app.innerHTML = scoresPage(); return; }
   const rw = e.target.closest('[data-rweek]');
   if (rw) { state.rweek = +rw.dataset.rweek; app.innerHTML = rankingsPage(); return; }
   const bv = e.target.closest('[data-bview]');
