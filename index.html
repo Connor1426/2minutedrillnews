@@ -25,7 +25,7 @@ h1,h2,h3,.brand,.chip,.navlink,.btn{font-family:"Barlow Condensed","Arial Narrow
 html{scroll-padding-top:72px}
 /* nav */
 header{position:sticky;top:0;z-index:5;background:var(--turf2);color:var(--chalk);border-bottom:3px solid var(--pylon)}
-.bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.bar{margin:0;display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px max(5vw,16px,calc((100% - 1240px)/2))}
 .brand{font-weight:800;font-size:26px;letter-spacing:.5px;text-decoration:none;display:flex;align-items:center;gap:8px}
 .brand svg{width:26px;height:26px}
 nav{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
@@ -188,7 +188,7 @@ mark{background:#f3dc9f;color:#1a1200;border-radius:3px;padding:0 2px}
 .vsrc{font-size:14px;color:var(--soft)}
 footer{background:var(--turf2);color:#cfc8b6;text-align:center;font-size:15px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mlist li{grid-template-columns:minmax(0,1fr);gap:6px}nav{margin-inline-start:0}}
-@media(max-width:720px){.bar{gap:6px 10px;padding-block:8px}nav{width:100%;display:grid!important;grid-template-columns:repeat(4,1fr);gap:2px}.navlink{font-size:15px;padding:6px 4px;justify-content:center;min-height:40px}}
+@media(max-width:720px){.bar{gap:6px 10px;padding-block:8px}nav{width:100%;display:grid!important;grid-template-columns:repeat(12,1fr);gap:2px}.navlink{grid-column:span 3}.navlink:nth-last-child(-n+3){grid-column:span 4}.navlink{font-size:15px;padding:6px 4px;justify-content:center;min-height:40px}}
 .arthero{background:var(--turf2);color:var(--chalk);border-radius:14px;padding:22px 24px;margin:0 0 20px;border-bottom:4px solid var(--pylon)}
 .arthero h1{margin:0 0 6px;color:var(--chalk)}.arthero p{margin:0;opacity:.9}
 .acard{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;color:inherit;border-top:5px solid var(--pylon)}
@@ -399,7 +399,7 @@ footer .cspn{margin-inline-end:6px}
 .pickchip{display:inline-block;margin:6px 0 14px;padding:8px 14px;border-radius:8px;background:#1e4a34;color:#fff;font-weight:800;text-decoration:none}
 @media(max-width:560px){.pk-hero{grid-template-columns:1fr}.pk-rec{font-size:54px}}
 .aidisc{margin:22px 0 0;padding-top:10px;border-top:1px solid rgba(0,0,0,.12);font-size:13px;opacity:.65;font-style:italic}
-@media(min-width:721px){nav{flex-wrap:nowrap}.navlink{white-space:nowrap}}
+@media(min-width:721px){.bar nav{display:flex;flex-wrap:nowrap;gap:4px}.navlink{flex:1 1 0;justify-content:center;white-space:nowrap;padding-inline:2px;font-size:clamp(14px,1.65vw,20px)}}
 .aiby{font-size:13px;font-style:italic;opacity:.7}
 
 /* sign-up popup */
