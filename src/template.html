@@ -192,9 +192,9 @@ footer{background:var(--turf2);color:#cfc8b6;text-align:center;font-size:15px}
 .arthero{background:var(--turf2);color:var(--chalk);border-radius:14px;padding:22px 24px;margin:0 0 20px;border-bottom:4px solid var(--pylon)}
 .navlink{position:relative}.nw{position:absolute;top:-5px;right:0;font:700 11px/1 "Source Sans 3",sans-serif;background:var(--red);color:#fff;padding:2px 5px;border-radius:4px;letter-spacing:0;text-transform:none}
 .newb{background:var(--pylon);color:#1a1200;padding-block:22px}.newb h2{margin:0 0 12px;color:#1a1200}
-.newg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.newg a{display:block;background:var(--turf2);color:var(--chalk);border-radius:10px;padding:14px 16px;text-decoration:none}
+.newg{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.newg a{display:block;background:var(--turf2);color:var(--chalk);border-radius:10px;padding:14px 16px;text-decoration:none}
 .newg a:hover{background:var(--turf)}.newg b{display:block;font:800 27px/1.1 "Barlow Condensed",sans-serif;color:var(--pylon);margin-bottom:4px}.newg span{font-size:16px;line-height:1.35;display:block}
-@media(max-width:900px){.newg{grid-template-columns:1fr 1fr}}
+@media(max-width:1000px){.newg{grid-template-columns:1fr 1fr}.newg a:last-child:nth-child(odd){grid-column:1/-1}}
 .prs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}.pq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
 .pq blockquote{margin:0 0 12px;font:700 34px/1.1 "Barlow Condensed",sans-serif;color:var(--ink);text-wrap:balance}.pq p{margin:0 0 10px}.pq .who{color:var(--soft)}.pq .who b{color:var(--ink)}
 .pq .take{background:var(--turf);color:var(--chalk);border-radius:8px;padding:12px 14px}.pq .pl{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0}.pq .pl a{font-weight:700;color:inherit;padding-block:6px}
@@ -463,6 +463,30 @@ footer .cspn{margin-inline-end:6px}
 .xstrand i{position:absolute;top:6px;width:9px;height:13px;margin-left:-4.5px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 8px 2px var(--c),inset -2px -2px 0 rgba(0,0,0,.18);animation:twinkle 1.6s ease-in-out infinite}
 .xstrand i::before{content:"";position:absolute;left:2px;top:-4px;width:5px;height:5px;border-radius:1px;background:#3b4a40}
 @media (prefers-reduced-motion:reduce){.xb,.xstrand i{animation:none}}
+/* team pages + 3D stadiums (models live in /stadium) */
+.tlk{color:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--pylon);text-decoration-thickness:2px;text-underline-offset:3px}
+.tlk:hover{text-decoration-thickness:3px}.tlk:focus-visible{outline:3px solid var(--pylon);outline-offset:2px;border-radius:3px}
+.sstrip .tlk,.bt .tlk{padding-block:6px}
+.prgo{display:inline-block;margin-top:10px;background:var(--pylon);color:#1a1200;font:700 18px "Barlow Condensed",sans-serif;padding:9px 14px;border-radius:9px;text-decoration:none}.prgo:hover{filter:brightness(1.08)}
+.tgrid{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}.tgrid a{min-height:44px;display:flex;align-items:center;padding:6px 15px;border-radius:9px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--tc);font:700 19px "Barlow Condensed",sans-serif;text-decoration:none}.tgrid a:hover{border-color:var(--tc)}
+.tphead{background:var(--tc);color:var(--tx);padding:22px max(5vw,16px)}.tphead .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.tphead h1{margin:0;font-size:clamp(46px,8vw,92px);line-height:.88;color:inherit}.tphead p{margin:8px 0 0;font-size:19px;font-weight:600}
+.tphead a.tprk{flex:none;text-align:center;text-decoration:none;font-weight:600;font-size:15px;line-height:1.15;width:110px}.tphead .tprk b{display:block;font:800 clamp(56px,7vw,80px)/.85 "Barlow Condensed",sans-serif;margin-bottom:6px}
+.s3-sd{position:relative;height:clamp(360px,66vh,680px);background:linear-gradient(#3f86d8,#cfe3f5 70%);overflow:hidden}
+.s3-sg{position:absolute;inset:0;opacity:0;transition:opacity .5s}.s3-sd.rdy .s3-sg{opacity:1}
+.s3-sl{position:absolute;inset:0;margin:0;display:grid;place-items:center;font-weight:700;color:#10291a;text-align:center;padding:20px}.s3-sd.rdy .s3-sl{display:none}
+.s3-sc{position:absolute;left:0;right:0;bottom:12px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0 12px;pointer-events:none}
+.s3-sr{display:flex;gap:4px;background:rgba(12,31,20,.9);border-radius:12px;padding:4px;pointer-events:auto}
+.s3-sr button,.s3-sf{min-height:44px;min-width:76px;padding:0 12px;border:0;border-radius:9px;background:transparent;color:#f5efe2;font:700 16px "Source Sans 3",sans-serif;cursor:pointer}.s3-sr button[aria-pressed=true]{background:#e3a72f;color:#1a1200}
+.s3-sf{position:absolute;right:12px;top:12px;background:rgba(12,31,20,.9)}
+.s3-sd:not(.rdy) .s3-sc,.s3-sd:not(.rdy) .s3-sf{display:none}
+.s3-sd.big{position:fixed;inset:0;height:auto;z-index:8000}
+@media(max-width:560px){.s3-sd{height:clamp(340px,56vh,430px)}.s3-sr{width:100%}.s3-sr button{flex:1;min-width:0;padding:0 4px}}
+.fct{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}.fct div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.fct small{display:block;color:var(--soft)}.fct b{font-size:18px;line-height:1.25;display:block}
+@media(max-width:720px){.fct{grid-template-columns:1fr 1fr}}
+.gml{list-style:none;margin:0 0 8px;padding:0}.gml a{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none}.gml a:hover .go{text-decoration:underline}
+.gml i{font:800 24px/44px "Barlow Condensed",sans-serif;text-align:center;border-radius:9px;color:#fff;background:#5e675f}.gml i.W{background:#226b40}.gml i.L{background:#a93b25}.gml b{display:block}.gml small{color:var(--soft)}.gml .go{font:800 27px "Barlow Condensed",sans-serif}
+.tpage h2{margin-top:30px}.tpage h2:first-child{margin-top:0}.tpage .tcard h3,.tpage .tmore{display:none}
 #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
 </style>
 </head>
@@ -513,6 +537,7 @@ footer .cspn{margin-inline-end:6px}
 <script type="application/json" id="articles">__ARTICLES__</script>
 <script type="application/json" id="bracket">__BRACKET__</script>
 <script type="application/json" id="rankings">__RANKINGS__</script>
+<script type="application/json" id="stadiums">__STADIUMS__</script>
 <script>
 {
 const DATA = JSON.parse(document.getElementById('data').textContent);
@@ -1019,6 +1044,9 @@ function teamsPage() {
   return `<section class="band sec"><div class="wrap">
     <h2>${IS_NBA() ? 'NBA team stats' : IS_CFB() ? 'College Top 25 team stats' : 'NFL team stats'}</h2>
     <div class="seg tleague" role="group" aria-label="Pick a league">${[['nfl','NFL'],['cfb','College Top 25'],['nba','NBA']].map(([k, n]) => `<button type="button" data-tleague="${k}" aria-pressed="${state.tleague === k}">${n}</button>`).join('')}</div>
+    <h3 style="margin:18px 0 8px;font-size:26px">${IS_NBA() || IS_CFB() ? 'Team pages' : 'Team pages and 3D stadiums'}</h3>
+    <div class="tgrid">${teamNames(state.tleague === 'cfb' ? 'college' : state.tleague).sort().map(n => `<a href="#${tslug(n)}" style="--tc:${teamColor(n)}">${esc(n)}</a>`).join('')}</div>
+    <h3 style="margin:0 0 4px;font-size:26px">Compare the stats</h3>
     <p class="sub">Pick a team to see where it ranks in every category, or tap a column to sort ${IS_CFB() ? 'the Top 25' : 'the whole league'}. ${esc((IS_NBA() ? TEAMS.nba_label : IS_CFB() ? TEAMS.cfb_label : TEAMS.label) || '')}</p>
     <form class="tpick" id="tform"><input class="search" id="tteam" list="tlist" type="search" placeholder="Search a team, like ${IS_NBA() ? 'Lakers' : IS_CFB() ? 'Georgia' : 'Eagles'}" aria-label="Search a team" value="${esc(state.tteam)}" autocomplete="off"><datalist id="tlist">${L.map(x => `<option value="${esc(x.team)}">`).join('')}</datalist><button class="btn" type="submit">Show stats</button>${pick ? `<button class="btn ghost" type="button" data-tclear>Show ${IS_CFB() ? 'Top 25' : 'league'} leaders</button>` : ''}</form>
     <div class="tlead">${cards}</div>
@@ -1305,7 +1333,7 @@ function bracketPage() {
       + `<div class="nflb" style="margin-top:26px">${N.conf.map(c => `<div><h2>${esc(c.name)} seeds</h2><ol class="seeds">${c.seeds.map((t, i) => `<li class="${i === 0 ? 'bye' : ''}"><span class="sn">${i + 1}</span><span>${esc(t[0])} ${t[2] ? `<small>· ${esc(t[2])}</small>` : ''}</span><span>${esc(t[1])}</span></li>`).join('')}</ol><p class="hunt">${esc(c.hunt || '')}</p></div>`).join('')}</div>`;
   }
   return `<section class="band sec"><div class="wrap">
-    <div class="arthero"><h1>Bracket</h1><p>The College Football Playoff and the NFL playoff picture, with my picks. Tap a game to read about it.</p></div>
+    <div class="arthero"><h1>Bracket</h1><p>The College Football Playoff and the NFL playoff picture, with my picks. Tap a game to read about it, or a team to see its page.</p></div>
     <div class="brk-tabs" role="group" aria-label="Bracket">${[['cfp','College Football Playoff'],['nfl','NFL Playoffs']].map(([k, l]) => `<button type="button" data-bview="${k}" aria-pressed="${v === k}">${l}</button>`).join('')}</div>
     ${body}
   </div></section>${signup()}`;
@@ -1319,7 +1347,7 @@ function pressPage() {
 function newStrip() {
   if (!NEW_ON) return '';
   const top = RANKS[0] && RANKS[0].teams[0], q = PRESS[0];
-  const L = [['articles', 'Articles', 'My MVP, my Super Bowl pick and the hot seat'], ['rankings', 'Rankings', top ? `All 32 teams, ${top.team} at the top` : 'All 32 teams'], ['bracket', 'Bracket', 'The college playoff and the NFL picture, with my picks'], ['press', 'Press Room', q ? `What ${q.who} and others said lately` : 'The best quotes lately']];
+  const L = [['articles', 'Articles', 'My MVP, my Super Bowl pick and the hot seat'], ['rankings', 'Rankings', top ? `All 32 teams, ${top.team} at the top` : 'All 32 teams'], ['bracket', 'Bracket', 'The college playoff and the NFL picture, with my picks'], ['teams', 'Team pages', 'Every NFL stadium in 3D, plus stats and recaps for your team'], ['press', 'Press Room', q ? `What ${q.who} and others said lately` : 'The best quotes lately']];
   return `<section class="band newb"><div class="wrap"><h2>New on the site</h2><div class="newg">${L.map(([h, n, d]) => `<a href="#${h}"><b>${n}</b><span>${esc(d)}</span></a>`).join('')}</div></div></section>`;
 }
 function scoresPage() {
@@ -1344,15 +1372,139 @@ function rankingsPage() {
   const was = prev ? Object.fromEntries(prev.teams.map((t, i) => [t.team, i])) : null;
   const mv = (t, i) => { if (!was || was[t.team] == null) return ''; const d = was[t.team] - i; return d > 0 ? `<span class="mv up">▲ ${d}</span>` : d < 0 ? `<span class="mv dn">▼ ${-d}</span>` : '<span class="mv eq">same</span>'; };
   return `<section class="band sec"><div class="wrap">
-    <div class="arthero"><h1>NFL Power Rankings</h1><p>All 32 teams, my order. ${esc(W.label)} · ${fdate(W.date)} · By Connor Stern</p></div>
+    <div class="arthero"><h1>NFL Power Rankings</h1><p>All 32 teams, my order. Tap any team for its page and its stadium in 3D. ${esc(W.label)} · ${fdate(W.date)} · By Connor Stern</p></div>
     ${RANKS.length > 1 ? `<div class="brk-tabs" role="group" aria-label="Week">${RANKS.map((w, i) => `<button type="button" data-rweek="${i}" aria-pressed="${w === W}">${esc(w.label)}</button>`).join('')}</div>` : ''}
-    <ol class="prl">${W.teams.map((t, i) => `<li class="${i < 5 ? 'top' : ''}"><span class="pn">${i + 1}</span><div><h3>${esc(t.team)}<small>${esc(t.rec)}</small>${mv(t, i)}</h3><p>${fmt(t.note)}</p></div></li>`).join('')}</ol>
+    <ol class="prl">${W.teams.map((t, i) => `<li class="${i < 5 ? 'top' : ''}"><span class="pn">${i + 1}</span><div><h3>${esc(t.team)}<small>${esc(t.rec)}</small>${mv(t, i)}</h3><p>${fmt(t.note)}</p>${isTeam(t.team) ? `<a class="prgo" href="#${tslug(t.team)}">See the ${esc(t.team)} and their stadium&nbsp;→</a>` : ''}</div></li>`).join('')}</ol>
     <p class="aiby" style="margin-top:14px">AI-assisted sports analysis</p>
   </div></section>${signup()}`;
 }
-if (NEW_ON) ['press', 'rankings', 'articles', 'bracket'].forEach(h => { const a = document.querySelector(`.navlink[href="#${h}"]`); if (a) a.insertAdjacentHTML('beforeend', '<i class="nw">New</i>'); });
+
+/* ---- team pages ---- */
+const STADIUMS_INFO = JSON.parse(document.getElementById('stadiums').textContent || '{}');
+const SHARED = {Giants: 'Jets', Chargers: 'Rams'};
+const cfbName = n => n.replace(/ \((FL|OH)\)$/, '');
+const TM = {};
+[['nfl', 'nfl'], ['nba', 'nba'], ['cfb', 'college']].forEach(([lg, sp]) => (TEAMS[lg] || []).forEach(x => { TM[cfbName(x.team)] = {sp, lg, row: x}; }));
+const gameTeams = p => { const m = matchup(p); return m ? m.map(cfbName) : []; };
+DATA.filter(p => p.sport === 'college').forEach(p => gameTeams(p).forEach(n => { if (!TM[n]) TM[n] = {sp: 'college', lg: 'cfb', row: null}; }));
+const FULLNAME = {Bucs: 'Buccaneers'};
+const isTeam = n => Object.hasOwn(TM, FULLNAME[n] || n);
+const tslug = n => 'team-' + (FULLNAME[n] || n).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-');
+const TBYSLUG = Object.fromEntries(Object.keys(TM).map(n => [tslug(n), n]));
+const teamNames = sp => Object.keys(TM).filter(n => TM[n].sp === sp);
+const readable = hex => { const v = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).map(c => c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4), l = .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; return 1.05 / (l + .05) >= (l + .05) / .05 ? '#fff' : '#10160f'; };
+const recapsOf = n => DATA.filter(p => p.kind === 'recap' && p.sport === TM[n].sp && gameTeams(p).includes(n) && parseFinal(p.final));
+const nextLines = p => plain(p.next || '').split(/, while |(?<=\.) (?=The )/).map(s => s.replace(/^the /, 'The '));
+const wordRe = n => new RegExp('\\b' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b');
+function ownLine(n) { const p = recapsOf(n)[0]; return p ? [nextLines(p).find(s => new RegExp('^The (No\\. \\d+ |#\\d+ )?([\\d-]+ )?(No\\. \\d+ )?' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' ').test(s)), p.date] : [null, '']; }
+function nextGame(n) {
+  const sp = TM[n].sp, today = new Date(); today.setHours(0, 0, 0, 0);
+  const up = DATA.filter(p => p.kind === 'preview' && p.sport === sp && gameTeams(p).includes(n) && new Date(p.date + 'T00:00') >= today && !byId[p.id.replace(/-preview$/, '-recap')]).sort((a, b) => a.date.localeCompare(b.date))[0];
+  if (up) return `<p>${esc(gameTeams(up).join(' vs. '))}, ${esc(fwhen(up))}. <a href="#${up.id}">Read my preview →</a></p>`;
+  const ok = ([s, d]) => {
+    if (!s || !/ (host|travel|play|head)/.test(s)) return false;
+    const m = s.match(/(Jan|Feb|Mar|Apr|May|Jun|Sep|Oct|Nov|Dec)[a-z]*\.? (\d+)/), from = new Date(d + 'T00:00');
+    if (!m) return sp === 'nfl' && today - from < 6 * 864e5;
+    const mo = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'].indexOf(m[1]);
+    return new Date(from.getFullYear() + (mo < from.getMonth() ? 1 : 0), mo, +m[2]) >= today;
+  };
+  const re = wordRe(n), all = [ownLine(n), ...DATA.filter(p => p.kind === 'recap' && p.sport === sp).slice(0, 20).flatMap(p => nextLines(p).filter(s => re.test(s)).map(s => [s, p.date]))];
+  const hit = all.find(ok);
+  return hit ? `<p>${esc(hit[0].replace(/\.$/, ''))}.</p>` : '';
+}
+function recordOf(n) {
+  const x = TM[n].row, base = x ? `${x.w}-${x.l}${x.t ? '-' + x.t : ''}` : '', m = (ownLine(n)[0] || '').match(/ (\d+-\d+(?:-\d+)?) /), sum = s => s.split('-').reduce((a, b) => a + +b, 0);
+  return m && (!base || sum(m[1]) > sum(base)) ? m[1] : base;
+}
+function teamPage(n) {
+  const {sp, lg, row} = TM[n], S = sp === 'nfl' && STADIUMS_INFO[SHARED[n] || n], W = RANKS[0], ri = sp === 'nfl' && W ? W.teams.findIndex(t => t.team === n) : -1, col = teamColor(n), nx = nextGame(n);
+  const G = recapsOf(n).slice(0, 5).map(p => { const r = parseFinal(p.final), tie = r.ws === r.ls, won = cfbName(cleanTeam(r.w)) === n; return {p, k: tie ? 'T' : won ? 'W' : 'L', o: gameTeams(p).find(x => x !== n) || '', s: won ? `${r.ws}-${r.ls}` : `${r.ls}-${r.ws}`}; });
+  const mine = DATA.filter(p => p.sport === sp && gameTeams(p).includes(n)), arts = sp === 'nba' ? [] : ARTICLES.filter(a => (a.cat === 'college') === (sp === 'college') && (wordRe(n).test(a.title + ' ' + a.dek + ' ' + (a.pick || '')) || a.paras.join(' ').split(wordRe(n)).length > 3));
+  let stats = '';
+  if (row) { const was = state.tleague; state.tleague = lg; stats = teamCard(row); state.tleague = was; }
+  const lab = lg === 'nba' ? TEAMS.nba_label : lg === 'cfb' ? TEAMS.cfb_label : TEAMS.label;
+  const btn = (k, v, l, on) => `<button type="button" data-${k}="${v}" aria-pressed="${on}">${l}</button>`;
+  return `${S ? `<div class="s3-sd" id="sd"><div class="s3-sg" role="img" aria-label="3D model of ${esc(S.name)}. Drag to spin it."></div><p class="s3-sl">Building the stadium</p>
+    <button class="s3-sf" type="button" data-sx="full">Full screen</button>
+    <div class="s3-sc"><div class="s3-sr" role="group" aria-label="View">${[['outside','Outside'],['above','Above'],['stands','My seat'],['field','Field']].map(([k, l], i) => btn('sv', k, l, !i)).join('')}</div>
+    <div class="s3-sr" role="group" aria-label="Time and weather">${[['day','Day'],['night','Night'], ...(S.cold ? [['snow','Snow']] : [])].map(([k, l], i) => btn('sm', k, l, !i)).join('')}${btn('sx', 'crowd', 'Fans', false)}${/Retract|Dome|Closed|Covered/.test(S.facts[3][1]) ? btn('sx', 'roof', 'Roof', true) : ''}</div></div></div>` : ''}
+  <div class="tphead" style="--tc:${col};--tx:${readable(col)}"><div class="wrap"><div><h1>${esc(n)}</h1><p>${esc([recordOf(n), row && row.div !== row.conf ? row.div : '', lg === 'nba' && row ? row.conf + 'ern Conference' : ''].filter(Boolean).join(' · '))}</p></div>${ri >= 0 ? `<a class="tprk" href="#rankings"><b>${ri + 1}</b>in my power rankings</a>` : lg === 'cfb' && row && row.rank ? `<span class="tprk" style="text-align:center;font-weight:600"><b>${row.rank}</b>AP Top 25</span>` : ''}</div></div>
+  <section class="band sec"><div class="wrap tpage">
+    ${ri >= 0 ? `<h2>My take</h2><p style="font-size:20px">${fmt(W.teams[ri].note)}</p>` : ''}
+    ${nx ? `<h2>Next game</h2>${nx}` : ''}
+    ${G.length ? `<h2>${G.length > 1 ? `Last ${G.length} games I covered` : 'Last game I covered'}</h2><ul class="gml">${G.map(g => `<li><a href="#${g.p.id}"><i class="${g.k}">${g.k}</i><span><b>${esc(g.o)}</b><small>${fdate(g.p.date)}</small></span><span class="go">${g.s}</span></a></li>`).join('')}</ul>` : ''}
+    ${stats ? `<h2>How they rank</h2><p class="sub">${esc(lab || '')}</p>${stats}` : ''}
+    ${S ? `<h2>${esc(S.name)}</h2><p>${esc(S.about)}</p><div class="fct">${S.facts.map(([k, v]) => `<div><small>${esc(k)}</small><b>${esc(v)}</b></div>`).join('')}</div><p class="tnote">${esc(S.place)}. The 3D model is our own version, based on how the real one is built. Small details are our best guess.</p>` : ''}
+    ${arts.length ? `<h2>Articles</h2><div class="grid">${arts.map(acard).join('')}</div>` : ''}
+    ${mine.length ? `<h2>Recaps and previews</h2><div class="grid">${mine.slice(0, 12).map(card).join('')}</div>` : ''}
+    <p style="margin-top:24px"><a class="pastlink" href="#teams">← All teams</a></p>
+  </div></section>${signup()}`;
+}
+let ST = null, stLoad = null, stRun = 0;
+const addScript = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+function stopStadium() { stRun++; if (ST) { try { ST.stop(); } catch (e) {} ST = null; } document.body.style.overflow = ''; }
+function startStadium(n) {
+  const box = document.getElementById('sd'); if (!box) return;
+  const run = stRun, host = box.querySelector('.s3-sg'), fail = () => { if (run === stRun) box.querySelector('.s3-sl').textContent = "The 3D stadium couldn't load on this device."; };
+  stLoad = stLoad || (window.THREE ? Promise.resolve() : addScript('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js')).then(() => addScript('stadium/engine.js')).then(() => addScript('stadium/teams.js')).catch(e => { stLoad = null; throw e; });
+  stLoad.then(() => document.fonts ? document.fonts.load('800 90px "Barlow Condensed"').catch(() => {}) : 0).then(() => new Promise(r => setTimeout(r, 60))).then(() => {
+    if (run !== stRun) return;
+    const G = recapsOf(n), p = G.find(x => gameTeams(x)[1] === n) || G[0], r = p && parseFinal(p.final), won = r && cleanTeam(r.w) === n, c = window.TEAMCOL[n];
+    ST = window.makeStadium(host, window.STADIUMS[window.TEAMST[n] || n], {c1: c[0], c2: c[1], name: n, rec: recordOf(n), board: r ? [n.toUpperCase(), won ? r.ws : r.ls, gameTeams(p).find(x => x !== n).toUpperCase(), won ? r.ls : r.ws] : null});
+    box.classList.add('rdy');
+  }).catch(fail);
+}
+const roofBtn = () => { const b = document.querySelector('[data-sx=roof]'); if (b && ST) b.setAttribute('aria-pressed', ST.hasRoof()); };
+function fullStadium(on) { const box = document.getElementById('sd'); if (!box) return; box.classList.toggle('big', on); document.body.style.overflow = on ? 'hidden' : ''; box.querySelector('.s3-sf').textContent = on ? 'Close' : 'Full screen'; if (ST) ST.setFull(on); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.querySelector('.s3-sd.big')) fullStadium(false); });
+app.addEventListener('click', e => {
+  const b = e.target.closest('#sd button'); if (!b || !ST) return;
+  const d = b.dataset, mark = k => b.parentNode.querySelectorAll(`[data-${k}]`).forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (d.sv) { ST.go(d.sv); mark('sv'); roofBtn(); }
+  else if (d.sm) { ST.setMode(d.sm); mark('sm'); }
+  else if (d.sx === 'crowd') { const v = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', v); ST.crowd(v); }
+  else if (d.sx === 'roof') { ST.roof(!ST.hasRoof()); roofBtn(); }
+  else if (d.sx === 'full') fullStadium(!document.querySelector('.s3-sd.big'));
+});
+/* Every team name on the site opens that team's page. Runs again whenever the page redraws. */
+const TRE = {};
+['nfl', 'college', 'nba'].forEach(sp => { const L = [...teamNames(sp), ...(sp === 'nfl' ? ['Bucs'] : [])].sort((a, b) => b.length - a.length).map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')); TRE[sp] = L.length ? new RegExp('(?<![\\w-])(' + L.join('|') + ")(?![\\w-])(?! (?:State|Tech|A&M|Tar|Christian|Southern))", 'g') : /(?!)/g; });
+function sportAt(el) { const h = byId[location.hash.slice(1)]; if (h) return h.sport; for (let x = el; x && x !== document.body; x = x.parentElement) { const c = x.querySelector(':scope .chip.nfl,:scope .chip.college,:scope .chip.nba'); if (c) return c.classList.contains('nba') ? 'nba' : c.classList.contains('college') ? 'college' : 'nfl'; } return null; }
+const tlink = (n, inA) => { const a = document.createElement(inA ? 'span' : 'a'); a.className = 'tlk'; a.textContent = n; if (inA) { a.dataset.tgo = tslug(n); a.setAttribute('role', 'link'); a.tabIndex = 0; } else a.href = '#' + tslug(n); return a; };
+function linkWhole(el) { // the element is just a team name
+  if (el.dataset.lk) return; el.dataset.lk = 1;
+  const t = [...el.childNodes].find(x => x.nodeType === 3 && x.nodeValue.trim()); if (!t) return;
+  const raw = t.nodeValue, m = raw.match(/^(\s*(?:No\. ?\d+ |#\d+ )?)(.*?)( \d+)?(\s*)$/), n = cfbName(m[2]);
+  if (!isTeam(n)) return;
+  const f = document.createDocumentFragment(), k = tlink(m[2], !!el.closest('a')); if (k.href) k.href = '#' + tslug(n); else k.dataset.tgo = tslug(n);
+  f.append(m[1], k, (m[3] || '') + m[4]); t.replaceWith(f);
+}
+function linkText(el, sp, seen) { // first time each team comes up
+  if (el.dataset.lk) return; el.dataset.lk = 1;
+  const w = document.createTreeWalker(el, 4), T = []; while (w.nextNode()) T.push(w.currentNode);
+  T.forEach(t => {
+    if (t.parentElement.closest('.tlk')) return;
+    const s = t.nodeValue, re = TRE[sp]; let i = 0, m, f = null; re.lastIndex = 0;
+    while ((m = re.exec(s))) { if (seen.has(m[1])) continue; seen.add(m[1]); f = f || document.createDocumentFragment(); f.append(s.slice(i, m.index), tlink(m[1], !!t.parentElement.closest('a'))); i = m.index + m[1].length; }
+    if (f) { f.append(s.slice(i)); t.replaceWith(f); }
+  });
+}
+function linkTeams() {
+  document.querySelectorAll('#app .sstrip .tm b,#app .bt>span:nth-child(2),#app .prl h3,#app .ttab td:first-child,#app .final.wl .side,#app .seeds li>span:nth-child(2),#app .gml b,#app .tcard h3,#app .tlead b').forEach(linkWhole);
+  document.querySelectorAll('#app .article').forEach(a => { const p = byId[location.hash.slice(1)], art = artById[location.hash.slice(1)], sp = p ? p.sport : art && art.cat === 'college' ? 'college' : 'nfl', seen = new Set(); a.querySelectorAll('p.body,.next').forEach(x => linkText(x, sp, seen)); });
+  document.querySelectorAll('#app .gbody').forEach(a => { const sp = sportAt(a.parentElement) || 'nfl', seen = new Set(); a.querySelectorAll('p.body,.next').forEach(x => linkText(x, sp, seen)); });
+  document.querySelectorAll('#app .pq').forEach(a => { const seen = new Set(); a.querySelectorAll('p:not(.pl)').forEach(x => linkText(x, 'nfl', seen)); });
+  document.querySelectorAll('#app .hunt,#app .cup b,#app .prl p,#app .tpage>p:not(.tnote)').forEach(x => linkText(x, TBYSLUG[location.hash.slice(1)] ? TM[TBYSLUG[location.hash.slice(1)]].sp : x.closest('.cup') && (state.bview || 'cfp') === 'cfp' ? 'college' : 'nfl', new Set()));
+  document.querySelectorAll('#app .mlist li,#app .pk-list li').forEach(li => { const m = li.querySelector('.pk-m'), sp = m ? (m.textContent.startsWith('NFL') ? 'nfl' : m.textContent.startsWith('NBA') ? 'nba' : 'college') : sportAt(li) || 'nfl'; li.querySelectorAll('.mtext>a:first-child,.pk-g').forEach(x => linkText(x, sp, new Set())); });
+  document.querySelectorAll('#app .pw').forEach(w => { const sp = w.classList.contains('nba') ? 'nba' : w.classList.contains('college') ? 'college' : 'nfl'; w.querySelectorAll('.team').forEach(x => linkText(x, sp, new Set())); });
+}
+const goTeam = e => { const k = e.target.closest && e.target.closest('[data-tgo]'); if (!k || (e.type === 'keydown' && e.key !== 'Enter')) return; e.preventDefault(); e.stopPropagation(); location.hash = k.dataset.tgo; };
+document.addEventListener('click', goTeam, true); document.addEventListener('keydown', goTeam, true);
+new MutationObserver(linkTeams).observe(app, {childList: true, subtree: true});
+if (NEW_ON) ['press', 'rankings', 'articles', 'bracket', 'teams'].forEach(h => { const a = document.querySelector(`.navlink[href="#${h}"]`); if (a) a.insertAdjacentHTML('beforeend', '<i class="nw">New</i>'); });
 const setNav = h => document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#' + h ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
 function route() {
+  stopStadium();
   const h = location.hash.slice(1) || 'home';
   if (h === 'press') { setNav('press'); app.innerHTML = pressPage(); document.title = 'Press Room · 2 Minute Drill'; window.scrollTo(0, 0); return; }
   if (h === 'scores') { setNav('scores'); app.innerHTML = scoresPage(); document.title = 'Scores · 2 Minute Drill'; window.scrollTo(0, 0); return; }
@@ -1376,6 +1528,7 @@ function route() {
     document.querySelectorAll('.navlink').forEach(a => a.getAttribute('href') === '#players' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
     app.innerHTML = players(); fillPlayers(); document.title = 'Players · 2 Minute Drill'; window.scrollTo(0, 0); return;
   }
+  if (TBYSLUG[h]) { const n = TBYSLUG[h]; setNav('teams'); app.innerHTML = teamPage(n); document.title = n + ' · 2 Minute Drill'; window.scrollTo(0, 0); startStadium(n); return; }
   const sport = SPORT[h] ? h : null;
   const p = byId[h];
   const active = sport || (p ? p.sport : 'home');

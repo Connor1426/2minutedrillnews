@@ -18,6 +18,7 @@ teams = json.load(open(tp)) if os.path.exists(tp) else {"asof": "", "nfl": []}
 # articles.json: opinion pieces (Articles tab). bracket.json: CFP + NFL playoff bracket (Bracket tab)
 ap = os.path.join(here, "articles.json"); articles = json.load(open(ap)) if os.path.exists(ap) else []
 rp = os.path.join(here, "rankings.json"); rankings = json.load(open(rp)) if os.path.exists(rp) else []  # newest week first
+stad = json.load(open(os.path.join(here, "stadiums.json")))  # stadium facts for the team pages; the 3D models are in /stadium
 pp = os.path.join(here, "press.json"); press = json.load(open(pp)) if os.path.exists(pp) else []  # Press Room quotes; "take" is Connor's own reaction, never made up
 bp = os.path.join(here, "bracket.json"); bracket = json.load(open(bp)) if os.path.exists(bp) else {}
 
@@ -63,7 +64,7 @@ for f in finals:
 def js(x):
     return json.dumps(x).replace("</", "<\\/")
 
-out = tpl.replace("__DATA__", js(data)).replace("__HIGHLIGHTS__", js(highlights)).replace("__PLAYERS__", js(sorted(names))).replace("__FINALS__", js(finals)).replace("__TEAMS__", js(teams)).replace("__ARTICLES__", js(articles)).replace("__BRACKET__", js(bracket)).replace("__RANKINGS__", js(rankings)).replace("__PRESS__", js(press))
+out = tpl.replace("__DATA__", js(data)).replace("__HIGHLIGHTS__", js(highlights)).replace("__PLAYERS__", js(sorted(names))).replace("__FINALS__", js(finals)).replace("__TEAMS__", js(teams)).replace("__ARTICLES__", js(articles)).replace("__BRACKET__", js(bracket)).replace("__RANKINGS__", js(rankings)).replace("__PRESS__", js(press)).replace("__STADIUMS__", js(stad))
 open(os.path.join(here, "index.html"), "w").write(out)
 
 bad = [m["id"] for w in highlights for m in w["moments"] if m["id"] not in ids] + \
