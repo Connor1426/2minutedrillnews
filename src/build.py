@@ -80,6 +80,6 @@ print("broken links:", bad or "none")
 try:
     import subprocess, appfeed
     print("app feed:", appfeed.write(teams))
-    subprocess.run(["git", "-C", os.path.join(here, ".."), "add", "app/feed.json"], capture_output=True)
+    subprocess.run(["git", "-C", os.path.join(here, ".."), "add", "app/feed.json", "src/app/rankhist.json"], capture_output=True)
 except Exception as e:
     print("app feed not updated:", repr(e))

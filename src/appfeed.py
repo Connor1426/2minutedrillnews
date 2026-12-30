@@ -93,7 +93,20 @@ def build(teams_now=None):
     wko=sorted(wks,key=lambda w:max(p['date'] for p in D if p['week']==w and p['sport']=='nfl'),reverse=True)
     # the 3 big headlines on the app's Home page (src/headlines.json). The app hides any that are over 4 days old
     heads=[h for h in L('headlines.json') if h.get('head') and (h.get('link') in by or str(h.get('url','')).startswith('https://'))][:3] if os.path.exists(os.path.join(here,'headlines.json')) else []
+    # last week's order, so the app can show who moved. It shows up by itself once a newer label is in rankings.json,
+    # even if the old week gets written over there
+    rk=L('rankings.json');hf=os.path.join(here,'app','rankhist.json')
+    try: hist=json.load(open(hf))
+    except Exception: hist=[]
+    h0=json.dumps(hist)
+    for w in rk[::-1]:
+        o=[t['team'] for t in w['teams']];m=next((x for x in hist if x['label']==w['label']),None)
+        if m: m['order']=o
+        else: hist.insert(0,{'label':w['label'],'order':o})
+    if json.dumps(hist)!=h0: json.dump(hist[:6],open(hf,'w'),ensure_ascii=False)
+    prk=next((x['order'] for x in hist if x['label']!=rk[0]['label']),None)
     out=dict(heads=heads,wko=wko,rkl=L('rankings.json')[0]['label'],ask=L('app/ask.json'),stad=L('app/stinfo.json'),tp=tp,asof=asof,au=au,gq=gq,es=L('app/es.json'),up=up,conf=conf,pieces=[{k:p[k] for k in keys if p.get(k)} for p in D],wks=wks,nflb=L('bracket.json')['nfl'],next=nx,pk=pk,rec=[sum(x['r']==y for x in pk) for y in('Win','Loss')],col=col,nfl=nfl,ranks=L('rankings.json')[0]['teams'],brk=L('bracket.json')['cfp']['rounds'],arts=L('articles.json'),press=L('press.json'),hl=[{k:w[k] for k in('label','moments','gotw','potw') if w.get(k)} for w in L('highlights.json')],teams=teams)
+    if prk: out['prk']=prk
     return out
 
 def write(teams_now=None):
