@@ -11,7 +11,10 @@
      "url": "https://www.buffalobills.com/video/josh-allen-with-a-pass-completion-to-dj-moore-for-a-46-yard-touchdown-vs-denver-broncos",
      "source": "BuffaloBills.com",
      "kind": "play"
-    }
+    },
+    "big": "46 yards",
+    "head": "Allen wins it in 20 seconds",
+    "team": "Bills"
    },
    {
     "sport": "nfl",
@@ -21,7 +24,10 @@
      "url": "https://www.clevelandbrowns.com/video/can-t-miss-play-denzel-ward-s-53-yard-td-off-of-henry-s-fumble-trims-ravens-lead-to-20-19",
      "source": "ClevelandBrowns.com",
      "kind": "play"
-    }
+    },
+    "big": "53 yards",
+    "head": "Ward takes Henry's fumble to the house",
+    "team": "Browns"
    },
    {
     "sport": "nfl",
@@ -31,7 +37,10 @@
      "url": "https://www.newyorkjets.com/video/nfl-highlights-jets-vs-patriots-12-27-2026",
      "source": "NewYorkJets.com",
      "kind": "game"
-    }
+    },
+    "big": "34-0",
+    "head": "A rookie shuts out the Patriots",
+    "team": "Jets"
    },
    {
     "sport": "nba",
@@ -41,7 +50,10 @@
      "url": "https://www.nba.com/news/lebron-bronny-father-son-history",
      "source": "NBA.com",
      "kind": "play"
-    }
+    },
+    "big": "First ever",
+    "head": "LeBron vs. Bronny",
+    "team": "76ers"
    },
    {
     "sport": "nba",
@@ -51,7 +63,10 @@
      "url": "https://sports.yahoo.com/general/videos/dylan-harper-hits-beyond-halfcourt-022057218.html",
      "source": "Yahoo Sports",
      "kind": "play"
-    }
+    },
+    "big": "Half court",
+    "head": "Harper banks it in at the buzzer",
+    "team": "Spurs"
    },
    {
     "sport": "nba",
@@ -61,7 +76,10 @@
      "url": "https://www.nba.com/watch/video/full-game-highlights-memphis-grizzlies-los-angeles-lakers-12",
      "source": "NBA.com",
      "kind": "game"
-    }
+    },
+    "big": "40 points",
+    "head": "Reaves goes off while he's sick",
+    "team": "Lakers"
    }
   ],
   "potw": [
@@ -116,7 +134,10 @@
      "url": "https://www.foxsports.com/watch/fmc-0gyev9eglz06rsch",
      "source": "FOX Sports",
      "kind": "play"
-    }
+    },
+    "big": "4th and 1",
+    "head": "Dalton steals it with 25 seconds left",
+    "team": "Falcons"
    },
    {
     "sport": "nfl",
@@ -126,7 +147,10 @@
      "url": "https://www.raiders.com/video/fernando-mendoza-56-yard-touchdown-run-broncos-2026-season",
      "source": "Raiders.com",
      "kind": "play"
-    }
+    },
+    "big": "56 yards",
+    "head": "Mendoza stumbles all the way in",
+    "team": "Raiders"
    },
    {
     "sport": "nfl",
@@ -136,7 +160,10 @@
      "url": "https://www.buffalobills.com/video/bills-beat-bears-34-28-full-game-highlights-week-15",
      "source": "BuffaloBills.com",
      "kind": "game"
-    }
+    },
+    "big": "4 TDs",
+    "head": "Allen comes back from 14 down",
+    "team": "Bills"
    },
    {
     "sport": "college",
@@ -146,7 +173,10 @@
      "url": "https://www.espn.com/video/clip/_/id/50835041/carter-jr-incredible-td-catch-vain-miami-prevails-texas-tech-2ot",
      "source": "ESPN",
      "kind": "play"
-    }
+    },
+    "big": "2OT",
+    "head": "Carter dives for it on 4th and goal",
+    "team": "Texas Tech"
    },
    {
     "sport": "college",
@@ -156,7 +186,10 @@
      "url": "https://www.espn.com/video/clip/_/id/50822598/faletau-satuala-takes-100-yard-pick-six-house-byu",
      "source": "ESPN",
      "kind": "play"
-    }
+    },
+    "big": "100 yards",
+    "head": "Satuala picks it off and takes it back",
+    "team": "BYU"
    },
    {
     "sport": "college",
@@ -166,7 +199,10 @@
      "url": "https://www.youtube.com/watch?v=2zTHEegPqUs",
      "source": "ESPN CFB on YouTube",
      "kind": "game"
-    }
+    },
+    "big": "25-24",
+    "head": "Iowa survives Neyland",
+    "team": "Iowa"
    },
    {
     "sport": "nba",
@@ -176,7 +212,10 @@
      "url": "https://www.nba.com/watch/video/assist-of-the-night-luka-doncic-december-18",
      "source": "NBA.com",
      "kind": "play"
-    }
+    },
+    "big": "42 points",
+    "head": "Luka does it again",
+    "team": "Lakers"
    },
    {
     "sport": "nba",
@@ -186,7 +225,10 @@
      "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
      "source": "ESPN",
      "kind": "play"
-    }
+    },
+    "big": "Ejected",
+    "head": "Jokic and Ja both get tossed",
+    "team": "Nuggets"
    },
    {
     "sport": "nba",
@@ -196,7 +238,10 @@
      "url": "https://www.youtube.com/watch?v=TnOLg3z2tkg",
      "source": "NBA on ESPN",
      "kind": "game"
-    }
+    },
+    "big": "Down 24",
+    "head": "Wemby drops 46 to win it in OT",
+    "team": "Spurs"
    }
   ],
   "potw": [
@@ -260,7 +305,10 @@
      "url": "https://www.chicagobears.com/video/can-t-miss-highlight-what-just-happened-caleb-williams-heave-while-avoiding-sack-leads-to-luther-burden-iii-58-yard-td",
      "source": "ChicagoBears.com",
      "kind": "play"
-    }
+    },
+    "big": "58 yards",
+    "head": "Burden rips it away and scores",
+    "team": "Bears"
    },
    {
     "sport": "nfl",
@@ -270,7 +318,10 @@
      "url": "https://www.seahawks.com/video/2026-week-14-highlight-can-t-miss-play-89-yard-td-jsn-burns-pass-defense-on-sam-darnold-s-fifth-td-of-the-day",
      "source": "Seahawks.com",
      "kind": "play"
-    }
+    },
+    "big": "89 yards",
+    "head": "JSN's third touchdown of the day",
+    "team": "Seahawks"
    },
    {
     "sport": "nfl",
@@ -280,7 +331,10 @@
      "url": "https://www.colts.com/video/indianapolis-colts-at-philadelphia-eagles-highlights-week-14",
      "source": "Colts.com",
      "kind": "game"
-    }
+    },
+    "big": "27-0",
+    "head": "The Colts shut out the Birds",
+    "team": "Colts"
    },
    {
     "sport": "college",
@@ -290,7 +344,10 @@
      "url": "https://www.cbssports.com/watch/general/video/cfb-highlights-navy-at-army-1212",
      "source": "CBS Sports",
      "kind": "game"
-    }
+    },
+    "big": "188 yards",
+    "head": "A backup QB runs over Navy",
+    "team": "Army"
    },
    {
     "sport": "nba",
@@ -300,7 +357,10 @@
      "url": "https://www.nba.com/timberwolves/videos/buzzer-beater-ayo-dosunmu",
      "source": "NBA.com",
      "kind": "play"
-    }
+    },
+    "big": "78 feet",
+    "head": "Dosunmu hits it at the halftime buzzer",
+    "team": "Timberwolves"
    },
    {
     "sport": "nba",
@@ -310,7 +370,10 @@
      "url": "https://www.nba.com/watch/video/full-game-highlights-golden-state-warriors-new-orleans-pelicans-7",
      "source": "NBA.com",
      "kind": "game"
-    }
+    },
+    "big": "He's back",
+    "head": "Steph's return comes down to a layup",
+    "team": "Warriors"
    },
    {
     "sport": "nba",
@@ -320,7 +383,10 @@
      "url": "https://www.nba.com/watch/video/game-recap-pistons-110-76ers-93-dec-10",
      "source": "NBA.com",
      "kind": "game"
-    }
+    },
+    "big": "110-93",
+    "head": "No Cade, no Duren, no problem",
+    "team": "Pistons"
    }
   ],
   "potw": [
@@ -375,7 +441,10 @@
      "url": "https://www.vikings.com/video/justin-jefferson-64-yard-touchdown-panthers-game-2026",
      "source": "Vikings.com",
      "kind": "play"
-    }
+    },
+    "big": "206 yards",
+    "head": "Jefferson goes 64 to the house",
+    "team": "Vikings"
    },
    {
     "sport": "nfl",
@@ -385,7 +454,10 @@
      "url": "https://www.nfl.com/videos/can-t-miss-play-91-yard-td-reggie-virgil-s-sprint-to-glory-trims-eagles-lead-to-38-36",
      "source": "NFL.com",
      "kind": "play"
-    }
+    },
+    "big": "91 yards",
+    "head": "Virgil takes a short pass all the way",
+    "team": "Cardinals"
    },
    {
     "sport": "nfl",
@@ -395,7 +467,10 @@
      "url": "https://www.clevelandbrowns.com/video/bengals-vs-browns-highlights-week-13",
      "source": "ClevelandBrowns.com",
      "kind": "game"
-    }
+    },
+    "big": "27-10",
+    "head": "Shedeur runs all over the Bengals",
+    "team": "Browns"
    },
    {
     "sport": "college",
@@ -405,7 +480,10 @@
      "url": "https://www.espn.com/video/clip/_/id/50694332/miami-fake-field-goal-backfires-wake-forest-gets-huge-stop",
      "source": "ESPN",
      "kind": "play"
-    }
+    },
+    "big": "31-31",
+    "head": "Wake blows up the fake field goal",
+    "team": "Wake Forest"
    },
    {
     "sport": "college",
@@ -415,7 +493,10 @@
      "url": "https://www.espn.com/video/clip/_/id/50690041/wild-big-12-championship-ending-texas-tech-vs-utah-final-moments-espn-college-football",
      "source": "ESPN",
      "kind": "play"
-    }
+    },
+    "big": "3 seconds",
+    "head": "Dampier keeps Utah perfect",
+    "team": "Utah"
    },
    {
     "sport": "college",
@@ -425,7 +506,10 @@
      "url": "https://www.youtube.com/watch?v=MHunJFxESRk",
      "source": "ESPN College Football (YouTube)",
      "kind": "game"
-    }
+    },
+    "big": "46 seconds",
+    "head": "Georgia scores 14 just like that",
+    "team": "Georgia"
    },
    {
     "sport": "nba",
@@ -435,7 +519,10 @@
      "url": "https://www.nba.com/watch/video/aaron-wiggins-powers-hawks-comeback-with-18-4th-quarter-points",
      "source": "NBA.com",
      "kind": "play"
-    }
+    },
+    "big": "18 points",
+    "head": "Wiggins beats the 4th quarter by himself",
+    "team": "Hawks"
    },
    {
     "sport": "nba",
@@ -445,7 +532,10 @@
      "url": "https://www.nba.com/watch/video/wemby-flagg-trade-blows-in-west-quarterfinal-matchup",
      "source": "NBA.com",
      "kind": "game"
-    }
+    },
+    "big": "40 vs. 38",
+    "head": "Wemby and Flagg go at it",
+    "team": "Spurs"
    },
    {
     "sport": "nba",
@@ -455,7 +545,10 @@
      "url": "https://www.nba.com/watch/video/game-recap-hawks-107-76ers-98-dec-4",
      "source": "NBA.com",
      "kind": "game"
-    }
+    },
+    "big": "30-8 run",
+    "head": "The Hawks knock out the 76ers",
+    "team": "Hawks"
    }
   ],
   "potw": [
@@ -510,7 +603,10 @@
      "url": "https://www.philadelphiaeagles.com/video/highlight-jake-the-make-delivers-a-59-yard-game-winning-field-goal-with-two-seconds-left",
      "source": "PhiladelphiaEagles.com",
      "kind": "play"
-    }
+    },
+    "big": "59 yards",
+    "head": "Elliott wins it on Thanksgiving",
+    "team": "Eagles"
    },
    {
     "sport": "nfl",
@@ -520,7 +616,10 @@
      "url": "https://www.chicagobears.com/video/can-t-miss-highlight-rome-odunze-makes-incredible-toe-tap-catch-in-corner-of-end-zone-for-game-winning-td",
      "source": "ChicagoBears.com",
      "kind": "play"
-    }
+    },
+    "big": "3 seconds",
+    "head": "Caleb to Odunze for the win",
+    "team": "Bears"
    },
    {
     "sport": "nfl",
@@ -530,7 +629,10 @@
      "url": "https://www.nfl.com/videos/can-t-miss-play-game-winning-field-goal-tyler-bass-57-yard-kick-lifts-bills-to-13-10-victory-over-chiefs",
      "source": "NFL.com",
      "kind": "play"
-    }
+    },
+    "big": "57 yards",
+    "head": "Bass drills it in the rain",
+    "team": "Bills"
    },
    {
     "sport": "nfl",
@@ -540,7 +642,10 @@
      "url": "https://www.steelers.com/video/highlight-ramsey-s-pick-6",
      "source": "Steelers.com",
      "kind": "play"
-    }
+    },
+    "big": "27-5",
+    "head": "Bo Nix hands it to the Steelers",
+    "team": "Steelers"
    },
    {
     "sport": "nfl",
@@ -550,7 +655,10 @@
      "url": "https://www.vikings.com/video/myles-price-99-yard-kickoff-return-touchdown-2026",
      "source": "Vikings.com",
      "kind": "play"
-    }
+    },
+    "big": "99 yards",
+    "head": "Price takes the opening kick back",
+    "team": "Vikings"
    },
    {
     "sport": "college",
@@ -560,7 +668,10 @@
      "url": "https://www.youtube.com/watch?v=ISIuQbfqmO8",
      "source": "ESPN",
      "kind": "game"
-    }
+    },
+    "big": "30-23",
+    "head": "Auburn shocks Alabama",
+    "team": "Auburn"
    },
    {
     "sport": "college",
@@ -570,7 +681,10 @@
      "url": "https://www.nbcsports.com/watch/college-football/kendre-harrison-touchdown-ties-it-for-ducks-with-minute-left",
      "source": "NBC Sports",
      "kind": "play"
-    }
+    },
+    "big": "4th and 1",
+    "head": "A tight end throws the TD, and Oregon still loses",
+    "team": "Oregon"
    },
    {
     "sport": "college",
@@ -580,7 +694,10 @@
      "url": "https://bleacherreport.com/articles/25536204-lsu-vs-tennessee-briefly-stopped-after-fans-throw-golf-balls-mustard-bottles-field-video",
      "source": "Bleacher Report",
      "kind": "play"
-    }
+    },
+    "big": "Mustard",
+    "head": "Tennessee fans throw it at Kiffin again",
+    "team": "LSU"
    }
   ],
   "potw": [

@@ -91,7 +91,9 @@ def build(teams_now=None):
     clash=set(tp)&(set(nb)|set(cb))|set(nb)&set(cb);assert not clash,clash
     tp.update(nb);tp.update(cb)
     wko=sorted(wks,key=lambda w:max(p['date'] for p in D if p['week']==w and p['sport']=='nfl'),reverse=True)
-    out=dict(wko=wko,rkl=L('rankings.json')[0]['label'],ask=L('app/ask.json'),stad=L('app/stinfo.json'),tp=tp,asof=asof,au=au,gq=gq,es=L('app/es.json'),up=up,conf=conf,pieces=[{k:p[k] for k in keys if p.get(k)} for p in D],wks=wks,nflb=L('bracket.json')['nfl'],next=nx,pk=pk,rec=[sum(x['r']==y for x in pk) for y in('Win','Loss')],col=col,nfl=nfl,ranks=L('rankings.json')[0]['teams'],brk=L('bracket.json')['cfp']['rounds'],arts=L('articles.json'),press=L('press.json'),hl=[{k:w[k] for k in('label','moments','gotw','potw') if w.get(k)} for w in L('highlights.json')],teams=teams)
+    # the 3 big headlines on the app's Home page (src/headlines.json). The app hides any that are over 4 days old
+    heads=[h for h in L('headlines.json') if h.get('head') and (h.get('link') in by or str(h.get('url','')).startswith('https://'))][:3] if os.path.exists(os.path.join(here,'headlines.json')) else []
+    out=dict(heads=heads,wko=wko,rkl=L('rankings.json')[0]['label'],ask=L('app/ask.json'),stad=L('app/stinfo.json'),tp=tp,asof=asof,au=au,gq=gq,es=L('app/es.json'),up=up,conf=conf,pieces=[{k:p[k] for k in keys if p.get(k)} for p in D],wks=wks,nflb=L('bracket.json')['nfl'],next=nx,pk=pk,rec=[sum(x['r']==y for x in pk) for y in('Win','Loss')],col=col,nfl=nfl,ranks=L('rankings.json')[0]['teams'],brk=L('bracket.json')['cfp']['rounds'],arts=L('articles.json'),press=L('press.json'),hl=[{k:w[k] for k in('label','moments','gotw','potw') if w.get(k)} for w in L('highlights.json')],teams=teams)
     return out
 
 def write(teams_now=None):
