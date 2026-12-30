@@ -23,6 +23,9 @@ def build(teams_now=None):
         pk.append(dict(n=nm,k=p['pick'],d=p['date'],r=res));a,b=nm.split(' vs. ')
         if p['sport']=='nfl' and m and int(m[2])!=int(m[4]):wks.setdefault(p['week'],[]).append(dict(a=a,b=b,pick=p['pick'],win=m[1],ws=int(m[2]),los=m[3],ls=int(m[4]),rid=r['id'],o=p['date']+('%05.2f'%(float(p['time'].replace(':','.'))%12))))
         elif p['sport']=='college' and re.match(r'cfp-|national-champ',p['id']) and not m:nx.append(dict(id=p['id'],a=a,b=b,pick=p['pick'],d=p['date'],t=p['time'],tv=p['tv'],bowl=p['title'].split(' CFP')[0]))
+    # a week opens in the picks game only when every pick in it is decided, so nobody plays half a week
+    waiting={p['week'] for p in D if p['kind']=='preview' and p.get('pick') and p['sport']=='nfl' and p['id'].replace('-preview','-recap') not in by}
+    wks={w:v for w,v in wks.items() if w not in waiting and len(v)>=5}
     for v in wks.values():v.sort(key=lambda g:g['o'])
     for g in [g for v in wks.values() for g in v]:
         assert {g['a'],g['b']}=={g['win'],g['los']} and g['pick'] in(g['a'],g['b']),g;g.pop('o')
