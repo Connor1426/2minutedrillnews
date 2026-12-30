@@ -1,5 +1,110 @@
 [
  {
+  "label": "Week of Dec. 20",
+  "title": "Christmas week",
+  "moments": [
+   {
+    "sport": "nfl",
+    "id": "bills-vs-broncos-recap",
+    "text": "The Bills were down 20-17 in Denver on Christmas, and Josh Allen needed 3 plays and 20 seconds to hit DJ Moore on a bad knee for a 46 yard touchdown to win it.",
+    "video": {
+     "url": "https://www.buffalobills.com/video/josh-allen-with-a-pass-completion-to-dj-moore-for-a-46-yard-touchdown-vs-denver-broncos",
+     "source": "BuffaloBills.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nfl",
+    "id": "browns-vs-ravens-recap",
+    "text": "The Browns were about to lose, and then Jared Verse stripped Derrick Henry and Denzel Ward took it back 53 yards to tie it up, but the Ravens still won it in overtime.",
+    "video": {
+     "url": "https://www.clevelandbrowns.com/video/can-t-miss-play-denzel-ward-s-53-yard-td-off-of-henry-s-fumble-trims-ravens-lead-to-20-19",
+     "source": "ClevelandBrowns.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nfl",
+    "id": "patriots-vs-jets-recap",
+    "text": "Geno Smith hurt his knee in the 1st quarter, so rookie Cade Klubnik came in and threw for 260 yards as the Jets shut out the Patriots 34-0 and held them to 96 total yards.",
+    "video": {
+     "url": "https://www.newyorkjets.com/video/nfl-highlights-jets-vs-patriots-12-27-2026",
+     "source": "NewYorkJets.com",
+     "kind": "game"
+    }
+   },
+   {
+    "sport": "nba",
+    "id": "76ers-vs-lakers-recap",
+    "text": "LeBron went back to LA on Christmas and got to go against Bronny, which was the first time a father and son ever played against each other in the NBA.",
+    "video": {
+     "url": "https://www.nba.com/news/lebron-bronny-father-son-history",
+     "source": "NBA.com",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nba",
+    "id": "hawks-vs-spurs-recap",
+    "text": "Dylan Harper banked in a three from beyond half court at the 1st quarter buzzer, and the Spurs blew out the Hawks by 36 without Wemby.",
+    "video": {
+     "url": "https://sports.yahoo.com/general/videos/dylan-harper-hits-beyond-halfcourt-022057218.html",
+     "source": "Yahoo Sports",
+     "kind": "play"
+    }
+   },
+   {
+    "sport": "nba",
+    "id": "grizzlies-vs-lakers-recap",
+    "text": "Austin Reaves was so sick he almost didn't play, and then he dropped 40 and 9 assists as the Lakers went on a 27-5 run in the 3rd to beat Memphis without Luka.",
+    "video": {
+     "url": "https://www.nba.com/watch/video/full-game-highlights-memphis-grizzlies-los-angeles-lakers-12",
+     "source": "NBA.com",
+     "kind": "game"
+    }
+   }
+  ],
+  "potw": [
+   {
+    "sport": "nfl",
+    "name": "Josh Allen",
+    "team": "Bills QB · vs. Broncos",
+    "line": "26/39, 291 yds, 3 TD, 0 INT",
+    "why": "Allen got sacked 4 times in Denver and still won it with a 46 yard touchdown to DJ Moore with 1:10 left, and now the Bills are 13-2.",
+    "link": "bills-vs-broncos-recap",
+    "cta": "Read the Bills recap"
+   },
+   {
+    "sport": "nba",
+    "name": "Cooper Flagg",
+    "team": "Mavericks F · vs. Suns",
+    "line": "41 pts, 15 ast, 15/16 FT",
+    "why": "Flagg didn't make a three all night and still had 41 and 15 assists, and Dallas won its 4th straight without Kyrie.",
+    "link": "suns-vs-mavericks-recap",
+    "cta": "Read the Mavericks recap"
+   }
+  ],
+  "gotw": {
+   "sport": "nfl",
+   "id": "bills-vs-broncos-recap",
+   "headline": "Bills 24, Broncos 20",
+   "why": "Denver took the lead with 1:30 left, Allen took it right back 20 seconds later, and then the Broncos fumbled at the Buffalo 23 to end it. That also ended their record streak of 18 straight one score wins.",
+   "video": {
+    "url": "https://www.buffalobills.com/video/game-highlights-bills-epic-christmas-win-over-broncos",
+    "source": "BuffaloBills.com"
+   },
+   "board": {
+    "home": "BRONCOS",
+    "away": "BILLS",
+    "hs": 20,
+    "as": 24,
+    "per": "FINAL",
+    "hr": "11-4",
+    "ar": "13-2"
+   }
+  }
+ },
+ {
   "label": "Week of Dec. 13",
   "title": "Week 15",
   "moments": [
