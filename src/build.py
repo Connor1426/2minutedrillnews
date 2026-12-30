@@ -76,3 +76,10 @@ print(len(finals), "extra finals for the ticker")
 print(len(articles), "articles"); print(len(data), "pieces,", len(highlights), "weeks of highlights")
 print("broken links:", bad or "none")
 
+# the phone app's feed (app/feed.json). It is added to git here so every update carries it along.
+try:
+    import subprocess, appfeed
+    print("app feed:", appfeed.write(teams))
+    subprocess.run(["git", "-C", os.path.join(here, ".."), "add", "app/feed.json"], capture_output=True)
+except Exception as e:
+    print("app feed not updated:", repr(e))
