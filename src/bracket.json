@@ -104,15 +104,17 @@
       "bowl": "Fiesta Bowl",
       "a": {
        "seed": 2,
-       "team": "Utah"
+       "team": "Utah",
+       "score": 35
       },
       "b": {
        "seed": 7,
-       "team": "Miami"
+       "team": "Miami",
+       "score": 18
       },
-      "when": "Wed, Dec. 30 · 7:30 PM ET · TNT",
+      "when": "Final",
       "pick": "Miami",
-      "id": "cfp-quarterfinal-miami-vs-utah-preview"
+      "id": "cfp-quarterfinal-miami-vs-utah-recap"
      },
      {
       "bowl": "Cotton Bowl",
@@ -146,7 +148,8 @@
      {
       "bowl": "Sugar Bowl",
       "a": {
-       "team": "Fiesta winner"
+       "seed": 2,
+       "team": "Utah"
       },
       "b": {
        "team": "Cotton winner"
