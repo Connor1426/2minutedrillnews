@@ -7710,5 +7710,47 @@
   "final": "Final score Suns 123 76ers 117.",
   "next": "The 17-16 Suns will host the Knicks Thursday.",
   "hook": ""
+ },
+ {
+  "id": "nuggets-vs-timberwolves-preview",
+  "title": "Nuggets vs. Timberwolves Preview (Dec. 31)",
+  "name": "Nuggets vs. Timberwolves Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 27",
+  "date": "2026-12-31",
+  "time": "4:00",
+  "tv": "Prime Video",
+  "paras": [
+   "It's a rematch from Monday as the **18-13** Nuggets head to Minnesota to take on the **22-12** Timberwolves at 4:00 on Prime Video. Minnesota went into Denver without Ant and won 113-101, so Denver gets a shot at revenge three days later. The Wolves are 4th in the West and Denver is 7th, so this one matters a lot for seeding.",
+   "The story Monday was Gobert. He had **17 points, 20 rebounds and 6 assists** and Minnesota won the glass **56-37**. Jokic still scored 32 but he only had **2 assists**, and nobody else on Denver could make a shot. Murray is averaging **26.3 points** a game and Jokic is at **9.9 rebounds and 8.9 assists**, so I think Denver adjusts and Jokic gets his teammates going this time. Denver is short handed too though, with Hachimura out sick and Derrick Jones Jr. out after getting hurt Monday.",
+   "Minnesota is still really banged up. Edwards is out with his knee and Kuminga is out with the shoulder, and Hyland and Shannon are on the injury report again. McDaniels and Dosunmu are both scoring **17.6 points** a game and LaMelo is at 18.8, so those three have to carry it again. The weird thing is Minnesota has been way better on the road, they are **12-4** away but only **10-8** at home and they have lost **4 straight** at home.",
+   "Denver is a small favorite at around **1.5 points**. I don't think Jokic has two bad games in a row against the same team, and Denver can't shoot that bad again, so I expect the Nuggets to win 117-112."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Nuggets @ Timberwolves - can Jokic get his revenge for Monday, or will Gobert and the short handed Wolves beat Denver twice in one week?"
+ },
+ {
+  "id": "heat-vs-thunder-preview",
+  "title": "Heat vs. Thunder Preview (Dec. 31)",
+  "name": "Heat vs. Thunder Preview",
+  "sport": "nba",
+  "kind": "preview",
+  "week": "Week of Dec. 27",
+  "date": "2026-12-31",
+  "time": "8:00",
+  "tv": "League Pass",
+  "paras": [
+   "The Heat close out 2026 in Oklahoma City tonight as the **20-13** Heat take on the **19-14** Thunder at 8:00 on NBA League Pass. These two teams are going opposite ways right now, as Miami has lost **4 straight** and OKC has won **4 straight**.",
+   "Miami's skid has been ugly. They got blown out 131-85 in Boston on Christmas, then lost at home to Charlotte, and then lost 115-99 in Dallas on Tuesday. They are still 3rd in the East but they have been giving up way too many points. Giannis is averaging **26.7 points and 12.2 rebounds** a game and he and Bam have to dominate inside, because the Thunder are really thin up front.",
+   "SGA came back from a sprained ankle on Tuesday and went off for **40 points** on 17 for 25 shooting with 9 assists in a 116-104 win over the Bucks. He is averaging **31.0 points** a game. The crazy part is how many guys OKC is missing, as Chet, Jalen Williams, Cason Wallace and Ajay Mitchell are all out. McCain and Hartenstein both had 16 on Tuesday and Caruso had 4 steals, so the other guys have been stepping up. OKC is **9-5** at home too.",
+   "Miami won the first meeting 123-113 back in November, but Giannis and SGA both sat that one so I don't read much into it. OKC is a **2.5 point** favorite. I think SGA at home is too much for a Heat team that can't get stops right now, so I expect the Thunder to win 117-110."
+  ],
+  "stats": [],
+  "final": "",
+  "next": "",
+  "hook": "Heat @ Thunder - can Giannis and Miami finally stop the skid, or will SGA keep rolling and make it 5 straight for OKC?"
  }
 ]
