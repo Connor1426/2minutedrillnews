@@ -1,5 +1,14 @@
 [
  {
+  "tag": "Clinched",
+  "sport": "nfl",
+  "team": "Bengals",
+  "date": "2026-12-31",
+  "head": "Bengals win the AFC North in overtime",
+  "text": "Cincinnati came back to beat the Ravens 37-30 on New Year's Eve and is going to the playoffs for the first time since 2022.",
+  "link": "ravens-vs-bengals-recap"
+ },
+ {
   "tag": "Playoff",
   "sport": "college",
   "team": "Utah",
@@ -9,23 +18,13 @@
   "link": "cfp-quarterfinal-miami-vs-utah-recap"
  },
  {
-  "tag": "Trade",
+  "tag": "Injury",
   "sport": "nba",
   "team": "Warriors",
-  "date": "2026-12-29",
-  "head": "Warriors trade for Anthony Davis",
-  "text": "Golden State is sending Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first round pick to the Wizards.",
+  "date": "2026-12-31",
+  "head": "Warriors lose Podziemski for 2 weeks or more",
+  "text": "Brandin Podziemski strained his oblique in the win over Houston, and the 17-17 Warriors will miss his 17.3 points a game.",
   "source": "ESPN",
-  "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
- },
- {
-  "tag": "Fired",
-  "sport": "nfl",
-  "team": "Cardinals",
-  "date": "2026-12-29",
-  "head": "Cardinals fire GM Monti Ossenfort",
-  "text": "Arizona went 19-47 in his four seasons and never had a winning year, so somebody new will be running the rebuild.",
-  "source": "ESPN",
-  "url": "https://www.espn.com/nfl/story/_/id/50911343/cardinals-fire-gm-monti-ossenfort-four-seasons"
+  "url": "https://www.espn.com/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain"
  }
 ]
