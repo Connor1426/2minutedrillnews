@@ -120,15 +120,17 @@
       "bowl": "Cotton Bowl",
       "a": {
        "seed": 3,
-       "team": "Notre Dame"
+       "team": "Notre Dame",
+       "score": 34
       },
       "b": {
        "seed": 11,
-       "team": "Iowa"
+       "team": "Iowa",
+       "score": 21
       },
-      "when": "Fri, Jan. 1 · Noon ET · TNT",
+      "when": "Final",
       "pick": "Notre Dame",
-      "id": "cfp-quarterfinal-iowa-vs-notre-dame-preview"
+      "id": "cfp-quarterfinal-iowa-vs-notre-dame-recap"
      }
     ]
    },
@@ -152,7 +154,8 @@
        "team": "Utah"
       },
       "b": {
-       "team": "Cotton winner"
+       "seed": 3,
+       "team": "Notre Dame"
       },
       "when": "Fri, Jan. 15 · 7:30 PM ET · ABC/ESPN"
      }
