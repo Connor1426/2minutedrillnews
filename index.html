@@ -946,7 +946,7 @@ function fillList(sport) {
 }
 
 function splitSentences(t) {
-  const raw = plain(t).split(/(?<=[.!?])\s+(?=[A-Z0-9"])/);
+  const raw = plain(t).replace(/([.!?])\s+(?=[A-Z0-9"])/g, '$1\n').split('\n');
   const out = [];
   for (const r of raw) {
     if (out.length && /(\bNo|\bJr|\bSt|\bvs|\b[A-Z])\.$/.test(out[out.length - 1])) out[out.length - 1] += ' ' + r;
@@ -1394,7 +1394,7 @@ const TBYSLUG = Object.fromEntries(Object.keys(TM).map(n => [tslug(n), n]));
 const teamNames = sp => Object.keys(TM).filter(n => TM[n].sp === sp);
 const readable = hex => { const v = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).map(c => c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4), l = .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; return 1.05 / (l + .05) >= (l + .05) / .05 ? '#fff' : '#10160f'; };
 const recapsOf = n => DATA.filter(p => p.kind === 'recap' && p.sport === TM[n].sp && gameTeams(p).includes(n) && parseFinal(p.final));
-const nextLines = p => plain(p.next || '').split(/, while |(?<=\.) (?=The )/).map(s => s.replace(/^the /, 'The '));
+const nextLines = p => plain(p.next || '').replace(/\. (?=The )/g, '.\n').split(/, while |\n/).map(s => s.replace(/^the /, 'The '));
 const wordRe = n => new RegExp('\\b' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b');
 function ownLine(n) { const p = recapsOf(n)[0]; return p ? [nextLines(p).find(s => new RegExp('^The (No\\. \\d+ |#\\d+ )?([\\d-]+ )?(No\\. \\d+ )?' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' ').test(s)), p.date] : [null, '']; }
 function nextGame(n) {
@@ -1468,7 +1468,7 @@ app.addEventListener('click', e => {
 });
 /* Every team name on the site opens that team's page. Runs again whenever the page redraws. */
 const TRE = {};
-['nfl', 'college', 'nba'].forEach(sp => { const L = [...teamNames(sp), ...(sp === 'nfl' ? ['Bucs'] : [])].sort((a, b) => b.length - a.length).map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')); TRE[sp] = L.length ? new RegExp('(?<![\\w-])(' + L.join('|') + ")(?![\\w-])(?! (?:State|Tech|A&M|Tar|Christian|Southern))", 'g') : /(?!)/g; });
+['nfl', 'college', 'nba'].forEach(sp => { const L = [...teamNames(sp), ...(sp === 'nfl' ? ['Bucs'] : [])].sort((a, b) => b.length - a.length).map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')); TRE[sp] = L.length ? new RegExp('(' + L.join('|') + ")(?![\\w-])(?! (?:State|Tech|A&M|Tar|Christian|Southern))", 'g') : /(?!)/g; });
 function sportAt(el) { const h = byId[location.hash.slice(1)]; if (h) return h.sport; for (let x = el; x && x !== document.body; x = x.parentElement) { const c = x.querySelector(':scope .chip.nfl,:scope .chip.college,:scope .chip.nba'); if (c) return c.classList.contains('nba') ? 'nba' : c.classList.contains('college') ? 'college' : 'nfl'; } return null; }
 const tlink = (n, inA) => { const a = document.createElement(inA ? 'span' : 'a'); a.className = 'tlk'; a.textContent = n; if (inA) { a.dataset.tgo = tslug(n); a.setAttribute('role', 'link'); a.tabIndex = 0; } else a.href = '#' + tslug(n); return a; };
 function linkWhole(el) { // the element is just a team name
@@ -1485,7 +1485,7 @@ function linkText(el, sp, seen) { // first time each team comes up
   T.forEach(t => {
     if (t.parentElement.closest('.tlk')) return;
     const s = t.nodeValue, re = TRE[sp]; let i = 0, m, f = null; re.lastIndex = 0;
-    while ((m = re.exec(s))) { if (seen.has(m[1])) continue; seen.add(m[1]); f = f || document.createDocumentFragment(); f.append(s.slice(i, m.index), tlink(m[1], !!t.parentElement.closest('a'))); i = m.index + m[1].length; }
+    while ((m = re.exec(s))) { if (m.index && /[\w-]/.test(s[m.index - 1])) { re.lastIndex = m.index + 1; continue; } if (seen.has(m[1])) continue; seen.add(m[1]); f = f || document.createDocumentFragment(); f.append(s.slice(i, m.index), tlink(m[1], !!t.parentElement.closest('a'))); i = m.index + m[1].length; }
     if (f) { f.append(s.slice(i)); t.replaceWith(f); }
   });
 }
