@@ -36,7 +36,7 @@ def write():
       + sec("How do I delete my data?", "Open the menu, tap You and settings, then tap Delete my data. It erases everything you saved in the app.")
       + sec("How do I stop the emails?", "Use the unsubscribe link in any 2 Minute Drill email.")
       + sec("Is this betting?", "No. The games are for fun. There is no money and there are no prizes.")
-      + sec("Who makes this?", "2 Minute Drill is by Connor Stern. Stories are AI-assisted sports analysis. We are independent and not affiliated with the NFL, NBA, NCAA or any team."))
+      + sec("Who makes this?", "2 Minute Drill is by Connor Stern. Stories are AI-assisted sports analysis. 2 Minute Drill is independent. It is not affiliated with or endorsed by any league, team, school or news site. Team names are only used to say who played."))
     root = os.path.join(here, "..")
     open(os.path.join(root, "privacy.html"), "w").write(page("Privacy policy", f"Updated {UPDATED}", priv))
     open(os.path.join(root, "support.html"), "w").write(page("Support", "Help with the 2 Minute Drill app and website", sup))
