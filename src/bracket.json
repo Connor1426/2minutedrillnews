@@ -177,7 +177,7 @@
  },
  "nfl": {
   "title": "NFL Playoffs",
-  "note": "If the season ended today. Seeds after Week 16.",
+  "note": "If the season ended today. Seeds after Thursday night of Week 17.",
   "sb_pick": "Bills",
   "pick_link": "super-bowl-pick-bills",
   "sb": "Super Bowl LXI · Sun, Feb. 14 · SoFi Stadium, Inglewood · ABC/ESPN",
@@ -202,8 +202,8 @@
      ],
      [
       "Bengals",
-      "10-5",
-      ""
+      "11-5",
+      "North champs"
      ],
      [
       "Chiefs",
