@@ -1,31 +1,30 @@
 [
  {
-  "tag": "Postponed",
+  "tag": "Playoff",
   "sport": "college",
-  "team": "Texas",
+  "team": "Georgia",
   "date": "2027-01-01",
-  "head": "Rain pushes the Rose Bowl to Saturday",
-  "text": "Texas and Wake Forest now play at 4:00 on ABC after flooding in Pasadena, and it's the first time weather has ever postponed the game.",
-  "source": "ESPN",
-  "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday"
- },
- {
-  "tag": "Clinched",
-  "sport": "nfl",
-  "team": "Bengals",
-  "date": "2026-12-31",
-  "head": "Bengals win the AFC North in overtime",
-  "text": "Cincinnati came back to beat the Ravens 37-30 on New Year's Eve and is going to the playoffs for the first time since 2022.",
-  "link": "ravens-vs-bengals-recap"
+  "head": "Georgia rolls BYU to reach the semifinals",
+  "text": "The No. 1 Bulldogs won the Peach Bowl 31-15 and now get the Texas and Wake Forest winner in the Orange Bowl on January 14.",
+  "link": "cfp-quarterfinal-byu-vs-georgia-recap"
  },
  {
   "tag": "Injury",
-  "sport": "nba",
-  "team": "Warriors",
-  "date": "2026-12-31",
-  "head": "Warriors lose Podziemski for 2 weeks or more",
-  "text": "Brandin Podziemski strained his oblique in the win over Houston, and the 17-17 Warriors will miss his 17.3 points a game.",
+  "sport": "nfl",
+  "team": "49ers",
+  "date": "2027-01-01",
+  "head": "McCaffrey is out Sunday against the Eagles",
+  "text": "Christian McCaffrey has a kidney issue and is week to week, so Kaelon Black gets the start at running back for the 49ers.",
   "source": "ESPN",
-  "url": "https://www.espn.com/nba/story/_/id/50932377/warriors-podziemski-two-weeks-oblique-strain"
+  "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel"
+ },
+ {
+  "tag": "Upset",
+  "sport": "nba",
+  "team": "Mavericks",
+  "date": "2027-01-01",
+  "head": "Mavericks win in Houston without 5 starters",
+  "text": "Santi Aldama scored 23 off the bench as Dallas beat the Rockets 114-104 for its 6th straight win and handed Houston a 4th straight loss.",
+  "link": "mavericks-vs-rockets-recap"
  }
 ]
