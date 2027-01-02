@@ -1,5 +1,15 @@
 [
  {
+  "tag": "Postponed",
+  "sport": "college",
+  "team": "Texas",
+  "date": "2027-01-01",
+  "head": "Rain pushes the Rose Bowl to Saturday",
+  "text": "Texas and Wake Forest now play at 4:00 on ABC after flooding in Pasadena, and it's the first time weather has ever postponed the game.",
+  "source": "ESPN",
+  "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday"
+ },
+ {
   "tag": "Clinched",
   "sport": "nfl",
   "team": "Bengals",
@@ -7,15 +17,6 @@
   "head": "Bengals win the AFC North in overtime",
   "text": "Cincinnati came back to beat the Ravens 37-30 on New Year's Eve and is going to the playoffs for the first time since 2022.",
   "link": "ravens-vs-bengals-recap"
- },
- {
-  "tag": "Playoff",
-  "sport": "college",
-  "team": "Utah",
-  "date": "2026-12-30",
-  "head": "Utah runs past Miami in the Fiesta Bowl",
-  "text": "The Utes won 35-18 behind 153 rushing yards from Wayshawn Parker, so they stay perfect at 14-0 and head to the semifinals.",
-  "link": "cfp-quarterfinal-miami-vs-utah-recap"
  },
  {
   "tag": "Injury",
