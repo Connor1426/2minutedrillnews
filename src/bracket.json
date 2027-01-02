@@ -76,15 +76,17 @@
       "bowl": "Peach Bowl",
       "a": {
        "seed": 1,
-       "team": "Georgia"
+       "team": "Georgia",
+       "score": 31
       },
       "b": {
        "seed": 8,
-       "team": "BYU"
+       "team": "BYU",
+       "score": 15
       },
-      "when": "Fri, Jan. 1 · 4:00 PM ET · ABC/ESPN",
+      "when": "Final",
       "pick": "Georgia",
-      "id": "cfp-quarterfinal-byu-vs-georgia-preview"
+      "id": "cfp-quarterfinal-byu-vs-georgia-recap"
      },
      {
       "bowl": "Rose Bowl",
@@ -140,7 +142,8 @@
      {
       "bowl": "Orange Bowl",
       "a": {
-       "team": "Peach winner"
+       "seed": 1,
+       "team": "Georgia"
       },
       "b": {
        "team": "Rose winner"
